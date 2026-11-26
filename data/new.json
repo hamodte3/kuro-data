@@ -1,5 +1,26 @@
 [
   {
+    "id": "kingdom-2",
+    "title": "Kingdom (WAN)",
+    "chapter": "الفصل 150",
+    "type": "مانغا",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-480x691.jpg.webp"
+  },
+  {
+    "id": "one-piece",
+    "title": "One Piece",
+    "chapter": "الفصل 450",
+    "type": "مانغا",
+    "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-hero-480-v2.webp"
+  },
+  {
+    "id": "baki-rahen",
+    "title": "Baki Rahen",
+    "chapter": "الفصل 73",
+    "type": "مانغا",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Baki-Rahen-1-480x691.jpg.webp"
+  },
+  {
     "id": "the-backwards-house",
     "title": "The Backwards House",
     "chapter": "الفصل 1",
@@ -82,26 +103,5 @@
     "chapter": "الفصل 73",
     "type": "رواية",
     "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/5a336c0e-6c09-476d-8089-98e88631fc18.jpg"
-  },
-  {
-    "id": "the-heavenly-demon-wants-a-quiet-life",
-    "title": "The Heavenly Demon Wants a Quiet Life",
-    "chapter": "الفصل 107",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/2024/11/01JDMBHETFZQC2F72X6KG8T1AF-optimized-scaled.webp"
-  },
-  {
-    "id": "أسطورة الحكيم العظيم",
-    "title": "أسطورة الحكيم العظيم",
-    "chapter": "الفصل 2",
-    "type": "رواية",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2021/03/zixar-118x150.jpg"
-  },
-  {
-    "id": "المتعاقد الميتافيزيقي",
-    "title": "المتعاقد الميتافيزيقي",
-    "chapter": "الفصل 8",
-    "type": "رواية",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/صورة-ChatGPT-29-سبتمبر-2026،-06_43_43-ص.png"
   }
 ]
