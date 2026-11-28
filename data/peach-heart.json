@@ -9,11 +9,17 @@
   "rating": "9.8",
   "genres": [
     "عصرى",
-    "رومانسى",
-    "دراما"
+    "دراما",
+    "رومانسى"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/peach-heart/chapter-24": {
+      "name": "24"
+    },
+    "https://azorafly.com/series/peach-heart/chapter-23": {
+      "name": "23"
+    },
     "https://azorafly.com/series/peach-heart/chapter-22": {
       "name": "22"
     },

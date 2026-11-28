@@ -8,12 +8,15 @@
   "last_update": "2026-08-08",
   "rating": "9.7",
   "genres": [
-    "كوميدي",
     "شوجو",
-    "فنتازيا"
+    "فنتازيا",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-fortune-telling-princess/chapter-180": {
+      "name": "180"
+    },
     "https://azorafly.com/series/a-fortune-telling-princess/chapter-179": {
       "name": "179"
     },
