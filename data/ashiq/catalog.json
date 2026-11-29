@@ -1,448 +1,5 @@
 [
   {
-    "id": "island-rock",
-    "title": "Island rock",
-    "url": "https://3asq.online/manga/island-rock",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/10/8586-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "3.8",
-    "total_chapters": 22,
-    "genres": [
-      "شريحة من الحياة",
-      "شونين"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "naruto-digital-colored",
-    "title": "Naruto – Digital Colored",
-    "url": "https://3asq.online/manga/naruto-digital-colored",
-    "cover_url": "https://3asq.online/wp-content/uploads/2022/01/IMG_3100-175x238.jpeg",
-    "type": "مانغا",
-    "rating": "4.4",
-    "total_chapters": 50,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "دراما",
-      "شونين",
-      "فنون قتالية",
-      "قوى خارقة",
-      "كوميديا"
-    ],
-    "status": "مكتمل"
-  },
-  {
-    "id": "100-ghost-stories-that-will-lead-to-my-own-death",
-    "title": "100 Ghost Stories That Will Lead to My Own Death",
-    "url": "https://3asq.online/manga/100-ghost-stories-that-will-lead-to-my-own-death",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/fcc9deaf-e68a-4986-99ea-53ea25ea2ce6.jpg.512.jpg",
-    "type": "مانغا",
-    "rating": "",
-    "total_chapters": 1,
-    "genres": [
-      "خارق للطبيعة",
-      "رعب",
-      "شياطين",
-      "غموض",
-      "مأساة",
-      "نفسي"
-    ],
-    "status": "مكتمل"
-  },
-  {
-    "id": "witchriv",
-    "title": "WITCHRIV",
-    "url": "https://3asq.online/manga/witchriv",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/01/p-0000-480x691.jpg.webp",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 30,
-    "genres": [
-      "أكشن",
-      "خارق للطبيعة",
-      "دراما",
-      "شونين"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "d-gray-man",
-    "title": "D.Gray-man",
-    "url": "https://3asq.online/manga/d-gray-man",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/D.Gray-man-VOL16-scaled.jpg",
-    "type": "مانغا",
-    "rating": "3.8",
-    "total_chapters": 5,
-    "genres": [
-      "أكشن",
-      "خارق للطبيعة",
-      "شونين",
-      "غموض"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "night-of-the-living-cat",
-    "title": "Night of the Living Cat",
-    "url": "https://3asq.online/manga/night-of-the-living-cat",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Night-of-the-Living-Cat-COVER-scaled.jpg",
-    "type": "مانغا",
-    "rating": "5.0",
-    "total_chapters": 5,
-    "genres": [
-      "أكشن",
-      "خارق للطبيعة",
-      "خيال",
-      "خيال علمي",
-      "دراما",
-      "رعب",
-      "شونين",
-      "فلسفة",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "orb-on-the-movements-of-the-earth",
-    "title": "Orb: On the Movements of the Earth",
-    "url": "https://3asq.online/manga/orb-on-the-movements-of-the-earth",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/orb-cover-arabic-scaled.jpg",
-    "type": "مانغا",
-    "rating": "4.5",
-    "total_chapters": 12,
-    "genres": [
-      "100%",
-      "أكشن",
-      "اضطهاد",
-      "تاريخ",
-      "خيال",
-      "دراما",
-      "رعب",
-      "سينين",
-      "عسكرية",
-      "علم نفس",
-      "عنف",
-      "غموض",
-      "فلسفة",
-      "مأساة"
-    ],
-    "status": "مكتمل"
-  },
-  {
-    "id": "pokemon-adventures",
-    "title": "Pokémon Adventures",
-    "url": "https://3asq.online/manga/pokemon-adventures",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/Pokemon-Manga-Arabic-Cover-صفحة-العمل-no-arrows.jpg",
-    "type": "مانغا",
-    "rating": "4.9",
-    "total_chapters": 8,
-    "genres": [
-      "أكشن",
-      "استراتيجي",
-      "العاب",
-      "خارق للطبيعة",
-      "خيال",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "metaphor-refantazio",
-    "title": "Metaphor: ReFantazio",
-    "url": "https://3asq.online/manga/metaphor-refantazio",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/cover.jpg",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 7,
-    "genres": [
-      "100%",
-      "أكشن",
-      "اضطهاد",
-      "تاريخ",
-      "جريمة",
-      "حرب",
-      "خارق للطبيعة",
-      "خيال",
-      "خيال علمي",
-      "دراما",
-      "عسكرية",
-      "عنف",
-      "غموض",
-      "فنون قتالية",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "baki-rahen",
-    "title": "Baki Rahen",
-    "url": "https://3asq.online/manga/baki-rahen",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Baki-Rahen-1-480x691.jpg.webp",
-    "type": "مانغا",
-    "rating": "4.4",
-    "total_chapters": 73,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "رياضة",
-      "شونين",
-      "فنون قتالية"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "detective-conan",
-    "title": "Detective Conan",
-    "url": "https://3asq.online/manga/detective-conan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/71Yjir9Xf4L._AC_UF10001000_QL80_-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 4,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
-    "id": "anne-shirley",
-    "title": "Anne Shirley",
-    "url": "https://3asq.online/manga/anne-shirley",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-525x714.png.webp",
-    "type": "مانغا",
-    "rating": "3.8",
-    "total_chapters": 3,
-    "genres": [
-      "تاريخ",
-      "دراما",
-      "رومانسية",
-      "شوجو",
-      "كوميديا"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "vanitas-no-carte",
-    "title": "Vanitas no Carte",
-    "url": "https://3asq.online/manga/vanitas-no-carte",
-    "cover_url": "https://3asq.online/wp-content/uploads/2020/07/2-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "4.4",
-    "total_chapters": 7,
-    "genres": [
-      "خارق للطبيعة",
-      "خيال",
-      "غموض",
-      "مأساة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "one-piece",
-    "title": "One Piece",
-    "url": "https://3asq.online/manga/one-piece",
-    "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-hero-480-v2.webp",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 450,
-    "genres": [
-      "100%",
-      "3asq",
-      "أكشن",
-      "خيال",
-      "دراما",
-      "قوى خارقة",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "lookism_fedaa-chan",
-    "title": "Lookism",
-    "url": "https://3asq.online/manga/lookism_fedaa-chan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/large_Picsart_23-12-24_10-11-07-103-2-asq-grid-350-v2.webp",
-    "type": "مانهوا",
-    "rating": "4.5",
-    "total_chapters": 41,
-    "genres": [
-      "أكشن",
-      "فنون قتالية",
-      "مدرسة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "kingdom-2",
-    "title": "Kingdom (WAN)",
-    "url": "https://3asq.online/manga/kingdom-2",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-480x691.jpg.webp",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 150,
-    "genres": [
-      "أكشن",
-      "تاريخ",
-      "حرب",
-      "دراما",
-      "سينين",
-      "عسكرية",
-      "عنف",
-      "فنون قتالية",
-      "مأساة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "the-return-of-the-corpse-king",
-    "title": "The Return of The Corpse King",
-    "url": "https://3asq.online/manga/the-return-of-the-corpse-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/ecf61b0f-bb4b-4865-a7a4-9407abc1ba49-525x714.png.webp",
-    "type": "مانغا",
-    "rating": "4.1",
-    "total_chapters": 21,
-    "genres": [
-      "أكشن",
-      "إيسيكاي",
-      "شياطين",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "yuusha-avan-to-gokuen-no-maou",
-    "title": "YUUSHA AVAN TO GOKUEN NO MAOU",
-    "url": "https://3asq.online/manga/yuusha-avan-to-gokuen-no-maou",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/05/001-525x714.jpg.webp",
-    "type": "مانغا",
-    "rating": "4.5",
-    "total_chapters": 53,
-    "genres": [
-      "100%",
-      "أكشن",
-      "خيال",
-      "دراما",
-      "شونين",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "noisering",
-    "title": "Noisering",
-    "url": "https://3asq.online/manga/noisering",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/noisering-scaled.jpg",
-    "type": "مانغا",
-    "rating": "5.0",
-    "total_chapters": 7,
-    "genres": [
-      "أكشن",
-      "جريمة",
-      "خارق للطبيعة",
-      "خيال علمي",
-      "دراما",
-      "رعب",
-      "عسكرية",
-      "علم نفس",
-      "عنف",
-      "غموض",
-      "فلسفة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "enigmatica",
-    "title": "Enigmatica",
-    "url": "https://3asq.online/manga/enigmatica",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/04/enigmatica_cover_pink-asq-hero-480-v2.webp",
-    "type": "مانغا",
-    "rating": "4.8",
-    "total_chapters": 36,
-    "genres": [
-      "أكشن",
-      "استراتيجي",
-      "تاريخ",
-      "جريمة",
-      "حرب",
-      "خيال",
-      "دراما",
-      "شونين",
-      "عسكرية",
-      "علم نفس",
-      "عنف",
-      "غموض",
-      "فلسفة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "the-backwards-house",
-    "title": "The Backwards House",
-    "url": "https://3asq.online/manga/the-backwards-house",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/the-backwards-house-cover-arabic-525x714.jpg.webp",
-    "type": "ويب-تون",
-    "rating": "",
-    "total_chapters": 1,
-    "genres": [
-      "أكشن",
-      "رعب",
-      "غموض",
-      "ويب-تون"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "baki-dou",
-    "title": "Baki-Dou",
-    "url": "https://3asq.online/manga/baki-dou",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/Baki-Dou-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.0",
-    "total_chapters": 3,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "رياضة",
-      "شونين",
-      "فنون قتالية"
-    ],
-    "status": "مكتمل"
-  },
-  {
-    "id": "the-marshal-king",
-    "title": "The Marshal King",
-    "url": "https://3asq.online/manga/the-marshal-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 27,
-    "genres": [
-      "100%",
-      "أكشن",
-      "جريمة",
-      "خيال",
-      "شونين"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
-    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 25,
-    "genres": [
-      "100%",
-      "3asq"
-    ],
-    "status": "مكتمل"
-  },
-  {
     "id": "gintama",
     "title": "Gintama",
     "url": "https://3asq.online/manga/gintama",
@@ -1865,6 +1422,499 @@
       "غموض",
       "مأساة",
       "نفسي"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "island-rock",
+    "title": "Island rock",
+    "url": "https://3asq.online/manga/island-rock",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/10/8586-asq-grid-525-v2.webp",
+    "type": "مانغا",
+    "rating": "3.8",
+    "total_chapters": 22,
+    "genres": [
+      "شريحة من الحياة",
+      "شونين"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "naruto-digital-colored",
+    "title": "Naruto – Digital Colored",
+    "url": "https://3asq.online/manga/naruto-digital-colored",
+    "cover_url": "https://3asq.online/wp-content/uploads/2022/01/IMG_3100-175x238.jpeg",
+    "type": "مانغا",
+    "rating": "4.4",
+    "total_chapters": 50,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "دراما",
+      "شونين",
+      "فنون قتالية",
+      "قوى خارقة",
+      "كوميديا"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "100-ghost-stories-that-will-lead-to-my-own-death",
+    "title": "100 Ghost Stories That Will Lead to My Own Death",
+    "url": "https://3asq.online/manga/100-ghost-stories-that-will-lead-to-my-own-death",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/fcc9deaf-e68a-4986-99ea-53ea25ea2ce6.jpg.512-175x238.jpg",
+    "type": "مانغا",
+    "rating": "",
+    "total_chapters": 1,
+    "genres": [
+      "خارق للطبيعة",
+      "رعب",
+      "شياطين",
+      "غموض",
+      "مأساة",
+      "نفسي"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "witchriv",
+    "title": "WITCHRIV",
+    "url": "https://3asq.online/manga/witchriv",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/01/p-0000-525x714.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 30,
+    "genres": [
+      "أكشن",
+      "خارق للطبيعة",
+      "دراما",
+      "شونين"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "d-gray-man",
+    "title": "D.Gray-man",
+    "url": "https://3asq.online/manga/d-gray-man",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/D.Gray-man-VOL16-scaled.jpg",
+    "type": "مانغا",
+    "rating": "3.8",
+    "total_chapters": 5,
+    "genres": [
+      "أكشن",
+      "خارق للطبيعة",
+      "شونين",
+      "غموض"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "night-of-the-living-cat",
+    "title": "Night of the Living Cat",
+    "url": "https://3asq.online/manga/night-of-the-living-cat",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Night-of-the-Living-Cat-COVER-scaled.jpg",
+    "type": "مانغا",
+    "rating": "5.0",
+    "total_chapters": 5,
+    "genres": [
+      "أكشن",
+      "خارق للطبيعة",
+      "خيال",
+      "خيال علمي",
+      "دراما",
+      "رعب",
+      "شونين",
+      "فلسفة",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "pokemon-adventures",
+    "title": "Pokémon Adventures",
+    "url": "https://3asq.online/manga/pokemon-adventures",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/Pokemon-Manga-Arabic-Cover-صفحة-العمل-no-arrows.jpg",
+    "type": "مانغا",
+    "rating": "4.9",
+    "total_chapters": 8,
+    "genres": [
+      "أكشن",
+      "استراتيجي",
+      "العاب",
+      "خارق للطبيعة",
+      "خيال",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "metaphor-refantazio",
+    "title": "Metaphor: ReFantazio",
+    "url": "https://3asq.online/manga/metaphor-refantazio",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/cover.jpg",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 7,
+    "genres": [
+      "100%",
+      "أكشن",
+      "اضطهاد",
+      "تاريخ",
+      "جريمة",
+      "حرب",
+      "خارق للطبيعة",
+      "خيال",
+      "خيال علمي",
+      "دراما",
+      "عسكرية",
+      "عنف",
+      "غموض",
+      "فنون قتالية",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "baki-rahen",
+    "title": "Baki Rahen",
+    "url": "https://3asq.online/manga/baki-rahen",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Baki-Rahen-1-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.5",
+    "total_chapters": 73,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "رياضة",
+      "شونين",
+      "فنون قتالية"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "detective-conan",
+    "title": "Detective Conan",
+    "url": "https://3asq.online/manga/detective-conan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/71Yjir9Xf4L._AC_UF10001000_QL80_.jpg",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 4,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "anne-shirley",
+    "title": "Anne Shirley",
+    "url": "https://3asq.online/manga/anne-shirley",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-480x691.png.webp",
+    "type": "مانغا",
+    "rating": "3.8",
+    "total_chapters": 3,
+    "genres": [
+      "تاريخ",
+      "دراما",
+      "رومانسية",
+      "شوجو",
+      "كوميديا"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "vanitas-no-carte",
+    "title": "Vanitas no Carte",
+    "url": "https://3asq.online/manga/vanitas-no-carte",
+    "cover_url": "https://3asq.online/wp-content/uploads/2020/07/2-asq-hero-480-v2.webp",
+    "type": "مانغا",
+    "rating": "4.4",
+    "total_chapters": 7,
+    "genres": [
+      "خارق للطبيعة",
+      "خيال",
+      "غموض",
+      "مأساة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "one-piece",
+    "title": "One Piece",
+    "url": "https://3asq.online/manga/one-piece",
+    "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-hero-480-v2.webp",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 450,
+    "genres": [
+      "100%",
+      "3asq",
+      "أكشن",
+      "خيال",
+      "دراما",
+      "قوى خارقة",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "kingdom-2",
+    "title": "Kingdom (WAN)",
+    "url": "https://3asq.online/manga/kingdom-2",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 150,
+    "genres": [
+      "أكشن",
+      "تاريخ",
+      "حرب",
+      "دراما",
+      "سينين",
+      "عسكرية",
+      "عنف",
+      "فنون قتالية",
+      "مأساة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "the-return-of-the-corpse-king",
+    "title": "The Return of The Corpse King",
+    "url": "https://3asq.online/manga/the-return-of-the-corpse-king",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/ecf61b0f-bb4b-4865-a7a4-9407abc1ba49-480x691.png.webp",
+    "type": "مانغا",
+    "rating": "4.1",
+    "total_chapters": 21,
+    "genres": [
+      "أكشن",
+      "إيسيكاي",
+      "شياطين",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "yuusha-avan-to-gokuen-no-maou",
+    "title": "YUUSHA AVAN TO GOKUEN NO MAOU",
+    "url": "https://3asq.online/manga/yuusha-avan-to-gokuen-no-maou",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/05/001-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.5",
+    "total_chapters": 53,
+    "genres": [
+      "100%",
+      "أكشن",
+      "خيال",
+      "دراما",
+      "شونين",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "noisering",
+    "title": "Noisering",
+    "url": "https://3asq.online/manga/noisering",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/noisering-scaled.jpg",
+    "type": "مانغا",
+    "rating": "5.0",
+    "total_chapters": 9,
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "خارق للطبيعة",
+      "خيال علمي",
+      "دراما",
+      "رعب",
+      "عسكرية",
+      "علم نفس",
+      "عنف",
+      "غموض",
+      "فلسفة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "enigmatica",
+    "title": "Enigmatica",
+    "url": "https://3asq.online/manga/enigmatica",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/04/enigmatica_cover_pink-asq-hero-480-v2.webp",
+    "type": "مانغا",
+    "rating": "4.8",
+    "total_chapters": 37,
+    "genres": [
+      "أكشن",
+      "استراتيجي",
+      "تاريخ",
+      "جريمة",
+      "حرب",
+      "خيال",
+      "دراما",
+      "شونين",
+      "عسكرية",
+      "علم نفس",
+      "عنف",
+      "غموض",
+      "فلسفة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "the-backwards-house",
+    "title": "The Backwards House",
+    "url": "https://3asq.online/manga/the-backwards-house",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/the-backwards-house-cover-arabic-480x691.jpg.webp",
+    "type": "ويب-تون",
+    "rating": "5.0",
+    "total_chapters": 1,
+    "genres": [
+      "أكشن",
+      "رعب",
+      "غموض",
+      "ويب-تون"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "lookism_fedaa-chan",
+    "title": "Lookism",
+    "url": "https://3asq.online/manga/lookism_fedaa-chan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/large_Picsart_23-12-24_10-11-07-103-2-asq-grid-350-v2.webp",
+    "type": "مانهوا",
+    "rating": "4.5",
+    "total_chapters": 42,
+    "genres": [
+      "أكشن",
+      "فنون قتالية",
+      "مدرسة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "orb-on-the-movements-of-the-earth",
+    "title": "Orb: On the Movements of the Earth",
+    "url": "https://3asq.online/manga/orb-on-the-movements-of-the-earth",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/orb-cover-arabic-scaled.jpg",
+    "type": "مانغا",
+    "rating": "4.5",
+    "total_chapters": 13,
+    "genres": [
+      "100%",
+      "أكشن",
+      "اضطهاد",
+      "تاريخ",
+      "خيال",
+      "دراما",
+      "رعب",
+      "سينين",
+      "عسكرية",
+      "علم نفس",
+      "عنف",
+      "غموض",
+      "فلسفة",
+      "مأساة"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "tenkaichi-nihon-saikyou-bugeisha-ketteisen",
+    "title": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
+    "url": "https://3asq.online/manga/tenkaichi-nihon-saikyou-bugeisha-ketteisen",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/02/Picsart_26-08-15_16-14-08-619-scaled.jpg",
+    "type": "مانغا",
+    "rating": "4.5",
+    "total_chapters": 69,
+    "genres": [
+      "أكشن",
+      "تاريخ",
+      "حرب",
+      "دراما",
+      "رعب",
+      "ساموراي",
+      "سينين",
+      "شونين",
+      "عنف",
+      "غموض",
+      "فنون قتالية",
+      "نينجا"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "nippon-sangoku",
+    "title": "Nippon Sangoku",
+    "url": "https://3asq.online/manga/nippon-sangoku",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/1.jpg",
+    "type": "-",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "nippon-sangoku-2",
+    "title": "Nippon Sangoku",
+    "url": "https://3asq.online/manga/nippon-sangoku-2",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/1-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "5.0",
+    "total_chapters": 2,
+    "genres": [
+      "استراتيجي",
+      "حرب",
+      "عسكرية"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "baki-dou",
+    "title": "Baki-Dou",
+    "url": "https://3asq.online/manga/baki-dou",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/Baki-Dou-175x238.jpg",
+    "type": "مانغا",
+    "rating": "4.0",
+    "total_chapters": 3,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "رياضة",
+      "شونين",
+      "فنون قتالية"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "the-marshal-king",
+    "title": "The Marshal King",
+    "url": "https://3asq.online/manga/the-marshal-king",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 27,
+    "genres": [
+      "100%",
+      "أكشن",
+      "جريمة",
+      "خيال",
+      "شونين"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
+    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 25,
+    "genres": [
+      "100%",
+      "3asq"
     ],
     "status": "مكتمل"
   },
