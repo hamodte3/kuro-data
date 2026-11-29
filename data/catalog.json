@@ -1,36 +1,5 @@
 [
   {
-    "id": "i-will-pay-the-price-for-deceiving-you-with-my-life",
-    "title": "I Will Pay the Price for Deceiving You With My Life",
-    "url": "https://azorafly.com/series/i-will-pay-the-price-for-deceiving-you-with-my-life",
-    "cover_url": "https://storage.azorafly.com/2025/06/photo_5972233045807319435_y.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 72,
-    "genres": [
-      "انتقام",
-      "عودة بالزمن",
-      "فانتازيا",
-      "رومانسي"
-    ]
-  },
-  {
-    "id": "the-forgotten-field",
-    "title": "The Forgotten Field",
-    "url": "https://azorafly.com/series/the-forgotten-field",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/c146147d-bc65-428b-ac40-89596d8fd49c.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "7.1",
-    "total_chapters": 42,
-    "genres": [
-      "فانتازيا",
-      "دراما",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "the-youngest-has-many-secrets",
     "title": "The Youngest Has Many Secrets",
     "url": "https://azorafly.com/series/the-youngest-has-many-secrets",
@@ -224,21 +193,6 @@
       "رومانسي",
       "فانتازيا",
       "انتقام"
-    ]
-  },
-  {
-    "id": "100-days-of-nahong",
-    "title": "100 days of nahong",
-    "url": "https://azorafly.com/series/100-days-of-nahong",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/84593241-2ed3-4d11-87b8-43d55a25d399.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 31,
-    "genres": [
-      "رومانسى",
-      "سحر",
-      "كوميدي"
     ]
   },
   {
@@ -3118,23 +3072,6 @@
     ]
   },
   {
-    "id": "the-little-daughter-in-law-is-doing-everything1",
-    "title": "!The Little Daughter-In-Law Is Doing Everything",
-    "url": "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/b570b0dd-333c-420d-a737-299914f0fd34.webp",
-    "type": "مانهوا",
-    "total_chapters": 0,
-    "genres": [
-      "دراما شوجو",
-      "فانتازيا",
-      "مغامرة",
-      "كوميديا",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
-  },
-  {
     "id": "peach-heart",
     "title": "Peach Heart",
     "url": "https://azorafly.com/series/peach-heart",
@@ -3182,7 +3119,7 @@
     "cover_url": "https://storage.azorafly.com/public/upload/2026/02/21/7c48143f-6d5a-4afd-9660-34ef09b1e5e8.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.5",
+    "rating": "9.4",
     "total_chapters": 96,
     "genres": []
   },
@@ -3219,6 +3156,98 @@
     "genres": [
       "خيالي",
       "شوجو",
+      "دراما",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-little-daughter-in-law-is-doing-everything1",
+    "title": "!The Little Daughter-In-Law Is Doing Everything",
+    "url": "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/b570b0dd-333c-420d-a737-299914f0fd34.webp",
+    "type": "مانهوا",
+    "total_chapters": 1,
+    "genres": [
+      "دراما شوجو",
+      "فانتازيا",
+      "مغامرة",
+      "كوميديا",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "10.0"
+  },
+  {
+    "id": "reforming-the-villain-family",
+    "title": "Reforming the Villain Family",
+    "url": "https://azorafly.com/series/reforming-the-villain-family",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/4c3980aa-ef2c-417f-82b1-3c39345eecda.jpg",
+    "type": "مانهوا",
+    "total_chapters": 14,
+    "genres": [
+      "خيالي",
+      "اطفال",
+      "رومانسي",
+      "شوجو",
+      "كوميدي",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.9"
+  },
+  {
+    "id": "while-others-became-female-leads-in-romantic-fantasy-novels-i-became-a-closet-monster",
+    "title": "While Others Became Female Leads In Romantic Fantasy Novels, I Became A Closet Monster",
+    "url": "https://azorafly.com/series/while-others-became-female-leads-in-romantic-fantasy-novels-i-became-a-closet-monster",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/1e9dea49-6d60-484c-a6ed-3e2b5aa778a3.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.9",
+    "total_chapters": 27,
+    "genres": []
+  },
+  {
+    "id": "100-days-of-nahong",
+    "title": "100 days of nahong",
+    "url": "https://azorafly.com/series/100-days-of-nahong",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/84593241-2ed3-4d11-87b8-43d55a25d399.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 33,
+    "genres": [
+      "كوميدي",
+      "سحر",
+      "رومانسى"
+    ]
+  },
+  {
+    "id": "i-will-pay-the-price-for-deceiving-you-with-my-life",
+    "title": "I Will Pay the Price for Deceiving You With My Life",
+    "url": "https://azorafly.com/series/i-will-pay-the-price-for-deceiving-you-with-my-life",
+    "cover_url": "https://storage.azorafly.com/2025/06/photo_5972233045807319435_y.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 72,
+    "genres": [
+      "انتقام",
+      "عودة بالزمن",
+      "فانتازيا",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-forgotten-field",
+    "title": "The Forgotten Field",
+    "url": "https://azorafly.com/series/the-forgotten-field",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/c146147d-bc65-428b-ac40-89596d8fd49c.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "7.1",
+    "total_chapters": 42,
+    "genres": [
+      "فانتازيا",
       "دراما",
       "رومانسي"
     ]
@@ -4030,35 +4059,6 @@
       "دراما",
       "رومانسي"
     ]
-  },
-  {
-    "id": "while-others-became-female-leads-in-romantic-fantasy-novels-i-became-a-closet-monster",
-    "title": "While Others Became Female Leads In Romantic Fantasy Novels, I Became A Closet Monster",
-    "url": "https://azorafly.com/series/while-others-became-female-leads-in-romantic-fantasy-novels-i-became-a-closet-monster",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/1e9dea49-6d60-484c-a6ed-3e2b5aa778a3.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.9",
-    "total_chapters": 26,
-    "genres": []
-  },
-  {
-    "id": "reforming-the-villain-family",
-    "title": "Reforming the Villain Family",
-    "url": "https://azorafly.com/series/reforming-the-villain-family",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/4c3980aa-ef2c-417f-82b1-3c39345eecda.jpg",
-    "type": "مانهوا",
-    "total_chapters": 13,
-    "genres": [
-      "خيالي",
-      "اطفال",
-      "كوميدي",
-      "رومانسي",
-      "دراما",
-      "شوجو"
-    ],
-    "status": "مستمر",
-    "rating": "9.9"
   },
   {
     "id": "dear-anonymous-sponsor",
