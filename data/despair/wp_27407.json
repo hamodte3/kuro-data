@@ -5,7 +5,7 @@
   "description": "يعيش أحفاد المجرمين في الأحياء العشوائيّة، وعلى الجانب الآخر منها يُعاملون بعنصرية ملَقَّبين بالـ “قَبَليّين”، قادمٌ من تلك الأحياء صبيٌّ يدعى رودو، يعيش مع والده بالتبنّي ريغتو، ويكسب قوت يومه مستخدمًا قدراته البدنيّة المتميزة عن الآخرين، ولكن يومًا ما، يُتّهَم بجريمةٍ لم يرتكبها، فيُلقى في “الحَطَمة” والتي يخشاها حتى أهل العشوائيات.",
   "type": "مانغا",
   "status": "مستمر",
-  "last_update": "2026-09-25",
+  "last_update": "2026-11-26",
   "rating": "10.0",
   "favorites": "",
   "genres": [
@@ -4198,6 +4198,144 @@
         "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/wp_ch_29742/010.webp",
         "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/wp_ch_29742/011.webp",
         "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/wp_ch_29742/012.webp"
+      ]
+    },
+    "wp_27407-ch-172-t-666a3185-e036-4efb-8873-b9d3fd69e5ab": {
+      "name": "172",
+      "title": "Gachiakuta - 172",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page1.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page2.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page3.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page4.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page5.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page6.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page7.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page8.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page9.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page10.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172/page11.jpg"
+      ]
+    },
+    "wp_27407-ch-172.2-t-666a3185-e036-4efb-8873-b9d3fd69e5ab": {
+      "name": "172.2",
+      "title": "Gachiakuta - 172.2",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page1.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page2.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page3.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page4.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page5.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page6.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page7.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page8.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page9.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page10.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page11.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page12.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page13.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page14.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page15.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page16.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page17.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page18.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch172.2/page19.jpg"
+      ]
+    },
+    "wp_27407-ch-173-t-666a3185-e036-4efb-8873-b9d3fd69e5ab": {
+      "name": "173",
+      "title": "Gachiakuta - 173",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page1.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page2.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page3.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page4.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page5.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page6.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page7.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page8.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page9.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch173/page10.jpg"
+      ]
+    },
+    "wp_27407-ch-174-t-666a3185-e036-4efb-8873-b9d3fd69e5ab": {
+      "name": "174",
+      "title": "Gachiakuta - 174",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page1.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page2.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page3.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page4.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page5.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page6.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page7.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page8.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page9.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page10.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page11.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page12.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page13.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page14.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page15.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page16.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page17.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page18.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page19.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page20.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page21.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch174/page22.jpg"
+      ]
+    },
+    "wp_27407-ch-175-t-666a3185-e036-4efb-8873-b9d3fd69e5ab": {
+      "name": "175",
+      "title": "Gachiakuta - 175",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page1.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page2.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page3.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page4.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page5.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page6.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page7.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page8.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page9.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page10.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page11.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page12.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page13.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page14.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page15.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page16.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page17.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page18.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page19.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page20.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page21.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page22.jpg",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page23.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch175/page24.jpg"
+      ]
+    },
+    "wp_27407-ch-176-t-666a3185-e036-4efb-8873-b9d3fd69e5ab": {
+      "name": "176",
+      "title": "Gachiakuta - 176",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page1.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page2.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page3.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page4.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page5.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page6.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page7.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page8.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page9.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page10.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page11.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page12.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page13.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page14.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page15.png",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27407/team-666a3185-e036-4efb-8873-b9d3fd69e5ab/ch176/page16.jpg"
       ]
     }
   }
