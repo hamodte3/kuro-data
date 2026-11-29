@@ -616,18 +616,6 @@
     ]
   },
   {
-    "id": "wp_27457",
-    "title": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su",
-    "url": "https://despair-world.com/series/manga/shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su",
-    "cover_url": "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27457/cover.jpg",
-    "type": "مانغا",
-    "status": "مستمر",
-    "total_chapters": 147,
-    "genres": [
-      "العاب تقليدية"
-    ]
-  },
-  {
     "id": "wp_27435",
     "title": "Hectopascals",
     "url": "https://despair-world.com/series/manga/hectopascals",
@@ -644,6 +632,18 @@
       "إنتقام",
       "الحياة اليومية",
       "راشد"
+    ]
+  },
+  {
+    "id": "wp_27457",
+    "title": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su",
+    "url": "https://despair-world.com/series/manga/shangri-la-frontier-kusoge-hunter-kamige-ni-idoman-to-su",
+    "cover_url": "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_27457/cover.jpg",
+    "type": "مانغا",
+    "status": "مستمر",
+    "total_chapters": 147,
+    "genres": [
+      "العاب تقليدية"
     ]
   },
   {
@@ -1017,24 +1017,6 @@
     ]
   },
   {
-    "id": "wp_9585",
-    "title": "Pandora Hearts",
-    "url": "https://despair-world.com/series/manga/pandora-hearts",
-    "cover_url": "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_9585/cover.jpg",
-    "type": "مانغا",
-    "status": "مكتمل",
-    "total_chapters": 110,
-    "genres": [
-      "أكشن",
-      "مغامرة",
-      "دراما",
-      "خيال",
-      "شونين",
-      "رومانسي",
-      "قوة خارقة"
-    ]
-  },
-  {
     "id": "wp_16098",
     "title": "براءة يونوو",
     "url": "https://despair-world.com/series/manga/yeonwoo-s-innocence",
@@ -1050,6 +1032,24 @@
       "شريحة من الحياة",
       "نفسي",
       "مانهوا"
+    ]
+  },
+  {
+    "id": "wp_9585",
+    "title": "Pandora Hearts",
+    "url": "https://despair-world.com/series/manga/pandora-hearts",
+    "cover_url": "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_9585/cover.jpg",
+    "type": "مانغا",
+    "status": "مكتمل",
+    "total_chapters": 110,
+    "genres": [
+      "أكشن",
+      "مغامرة",
+      "دراما",
+      "خيال",
+      "شونين",
+      "رومانسي",
+      "قوة خارقة"
     ]
   },
   {
