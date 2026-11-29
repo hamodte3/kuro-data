@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-06-23",
-  "rating": "9.3",
+  "rating": "9.4",
   "genres": [
     "فانتازيا",
     "رومانسي",
     "كوميدي",
-    "دراما",
-    "شوجو"
+    "شوجو",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-white-tiger-clan's-baby-cotton-ball/chapter-45": {
+      "name": "45"
+    },
     "https://azorafly.com/series/the-white-tiger-clan's-baby-cotton-ball/chapter-44": {
       "name": "44"
     },
