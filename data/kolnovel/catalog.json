@@ -1,22 +1,5 @@
 [
   {
-    "id": "الساحر المتمرد",
-    "title": "الساحر المتمرد",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d8%b3%d8%a7%d8%ad%d8%b1-%d8%a7%d9%84%d9%85%d8%aa%d9%85%d8%b1%d8%af",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/02/IMG_20260202_160013.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "8.0",
-    "total_chapters": 2,
-    "genres": [
-      "خارق للطبيعة",
-      "خيال",
-      "سحر",
-      "غموض"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "من طائفة فنون القتال إلى طائفة صقل الخلود",
     "title": "من طائفة فنون القتال إلى طائفة صقل الخلود",
     "url": "https://kolnovel.com/series/%d9%85%d9%86-%d8%b7%d8%a7%d8%a6%d9%81%d8%a9-%d9%81%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84-%d8%a5%d9%84%d9%89-%d8%b7%d8%a7%d8%a6%d9%81%d8%a9-%d8%b5%d9%82%d9%84-%d8%a7%d9%84%d8%ae%d9%84",
@@ -1252,40 +1235,6 @@
     "status": "مستمر"
   },
   {
-    "id": "بث الرامي العبقري",
-    "title": "بث الرامي العبقري",
-    "url": "https://kolnovel.com/series/%d8%a8%d8%ab-%d8%a7%d9%84%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d8%b9%d8%a8%d9%82%d8%b1%d9%8a",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/morph_9_seconds-768x1073.gif",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "دراما",
-      "رياضة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "تسلق البرج باستخدام قدرة إيقاف الزمن",
-    "title": "تسلق البرج باستخدام قدرة إيقاف الزمن",
-    "url": "https://kolnovel.com/series/%d8%aa%d8%b3%d9%84%d9%82-%d8%a7%d9%84%d8%a8%d8%b1%d8%ac-%d8%a8%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d9%82%d8%af%d8%b1%d8%a9-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%b2%d9%85%d9%86",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/07/113225-2.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "7.5",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "سينين",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "وورم",
     "title": "وورم",
     "url": "https://kolnovel.com/series/%d9%88%d9%88%d8%b1%d9%85",
@@ -1320,61 +1269,19 @@
     ]
   },
   {
-    "id": "انتفاضة الحُمر",
-    "title": "انتفاضة الحُمر",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d8%ad%d9%8f%d9%85%d8%b1",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/12/unnamed.jpg",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "خيال علمي",
-      "مأساوي"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "حياتي كمرشد روحي في القصص المصورة الأمريكية",
     "title": "حياتي كمرشد روحي في القصص المصورة الأمريكية",
     "url": "https://kolnovel.com/series/%d8%ad%d9%8a%d8%a7%d8%aa%d9%8a-%d9%83%d9%85%d8%b1%d8%b4%d8%af-%d8%b1%d9%88%d8%ad%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d9%85%d8%b5%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85",
     "cover_url": "https://kolnovel.com/wp-content/uploads/2025/02/28472564208054505-113x150.jpeg",
     "type": "رواية",
     "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "اكشن",
-      "تناسخ",
-      "حياة مدرسية",
-      "دراما",
-      "رعب",
-      "سفر بالزمن",
-      "غموض",
-      "فانتازيا",
-      "فانفيك"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "الليتش المجنون",
-    "title": "الليتش المجنون",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%84%d9%8a%d8%aa%d8%b4-%d8%a7%d9%84%d9%85%d8%ac%d9%86%d9%88%d9%86",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2021/03/113272.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
+    "rating": "7.5",
     "total_chapters": 24,
     "genres": [
       "أكشن",
-      "حريم",
-      "خيال علمي",
-      "سينن",
-      "كوميديا",
-      "مغامرة",
-      "ناضج"
+      "تناسخ",
+      "حياة مدرسية",
+      "دراما"
     ],
     "status": "مستمر"
   },
@@ -1385,15 +1292,13 @@
     "cover_url": "https://kolnovel.com/wp-content/uploads/2025/01/بدون-اسم72.png",
     "type": "رواية",
     "is_novel": true,
-    "rating": "",
+    "rating": "8.0",
     "total_chapters": 24,
     "genres": [
       "أكشن",
       "خيال",
       "شريحة من الحياة",
-      "شيانشيا",
-      "مغامرة",
-      "ووشيا"
+      "شيانشيا"
     ],
     "status": "مستمر"
   },
@@ -1401,19 +1306,16 @@
     "id": "المحرر شخصية إضافية في الرواية",
     "title": "المحرر شخصية إضافية في الرواية",
     "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%85%d8%ad%d8%b1%d8%b1-%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d8%a5%d8%b6%d8%a7%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d9%8a%d8%a9",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/02/resource_1-111x150.jpg",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/02/resource_1.jpg",
     "type": "رواية",
     "is_novel": true,
-    "rating": "",
+    "rating": "8.5",
     "total_chapters": 24,
     "genres": [
       "أكشن",
       "خيال",
       "دراما",
-      "سينين",
-      "شريحة من الحياة",
-      "مغامرات",
-      "نفسي"
+      "سينين"
     ],
     "status": "مستمر"
   },
@@ -1424,20 +1326,13 @@
     "cover_url": "https://kolnovel.com/wp-content/uploads/2026/10/Crimson_World_Tree_Showdown.png",
     "type": "رواية",
     "is_novel": true,
-    "rating": "",
+    "rating": "7.6",
     "total_chapters": 24,
     "genres": [
       "أعراق",
       "بطل مضاد",
       "بناء مملكة",
-      "حرب",
-      "حرب بين النجوم",
-      "زراعة",
-      "سلالة نادرة",
-      "غير بشري",
-      "فضاء",
-      "مأساة",
-      "نظام"
+      "حرب"
     ],
     "status": "مستمر"
   },
@@ -1536,79 +1431,6 @@
     ]
   },
   {
-    "id": "غوامض النبلاء",
-    "title": "غوامض النبلاء",
-    "url": "https://kolnovel.com/series/%d8%ba%d9%88%d8%a7%d9%85%d8%b6-%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/بدون-اسم151_20260929090619.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "دراما",
-      "غموض"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "ملحمة سليل الخوف",
-    "title": "ملحمة سليل الخوف",
-    "url": "https://kolnovel.com/series/%d9%85%d9%84%d8%ad%d9%85%d8%a9-%d8%b3%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%ae%d9%88%d9%81",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/12/file_000000005ff481f483b5f5169a41cb01-125x150.webp",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "خيال علمي",
-      "رعب",
-      "سحر",
-      "غموض",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "كتاب المئة حياة",
-    "title": "كتاب المئة حياة",
-    "url": "https://kolnovel.com/series/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d8%ad%d9%8a%d8%a7%d8%a9",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/بدون-اسم124_20260822084136.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "تناسخ",
-      "خيال",
-      "زراعة",
-      "فنون قتال",
-      "نظام"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "ملك قد لا يعود",
-    "title": "ملك قد لا يعود",
-    "url": "https://kolnovel.com/series/%d9%85%d9%84%d9%83-%d9%82%d8%af-%d9%84%d8%a7-%d9%8a%d8%b9%d9%88%d8%af",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/06/AKMNR_2MG-1.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "خيال مظلم",
-      "دراما",
-      "سحر",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "ما نسيه العالم",
     "title": "ما نسيه العالم",
     "url": "https://kolnovel.com/series/%d9%85%d8%a7-%d9%86%d8%b3%d9%8a%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
@@ -1629,28 +1451,6 @@
       "مؤامرة",
       "ماساة",
       "نفسي"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "كيف أعاد بطل واقعي بناء المملكة",
-    "title": "كيف أعاد بطل واقعي بناء المملكة",
-    "url": "https://kolnovel.com/series/%d9%83%d9%8a%d9%81-%d8%a3%d8%b9%d8%a7%d8%af-%d8%a8%d8%b7%d9%84-%d9%88%d8%a7%d9%82%d8%b9%d9%8a-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/RealistHero-LN-v03-Cover.jpg",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "حريم",
-      "خيال",
-      "دراما",
-      "رومانسية",
-      "سياسة",
-      "عسكرية",
-      "كوميديا",
-      "مغامرة"
     ],
     "status": "مستمر"
   },
@@ -1719,6 +1519,210 @@
       "شوانهوان",
       "شيانشيا",
       "فنون قتال"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "ملك قد لا يعود",
+    "title": "ملك قد لا يعود",
+    "url": "https://kolnovel.com/series/%d9%85%d9%84%d9%83-%d9%82%d8%af-%d9%84%d8%a7-%d9%8a%d8%b9%d9%88%d8%af",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/06/AKMNR_2MG-1.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "خيال مظلم",
+      "دراما",
+      "سحر",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "الليتش المجنون",
+    "title": "الليتش المجنون",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%84%d9%8a%d8%aa%d8%b4-%d8%a7%d9%84%d9%85%d8%ac%d9%86%d9%88%d9%86",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2021/03/113272.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "حريم",
+      "خيال علمي",
+      "سينن",
+      "كوميديا",
+      "مغامرة",
+      "ناضج"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "تسلق البرج باستخدام قدرة إيقاف الزمن",
+    "title": "تسلق البرج باستخدام قدرة إيقاف الزمن",
+    "url": "https://kolnovel.com/series/%d8%aa%d8%b3%d9%84%d9%82-%d8%a7%d9%84%d8%a8%d8%b1%d8%ac-%d8%a8%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d9%82%d8%af%d8%b1%d8%a9-%d8%a5%d9%8a%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%b2%d9%85%d9%86",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/07/113225-2.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "سينين",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "اله القتال آسورا",
+    "title": "اله القتال آسورا",
+    "url": "https://kolnovel.com/series/martial-god-asura",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2020/10/martial-god-asura-volume-1.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "رومانسي",
+      "فنون القتال",
+      "ناضج"
+    ]
+  },
+  {
+    "id": "بث الرامي العبقري",
+    "title": "بث الرامي العبقري",
+    "url": "https://kolnovel.com/series/%d8%a8%d8%ab-%d8%a7%d9%84%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d8%b9%d8%a8%d9%82%d8%b1%d9%8a",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/morph_9_seconds-768x1073.gif",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "دراما",
+      "رياضة",
+      "شونين",
+      "فنون قتال",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "كيف أعاد بطل واقعي بناء المملكة",
+    "title": "كيف أعاد بطل واقعي بناء المملكة",
+    "url": "https://kolnovel.com/series/%d9%83%d9%8a%d9%81-%d8%a3%d8%b9%d8%a7%d8%af-%d8%a8%d8%b7%d9%84-%d9%88%d8%a7%d9%82%d8%b9%d9%8a-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/RealistHero-LN-v03-Cover.jpg",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "حريم",
+      "خيال",
+      "دراما",
+      "رومانسية",
+      "سياسة",
+      "عسكرية",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "غوامض النبلاء",
+    "title": "غوامض النبلاء",
+    "url": "https://kolnovel.com/series/%d8%ba%d9%88%d8%a7%d9%85%d8%b6-%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/بدون-اسم151_20260929090619.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "دراما",
+      "غموض"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "كتاب المئة حياة",
+    "title": "كتاب المئة حياة",
+    "url": "https://kolnovel.com/series/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d8%ad%d9%8a%d8%a7%d8%a9",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/بدون-اسم124_20260822084136.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "تناسخ",
+      "خيال",
+      "زراعة",
+      "فنون قتال",
+      "نظام"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "انتفاضة الحُمر",
+    "title": "انتفاضة الحُمر",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d8%ad%d9%8f%d9%85%d8%b1",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/12/unnamed-768x983.jpg",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "خيال علمي",
+      "مأساوي",
+      "ناضج"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "ملحمة سليل الخوف",
+    "title": "ملحمة سليل الخوف",
+    "url": "https://kolnovel.com/series/%d9%85%d9%84%d8%ad%d9%85%d8%a9-%d8%b3%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%ae%d9%88%d9%81",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/12/file_000000005ff481f483b5f5169a41cb01-125x150.webp",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "خيال علمي",
+      "رعب",
+      "سحر",
+      "غموض",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "الساحر المتمرد",
+    "title": "الساحر المتمرد",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d8%b3%d8%a7%d8%ad%d8%b1-%d8%a7%d9%84%d9%85%d8%aa%d9%85%d8%b1%d8%af",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/02/IMG_20260202_160013.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "8.0",
+    "total_chapters": 2,
+    "genres": [
+      "خارق للطبيعة",
+      "خيال",
+      "سحر",
+      "غموض"
     ],
     "status": "مستمر"
   },
@@ -4515,23 +4519,6 @@
       "فنون قتال",
       "كوميديا",
       "مغامرة"
-    ]
-  },
-  {
-    "id": "اله القتال آسورا",
-    "title": "اله القتال آسورا",
-    "url": "https://kolnovel.com/series/martial-god-asura",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2020/10/martial-god-asura-volume-1.jpg",
-    "type": "رواية",
-    "status": "متوقف مؤقتاً",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 51,
-    "genres": [
-      "أكشن",
-      "رومانسي",
-      "فنون القتال",
-      "ناضج"
     ]
   },
   {
