@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-05-07",
-  "rating": "4.6",
+  "rating": "4.8",
   "genres": [
-    "خيال",
+    "دراما",
     "رومانسي",
-    "دراما"
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/high-society/chapter-108": {
+      "name": "108"
+    },
     "https://azorafly.com/series/high-society/chapter-107": {
       "name": "107"
     },

@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-07-18",
-  "rating": "7.6",
+  "rating": "7.4",
   "genres": [
-    "رومانسي",
     "شوجو",
-    "انتقام"
+    "انتقام",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-mansion-awaits-spring1/chapter-44": {
+      "name": "44"
+    },
     "https://azorafly.com/series/the-mansion-awaits-spring1/chapter-43": {
       "name": "43"
     },

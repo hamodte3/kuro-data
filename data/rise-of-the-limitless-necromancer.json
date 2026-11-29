@@ -6,15 +6,21 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-07-05",
-  "rating": "7.8",
+  "rating": "8.0",
   "genres": [
     "اكشن",
     "مستحضر ارواح",
-    "عالم اخر",
-    "فانتازيا"
+    "فانتازيا",
+    "عالم اخر"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/rise-of-the-limitless-necromancer/chapter-53": {
+      "name": "53"
+    },
+    "https://azorafly.com/series/rise-of-the-limitless-necromancer/chapter-52": {
+      "name": "52"
+    },
     "https://azorafly.com/series/rise-of-the-limitless-necromancer/chapter-51": {
       "name": "51"
     },

@@ -9,12 +9,15 @@
   "rating": "7.2",
   "genres": [
     "عائلي",
-    "كوميدي",
     "شوجو",
-    "رومانسي"
+    "رومانسي",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/raised-by-villains/chapter-167": {
+      "name": "167"
+    },
     "https://azorafly.com/series/raised-by-villains/chapter-166": {
       "name": "166"
     },
