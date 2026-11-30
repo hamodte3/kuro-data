@@ -9,12 +9,15 @@
   "rating": "9.9",
   "genres": [
     "اكشن",
-    "كوميدي",
+    "فنتازيا",
     "رومانسى",
-    "فنتازيا"
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/save-the-sunfish-princess/chapter-10": {
+      "name": "10"
+    },
     "https://azorafly.com/series/save-the-sunfish-princess/chapter-9": {
       "name": "9"
     },

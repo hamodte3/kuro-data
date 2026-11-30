@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-10-11",
-  "rating": "9.9",
+  "rating": "9.3",
   "genres": [
+    "فنتازيا",
     "رومانسى",
-    "دراما",
-    "فنتازيا"
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-unfilial-heir-who-tries-to-kill-me-tempts-me/chapter-30": {
+      "name": "30"
+    },
     "https://azorafly.com/series/the-unfilial-heir-who-tries-to-kill-me-tempts-me/chapter-29": {
       "name": "29"
     },

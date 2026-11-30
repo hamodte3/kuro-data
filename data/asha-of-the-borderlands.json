@@ -6,14 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-09-14",
-  "rating": "9.9",
+  "rating": "10.0",
   "genres": [
+    "فنتازيا",
     "رومانسى",
-    "دراما",
-    "فنتازيا"
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/asha-of-the-borderlands/chapter-26": {
+      "name": "26"
+    },
+    "https://azorafly.com/series/asha-of-the-borderlands/chapter-25": {
+      "name": "25"
+    },
     "https://azorafly.com/series/asha-of-the-borderlands/chapter-24": {
       "name": "24"
     },
