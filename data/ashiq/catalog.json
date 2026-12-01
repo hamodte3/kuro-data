@@ -1147,31 +1147,6 @@
     "status": "مستمر"
   },
   {
-    "id": "persona-5",
-    "title": "Persona 5",
-    "url": "https://3asq.online/manga/persona-5",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/08/Persona5cover-copy-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.6",
-    "total_chapters": 3,
-    "genres": [
-      "أكشن",
-      "العاب",
-      "جريمة",
-      "خارق للطبيعة",
-      "خيال",
-      "دراما",
-      "شونين",
-      "علم نفس",
-      "غموض",
-      "قوى خارقة",
-      "كوميديا",
-      "مدرسة",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "trump",
     "title": "TRUMP",
     "url": "https://3asq.online/manga/trump",
@@ -1494,7 +1469,7 @@
     "id": "witchriv",
     "title": "WITCHRIV",
     "url": "https://3asq.online/manga/witchriv",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/01/p-0000-480x691.jpg.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/01/p-0000-525x714.jpg.webp",
     "type": "مانغا",
     "rating": "4.3",
     "total_chapters": 30,
@@ -1539,25 +1514,6 @@
       "رعب",
       "شونين",
       "فلسفة",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "pokemon-adventures",
-    "title": "Pokémon Adventures",
-    "url": "https://3asq.online/manga/pokemon-adventures",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/Pokemon-Manga-Arabic-Cover-صفحة-العمل-no-arrows.jpg",
-    "type": "مانغا",
-    "rating": "4.9",
-    "total_chapters": 8,
-    "genres": [
-      "أكشن",
-      "استراتيجي",
-      "العاب",
-      "خارق للطبيعة",
-      "خيال",
       "كوميديا",
       "مغامرة"
     ],
@@ -1679,7 +1635,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-480x691.jpg.webp",
     "type": "مانغا",
     "rating": "4.7",
-    "total_chapters": 150,
+    "total_chapters": 151,
     "genres": [
       "أكشن",
       "تاريخ",
@@ -1726,70 +1682,6 @@
       "شونين",
       "كوميديا",
       "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "noisering",
-    "title": "Noisering",
-    "url": "https://3asq.online/manga/noisering",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/noisering-scaled.jpg",
-    "type": "مانغا",
-    "rating": "5.0",
-    "total_chapters": 9,
-    "genres": [
-      "أكشن",
-      "جريمة",
-      "خارق للطبيعة",
-      "خيال علمي",
-      "دراما",
-      "رعب",
-      "عسكرية",
-      "علم نفس",
-      "عنف",
-      "غموض",
-      "فلسفة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "enigmatica",
-    "title": "Enigmatica",
-    "url": "https://3asq.online/manga/enigmatica",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/04/enigmatica_cover_pink-asq-hero-480-v2.webp",
-    "type": "مانغا",
-    "rating": "4.8",
-    "total_chapters": 37,
-    "genres": [
-      "أكشن",
-      "استراتيجي",
-      "تاريخ",
-      "جريمة",
-      "حرب",
-      "خيال",
-      "دراما",
-      "شونين",
-      "عسكرية",
-      "علم نفس",
-      "عنف",
-      "غموض",
-      "فلسفة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "the-backwards-house",
-    "title": "The Backwards House",
-    "url": "https://3asq.online/manga/the-backwards-house",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/the-backwards-house-cover-arabic-480x691.jpg.webp",
-    "type": "ويب-تون",
-    "rating": "5.0",
-    "total_chapters": 1,
-    "genres": [
-      "أكشن",
-      "رعب",
-      "غموض",
-      "ويب-تون"
     ],
     "status": "مستمر"
   },
@@ -1865,11 +1757,119 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2026/11/1-480x691.jpg.webp",
     "type": "مانغا",
     "rating": "5.0",
-    "total_chapters": 21,
+    "total_chapters": 22,
     "genres": [
       "استراتيجي",
       "حرب",
       "عسكرية"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "the-backwards-house",
+    "title": "The Backwards House",
+    "url": "https://3asq.online/manga/the-backwards-house",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/the-backwards-house-cover-arabic-480x691.jpg.webp",
+    "type": "ويب-تون",
+    "rating": "5.0",
+    "total_chapters": 1,
+    "genres": [
+      "أكشن",
+      "رعب",
+      "غموض",
+      "ويب-تون"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "pokemon-adventures",
+    "title": "Pokémon Adventures",
+    "url": "https://3asq.online/manga/pokemon-adventures",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/Pokemon-Manga-Arabic-Cover-صفحة-العمل-no-arrows.jpg",
+    "type": "مانغا",
+    "rating": "4.9",
+    "total_chapters": 8,
+    "genres": [
+      "أكشن",
+      "استراتيجي",
+      "العاب",
+      "خارق للطبيعة",
+      "خيال",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "enigmatica",
+    "title": "Enigmatica",
+    "url": "https://3asq.online/manga/enigmatica",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/04/enigmatica_cover_pink-asq-hero-480-v2.webp",
+    "type": "مانغا",
+    "rating": "4.8",
+    "total_chapters": 37,
+    "genres": [
+      "أكشن",
+      "استراتيجي",
+      "تاريخ",
+      "جريمة",
+      "حرب",
+      "خيال",
+      "دراما",
+      "شونين",
+      "عسكرية",
+      "علم نفس",
+      "عنف",
+      "غموض",
+      "فلسفة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "noisering",
+    "title": "Noisering",
+    "url": "https://3asq.online/manga/noisering",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/noisering-scaled.jpg",
+    "type": "مانغا",
+    "rating": "5.0",
+    "total_chapters": 10,
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "خارق للطبيعة",
+      "خيال علمي",
+      "دراما",
+      "رعب",
+      "عسكرية",
+      "علم نفس",
+      "عنف",
+      "غموض",
+      "فلسفة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "persona-5",
+    "title": "Persona 5",
+    "url": "https://3asq.online/manga/persona-5",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/08/Persona5cover-copy.jpg",
+    "type": "مانغا",
+    "rating": "4.6",
+    "total_chapters": 4,
+    "genres": [
+      "أكشن",
+      "العاب",
+      "جريمة",
+      "خارق للطبيعة",
+      "خيال",
+      "دراما",
+      "شونين",
+      "علم نفس",
+      "غموض",
+      "قوى خارقة",
+      "كوميديا",
+      "مدرسة",
+      "مغامرة"
     ],
     "status": "مستمر"
   },

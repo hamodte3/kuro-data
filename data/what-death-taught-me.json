@@ -8,12 +8,15 @@
   "last_update": "2026-05-07",
   "rating": "8.5",
   "genres": [
-    "رومانسي",
     "انتقام",
-    "دراما"
+    "دراما",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/what-death-taught-me/chapter-54": {
+      "name": "54"
+    },
     "https://azorafly.com/series/what-death-taught-me/chapter-53": {
       "name": "53"
     },
