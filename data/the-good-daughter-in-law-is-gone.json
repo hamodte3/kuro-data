@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-10-27",
-  "rating": "9.7",
+  "rating": "9.4",
   "genres": [
-    "رومانسى",
     "دراما",
+    "رومانسى",
     "فنتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-good-daughter-in-law-is-gone/chapter-25": {
+      "name": "25"
+    },
     "https://azorafly.com/series/the-good-daughter-in-law-is-gone/chapter-24": {
       "name": "24"
     },

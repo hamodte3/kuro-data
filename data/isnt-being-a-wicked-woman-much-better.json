@@ -9,13 +9,19 @@
   "rating": "9.8",
   "genres": [
     "تجسد",
-    "شوجو",
-    "خيال",
     "دراما",
+    "خيال",
+    "شوجو",
     "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/isnt-being-a-wicked-woman-much-better/chapter-112": {
+      "name": "112"
+    },
+    "https://azorafly.com/series/isnt-being-a-wicked-woman-much-better/chapter-111": {
+      "name": "111"
+    },
     "https://azorafly.com/series/isnt-being-a-wicked-woman-much-better/chapter-110": {
       "name": "110"
     },
