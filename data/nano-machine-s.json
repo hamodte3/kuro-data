@@ -5,20 +5,23 @@
   "description": "تتغير حياة \"تشون يون وون\" بعد أن يتم غرس آلة نانو في جسده، من قبل سليل خرج من المستقبل. عندها تبدأ قصة صعوده التي لا يمكن وقفها!",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-09-14",
-  "rating": "9.7",
+  "last_update": "2026-11-29",
+  "rating": "9.6",
   "genres": [
-    "مانهوا",
     "خارق للطبيعة",
+    "مانهوا",
     "اسبوعي",
-    "إثارة",
-    "مميز",
     "غموض",
     "مغامرات",
-    "أكشن"
+    "أكشن",
+    "إثارة",
+    "مميز"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/nano-machine-s/chapter-341": {
+      "name": "341"
+    },
     "https://azorafly.com/series/nano-machine-s/chapter-340": {
       "name": "340"
     },

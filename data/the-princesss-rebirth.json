@@ -6,7 +6,7 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-10-29",
-  "rating": "9.6",
+  "rating": "9.7",
   "genres": [
     "دموي",
     "فنتازيا",
@@ -15,6 +15,9 @@
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-princesss-rebirth/chapter-91": {
+      "name": "91"
+    },
     "https://azorafly.com/series/the-princesss-rebirth/chapter-90": {
       "name": "90"
     },

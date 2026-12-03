@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-07-29",
-  "rating": "10.0",
+  "rating": "9.5",
   "genres": [
-    "رومانسى",
     "دراما",
-    "فنتازيا"
+    "فنتازيا",
+    "رومانسى"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/after-resignation-i-refuse-the-obsession-from-the-male-leads/chapter-35": {
+      "name": "35"
+    },
     "https://azorafly.com/series/after-resignation-i-refuse-the-obsession-from-the-male-leads/chapter-34": {
       "name": "34"
     },

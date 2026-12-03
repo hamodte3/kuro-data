@@ -6,14 +6,23 @@
   "type": "مانهوا",
   "status": "مكتمل",
   "last_update": "2026-05-07",
-  "rating": "9.7",
+  "rating": "9.6",
   "genres": [
-    "رومانسي",
     "دراما",
-    "خيال"
+    "خيال",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-think-i-have-transmigrated-somewhere/chapter-114": {
+      "name": "114"
+    },
+    "https://azorafly.com/series/i-think-i-have-transmigrated-somewhere/chapter-113_01": {
+      "name": "113"
+    },
+    "https://azorafly.com/series/i-think-i-have-transmigrated-somewhere/chapter-112": {
+      "name": "112"
+    },
     "https://azorafly.com/series/i-think-i-have-transmigrated-somewhere/chapter-111": {
       "name": "111"
     },

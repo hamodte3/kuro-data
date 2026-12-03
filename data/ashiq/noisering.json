@@ -6,7 +6,7 @@
   "type": "مانغا",
   "status": "مستمر",
   "rating": "5.0",
-  "favorites": "6",
+  "favorites": "7",
   "genres": [
     "أكشن",
     "جريمة",
@@ -54,6 +54,9 @@
     },
     "https://3asq.online/manga/noisering/11": {
       "name": "11"
+    },
+    "https://3asq.online/manga/noisering/12": {
+      "name": "12"
     }
   }
 }

@@ -6,17 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-10-26",
-  "rating": "8.4",
+  "rating": "8.5",
   "genres": [
-    "فنون قتالية",
-    "أكشن",
     "مغامرات",
-    "شونين",
+    "أكشن",
     "مميز",
-    "خيال"
+    "شونين",
+    "خيال",
+    "فنون قتالية"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-world-after-the-fall/chapter-261": {
+      "name": "261"
+    },
     "https://azorafly.com/series/the-world-after-the-fall/chapter-260": {
       "name": "260"
     },

@@ -8,15 +8,18 @@
   "last_update": "2026-07-21",
   "rating": "9.6",
   "genres": [
-    "أكشن",
-    "سحر",
-    "مغامرة",
-    "شونين",
     "دراما",
-    "خيال"
+    "أكشن",
+    "شونين",
+    "خيال",
+    "سحر",
+    "مغامرة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/infinite-mage/chapter-196": {
+      "name": "196"
+    },
     "https://azorafly.com/series/infinite-mage/chapter-195": {
       "name": "195"
     },
