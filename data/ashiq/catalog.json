@@ -1,19 +1,5 @@
 [
   {
-    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
-    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 25,
-    "genres": [
-      "100%",
-      "3asq"
-    ],
-    "status": "مكتمل"
-  },
-  {
     "id": "gintama",
     "title": "Gintama",
     "url": "https://3asq.online/manga/gintama",
@@ -1485,7 +1471,7 @@
     "id": "d-gray-man",
     "title": "D.Gray-man",
     "url": "https://3asq.online/manga/d-gray-man",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/D.Gray-man-VOL16-scaled.jpg",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/09/D.Gray-man-VOL16-175x238.jpg",
     "type": "مانغا",
     "rating": "3.8",
     "total_chapters": 5,
@@ -1872,6 +1858,31 @@
       "مدرسة"
     ],
     "status": "مستمر"
+  },
+  {
+    "id": "skip-beat-2",
+    "title": "!Skip Beat",
+    "url": "https://3asq.online/manga/skip-beat-2",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/skip-beat-vol-40-9781421598291_hr-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "",
+    "total_chapters": 1,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
+    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 25,
+    "genres": [
+      "100%",
+      "3asq"
+    ],
+    "status": "مكتمل"
   },
   {
     "id": "nippon-sangoku",
