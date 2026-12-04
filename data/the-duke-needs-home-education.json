@@ -9,14 +9,17 @@
   "rating": "9.3",
   "genres": [
     "رعاية اطفال",
-    "فانتازيا",
-    "كوميدي",
-    "خيال",
+    "شوجو",
     "رومانسي",
-    "شوجو"
+    "كوميدي",
+    "فانتازيا",
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-duke-needs-home-education/chapter-76": {
+      "name": "76"
+    },
     "https://azorafly.com/series/the-duke-needs-home-education/chapter-75": {
       "name": "75"
     },

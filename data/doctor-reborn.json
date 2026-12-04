@@ -8,18 +8,21 @@
   "last_update": "2026-05-07",
   "rating": "9.3",
   "genres": [
-    "زمكاني",
     "اسبوعي",
-    "إثارة",
-    "إعادة إحياء",
-    "شونين",
+    "زمكاني",
     "دراما",
     "فنون قتالية",
+    "إعادة إحياء",
     "أكشن",
+    "شونين",
+    "إثارة",
     "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/doctor-reborn/chapter-254": {
+      "name": "254"
+    },
     "https://azorafly.com/series/doctor-reborn/chapter-253": {
       "name": "253"
     },

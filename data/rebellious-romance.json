@@ -9,12 +9,15 @@
   "rating": "9.7",
   "genres": [
     "دراما",
-    "خيال",
+    "رومانسي",
     "كوميدي",
-    "رومانسي"
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/rebellious-romance/chapter-39": {
+      "name": "39"
+    },
     "https://azorafly.com/series/rebellious-romance/chapter-38": {
       "name": "38"
     },

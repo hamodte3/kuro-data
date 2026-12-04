@@ -8,15 +8,18 @@
   "last_update": "2026-10-26",
   "rating": "9.8",
   "genres": [
-    "ويبتون",
     "اسبوعي",
+    "ويبتون",
     "مميز",
-    "أكشن",
     "مغامرات",
-    "كوميدي"
+    "كوميدي",
+    "أكشن"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/overgeared-12/chapter-351": {
+      "name": "351"
+    },
     "https://azorafly.com/series/overgeared-12/chapter-350": {
       "name": "350"
     },

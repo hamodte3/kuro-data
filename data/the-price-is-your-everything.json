@@ -8,13 +8,16 @@
   "last_update": "2026-08-03",
   "rating": "9.3",
   "genres": [
-    "فانتازيا",
     "دراما",
+    "فانتازيا",
     "خيال",
     "انتقام"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-price-is-your-everything/chapter-135": {
+      "name": "135"
+    },
     "https://azorafly.com/series/the-price-is-your-everything/chapter-134": {
       "name": "134"
     },
