@@ -1615,7 +1615,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-hero-480-v2.webp",
     "type": "مانغا",
     "rating": "4.7",
-    "total_chapters": 450,
+    "total_chapters": 451,
     "genres": [
       "100%",
       "3asq",
@@ -1682,21 +1682,6 @@
       "شونين",
       "كوميديا",
       "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "lookism_fedaa-chan",
-    "title": "Lookism",
-    "url": "https://3asq.online/manga/lookism_fedaa-chan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/large_Picsart_23-12-24_10-11-07-103-2-asq-grid-350-v2.webp",
-    "type": "مانهوا",
-    "rating": "4.5",
-    "total_chapters": 42,
-    "genres": [
-      "أكشن",
-      "فنون قتالية",
-      "مدرسة"
     ],
     "status": "مستمر"
   },
@@ -1832,7 +1817,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2026/09/noisering-scaled.jpg",
     "type": "مانغا",
     "rating": "5.0",
-    "total_chapters": 12,
+    "total_chapters": 13,
     "genres": [
       "أكشن",
       "جريمة",
@@ -1870,6 +1855,21 @@
       "كوميديا",
       "مدرسة",
       "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "lookism_fedaa-chan",
+    "title": "Lookism",
+    "url": "https://3asq.online/manga/lookism_fedaa-chan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/large_Picsart_23-12-24_10-11-07-103-2-asq-grid-350-v2.webp",
+    "type": "مانهوا",
+    "rating": "4.5",
+    "total_chapters": 43,
+    "genres": [
+      "أكشن",
+      "فنون قتالية",
+      "مدرسة"
     ],
     "status": "مستمر"
   },

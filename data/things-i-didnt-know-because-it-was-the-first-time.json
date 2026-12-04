@@ -6,14 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-05-07",
-  "rating": "9.9",
+  "rating": "9.4",
   "genres": [
     "فانتازيا",
-    "تاريخي",
-    "رومانسي"
+    "رومانسي",
+    "تاريخي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/things-i-didnt-know-because-it-was-the-first-time/chapter-48": {
+      "name": "48"
+    },
+    "https://azorafly.com/series/things-i-didnt-know-because-it-was-the-first-time/chapter-47": {
+      "name": "47"
+    },
     "https://azorafly.com/series/things-i-didnt-know-because-it-was-the-first-time/chapter-46": {
       "name": "46"
     },

@@ -9,12 +9,15 @@
   "rating": "9.5",
   "genres": [
     "خيالي",
-    "شوجو",
     "رومانسي",
+    "شوجو",
     "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/honey-why-cant-we-get-a-divorce/chapter-113": {
+      "name": "113"
+    },
     "https://azorafly.com/series/honey-why-cant-we-get-a-divorce/chapter-112": {
       "name": "112"
     },
