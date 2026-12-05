@@ -566,23 +566,6 @@
     "status": "مستمر"
   },
   {
-    "id": "الخلود الملعون",
-    "title": "الخلود الملعون",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af-%d8%a7%d9%84%d9%85%d9%84%d8%b9%d9%88%d9%86",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2024/04/4_20240928135218.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "8.0",
-    "total_chapters": 2,
-    "genres": [
-      "أكشن",
-      "شيانشيا",
-      "فنون قتال",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "احمل خاتم إلدن",
     "title": "احمل خاتم إلدن",
     "url": "https://kolnovel.com/series/%d8%a7%d8%ad%d9%85%d9%84-%d8%ae%d8%a7%d8%aa%d9%85-%d8%a5%d9%84%d8%af%d9%86",
@@ -1338,7 +1321,7 @@
     "id": "انتفاضة الحُمر",
     "title": "انتفاضة الحُمر",
     "url": "https://kolnovel.com/series/%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d8%ad%d9%8f%d9%85%d8%b1",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/12/unnamed-768x983.jpg",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/12/unnamed.jpg",
     "type": "رواية",
     "is_novel": true,
     "rating": "",
@@ -1347,8 +1330,7 @@
       "أكشن",
       "خيال",
       "خيال علمي",
-      "مأساوي",
-      "ناضج"
+      "مأساوي"
     ],
     "status": "مستمر"
   },
@@ -1585,23 +1567,6 @@
     "status": "مستمر"
   },
   {
-    "id": "اليونان في العصر البرونزي",
-    "title": "اليونان في العصر البرونزي",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d9%86%d8%b2%d9%8a",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_de128404-1977-46ab-8096-275d01192781-85x150.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 18,
-    "genres": [
-      "غموض",
-      "فانتازيا",
-      "مغامرة",
-      "ميثولوجيا"
-    ]
-  },
-  {
     "id": "كتاب المئة حياة",
     "title": "كتاب المئة حياة",
     "url": "https://kolnovel.com/series/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d8%ad%d9%8a%d8%a7%d8%a9",
@@ -1617,24 +1582,6 @@
       "زراعة",
       "فنون قتال",
       "نظام"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "التناسخ اللعين",
-    "title": "التناسخ اللعين",
-    "url": "https://kolnovel.com/series/damn-reincarnation",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2022/07/p_2440k872b1-1-768x1077.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "شونين",
-      "غموض",
-      "مأساوي",
-      "نفسي"
     ],
     "status": "مستمر"
   },
@@ -1717,6 +1664,58 @@
       "غموض",
       "فناء",
       "نفسي"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "التناسخ اللعين",
+    "title": "التناسخ اللعين",
+    "url": "https://kolnovel.com/series/damn-reincarnation",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2022/07/p_2440k872b1-1-768x1077.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "شونين",
+      "غموض",
+      "مأساوي",
+      "نفسي"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "اليونان في العصر البرونزي",
+    "title": "اليونان في العصر البرونزي",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d9%86%d8%b2%d9%8a",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_de128404-1977-46ab-8096-275d01192781-85x150.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 20,
+    "genres": [
+      "غموض",
+      "فانتازيا",
+      "مغامرة",
+      "ميثولوجيا"
+    ]
+  },
+  {
+    "id": "الخلود الملعون",
+    "title": "الخلود الملعون",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af-%d8%a7%d9%84%d9%85%d9%84%d8%b9%d9%88%d9%86",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2024/04/4_20240928135218-1152x1536.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "أكشن",
+      "شيانشيا",
+      "فنون قتال",
+      "مغامرة"
     ],
     "status": "مستمر"
   },

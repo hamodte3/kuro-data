@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-05-07",
-  "rating": "10.0",
+  "rating": "7.0",
   "genres": [
     "عصري",
     "مأساوي",
     "هوس",
-    "تشويق",
-    "رومانسي"
+    "رومانسي",
+    "تشويق"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/love-obsession-syndrome/chapter-51": {
+      "name": "51"
+    },
     "https://azorafly.com/series/love-obsession-syndrome/chapter-50": {
       "name": "50"
     },
