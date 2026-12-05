@@ -8,14 +8,17 @@
   "last_update": "2026-05-07",
   "rating": "9.7",
   "genres": [
-    "مغامرة",
+    "دراما",
+    "كوميدي",
     "أكشن",
     "خيال",
-    "كوميدي",
-    "دراما"
+    "مغامرة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/black-haze-remake/chapter-101": {
+      "name": "101"
+    },
     "https://azorafly.com/series/black-haze-remake/chapter-100": {
       "name": "100"
     },

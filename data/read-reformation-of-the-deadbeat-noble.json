@@ -9,14 +9,17 @@
   "rating": "10.0",
   "genres": [
     "اسبوعي",
-    "سحر",
     "تاريخي",
+    "مغامرات",
+    "سحر",
     "أكشن",
-    "خيال",
-    "مغامرات"
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/read-reformation-of-the-deadbeat-noble/chapter-171": {
+      "name": "171"
+    },
     "https://azorafly.com/series/read-reformation-of-the-deadbeat-noble/chapter-170": {
       "name": "170"
     },

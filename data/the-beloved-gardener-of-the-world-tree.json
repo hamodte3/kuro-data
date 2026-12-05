@@ -6,14 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-07-10",
-  "rating": "10.0",
+  "rating": "9.8",
   "genres": [
     "ايسكاي",
-    "فانتازيا",
-    "رومانسي"
+    "رومانسي",
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-beloved-gardener-of-the-world-tree/chapter-59": {
+      "name": "59"
+    },
+    "https://azorafly.com/series/the-beloved-gardener-of-the-world-tree/chapter-58": {
+      "name": "58"
+    },
     "https://azorafly.com/series/the-beloved-gardener-of-the-world-tree/chapter-57": {
       "name": "57"
     },
