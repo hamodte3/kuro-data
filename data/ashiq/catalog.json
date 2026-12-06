@@ -1,5 +1,36 @@
 [
   {
+    "id": "the-marshal-king",
+    "title": "The Marshal King",
+    "url": "https://3asq.online/manga/the-marshal-king",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 27,
+    "genres": [
+      "100%",
+      "أكشن",
+      "جريمة",
+      "خيال",
+      "شونين"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
+    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 25,
+    "genres": [
+      "100%",
+      "3asq"
+    ],
+    "status": "مكتمل"
+  },
+  {
     "id": "gintama",
     "title": "Gintama",
     "url": "https://3asq.online/manga/gintama",
@@ -923,24 +954,6 @@
     "status": "مستمر"
   },
   {
-    "id": "tower-of-god-s1",
-    "title": "Tower Of God s1",
-    "url": "https://3asq.online/manga/tower-of-god-s1",
-    "cover_url": "",
-    "type": "مانهوا",
-    "rating": "4.8",
-    "total_chapters": 0,
-    "genres": [
-      "أكشن",
-      "خارق للطبيعة",
-      "خيال",
-      "غموض",
-      "مغامرة",
-      "ويب-تون"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "urek-mazino",
     "title": "Urek Mazino",
     "url": "https://3asq.online/manga/urek-mazino",
@@ -1215,22 +1228,6 @@
     "status": "مكتمل"
   },
   {
-    "id": "dandelion",
-    "title": "Dandelion",
-    "url": "https://3asq.online/manga/dandelion",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/غلاف-175x238.jpg",
-    "type": "مانغا",
-    "rating": "5.0",
-    "total_chapters": 1,
-    "genres": [
-      "أكشن",
-      "خارق للطبيعة",
-      "كوميديا",
-      "ون شوت"
-    ],
-    "status": "مكتمل"
-  },
-  {
     "id": "raise-wa-bishoujo-kari",
     "title": "Raise wa Bishoujo (Kari)",
     "url": "https://3asq.online/manga/raise-wa-bishoujo-kari",
@@ -1487,7 +1484,7 @@
     "id": "night-of-the-living-cat",
     "title": "Night of the Living Cat",
     "url": "https://3asq.online/manga/night-of-the-living-cat",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Night-of-the-Living-Cat-COVER-scaled.jpg",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Night-of-the-Living-Cat-COVER-175x238.jpg",
     "type": "مانغا",
     "rating": "5.0",
     "total_chapters": 5,
@@ -1871,16 +1868,36 @@
     "status": "مستمر"
   },
   {
-    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
-    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 25,
+    "id": "tower-of-god-s1",
+    "title": "Tower Of God s1",
+    "url": "https://3asq.online/manga/tower-of-god-s1",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/20261206_202504_0000-525x714.png.webp",
+    "type": "مانهوا",
+    "rating": "4.8",
+    "total_chapters": 80,
     "genres": [
-      "100%",
-      "3asq"
+      "أكشن",
+      "خارق للطبيعة",
+      "خيال",
+      "غموض",
+      "مغامرة",
+      "ويب-تون"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "dandelion",
+    "title": "Dandelion",
+    "url": "https://3asq.online/manga/dandelion",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/غلاف-175x238.jpg",
+    "type": "مانغا",
+    "rating": "5.0",
+    "total_chapters": 1,
+    "genres": [
+      "أكشن",
+      "خارق للطبيعة",
+      "كوميديا",
+      "ون شوت"
     ],
     "status": "مكتمل"
   },
@@ -1911,23 +1928,6 @@
       "فنون قتالية"
     ],
     "status": "مكتمل"
-  },
-  {
-    "id": "the-marshal-king",
-    "title": "The Marshal King",
-    "url": "https://3asq.online/manga/the-marshal-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 27,
-    "genres": [
-      "100%",
-      "أكشن",
-      "جريمة",
-      "خيال",
-      "شونين"
-    ],
-    "status": "مستمر"
   },
   {
     "id": "area-d-inou-ryouiki",

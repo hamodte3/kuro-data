@@ -5,14 +5,20 @@
   "description": "\"ساحر رث الهيئة، هرم في السبعين من عمره، يعود بالزمن ستين عاماً إلى الوراء. إلى يومٍ قديمٍ جداً، طال اشتياقه إليه، يومٍ مُحدد...\"",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-05-07",
-  "rating": "7.0",
+  "last_update": "2026-12-05",
+  "rating": "7.4",
   "genres": [
     "مانهوا",
     "اكشن"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-margrave's-10th-class-scoundrel/chapter-40": {
+      "name": "40"
+    },
+    "https://azorafly.com/series/the-margrave's-10th-class-scoundrel/chapter-39": {
+      "name": "39"
+    },
     "https://azorafly.com/series/the-margrave's-10th-class-scoundrel/chapter-38": {
       "name": "38"
     },

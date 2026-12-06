@@ -6,17 +6,32 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-11-25",
-  "rating": "8.5",
+  "rating": "8.9",
   "genres": [
     "اكشن",
+    "فنتازيا",
     "غموض",
     "برج",
     "مغامرات",
-    "فنون قتالية",
-    "فنتازيا"
+    "فنون قتالية"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-21": {
+      "name": "21"
+    },
+    "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-20": {
+      "name": "20"
+    },
+    "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-19": {
+      "name": "19"
+    },
+    "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-18": {
+      "name": "18"
+    },
+    "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-17": {
+      "name": "17"
+    },
     "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-16": {
       "name": "16"
     },
