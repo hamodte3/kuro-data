@@ -5,17 +5,29 @@
   "description": "بسبب الشتاء النووي، دمر العالم وفتحت حقبة جديدة. لم يعد البشر سادة العالم، وظهرت الأزمات الواحدة تلو الأخرى. يعيد الجنس البشري بناء نظام العالم الجديد. في هذا الوقت ، ارتفع بطل الرواية رين شياوسو خطوة بخطوة عن طريق امتصاص الطاقة الإيجابية، مع تغيير العالم.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-11-06",
+  "last_update": "2026-11-29",
   "rating": "8.5",
   "genres": [
-    "مانهوا",
     "خارق للطبيعة",
+    "مانهوا",
+    "فنتازيا",
     "أكشن",
-    "مغامرات",
-    "فنتازيا"
+    "مغامرات"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-first-sequence/chapter-12": {
+      "name": "12"
+    },
+    "https://azorafly.com/series/the-first-sequence/chapter-11": {
+      "name": "11"
+    },
+    "https://azorafly.com/series/the-first-sequence/chapter-10": {
+      "name": "10"
+    },
+    "https://azorafly.com/series/the-first-sequence/chapter-9": {
+      "name": "9"
+    },
     "https://azorafly.com/series/the-first-sequence/chapter-8": {
       "name": "8"
     },

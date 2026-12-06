@@ -1201,23 +1201,6 @@
     ]
   },
   {
-    "id": "ما نسيه العالم",
-    "title": "ما نسيه العالم",
-    "url": "https://kolnovel.com/series/%d9%85%d8%a7-%d9%86%d8%b3%d9%8a%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/Gemini_Generated_Image_u8qhssu8qhssu8qh_1.jpg",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "إثارة",
-      "استراتيجي",
-      "بطل رمادي",
-      "خيال مظلم"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "مُحتجَزة من جديد على يد الأبطال الذكور",
     "title": "مُحتجَزة من جديد على يد الأبطال الذكور",
     "url": "https://kolnovel.com/series/%d9%85%d9%8f%d8%ad%d8%aa%d8%ac%d9%8e%d8%b2%d8%a9-%d9%85%d9%86-%d8%ac%d8%af%d9%8a%d8%af-%d8%b9%d9%84%d9%89-%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d9%88%d8%b1",
@@ -1338,17 +1321,16 @@
     "id": "سيد الظلال الصامتة",
     "title": "سيد الظلال الصامتة",
     "url": "https://kolnovel.com/series/%d8%b3%d9%8a%d8%af-%d8%a7%d9%84%d8%b8%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d8%a7%d9%85%d8%aa%d8%a9",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/07/7901f39a81210a9d7abb67d80cbccc69-768x1200.png",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/07/7901f39a81210a9d7abb67d80cbccc69.png",
     "type": "رواية",
     "is_novel": true,
-    "rating": "",
+    "rating": "7.5",
     "total_chapters": 24,
     "genres": [
       "اكشن مغامرات",
       "ايسيكاي",
       "غموض",
-      "فانتازيا",
-      "مظلمة"
+      "فانتازيا"
     ],
     "status": "مستمر"
   },
@@ -1715,6 +1697,30 @@
       "فنون القتال",
       "ناضج"
     ]
+  },
+  {
+    "id": "ما نسيه العالم",
+    "title": "ما نسيه العالم",
+    "url": "https://kolnovel.com/series/%d9%85%d8%a7-%d9%86%d8%b3%d9%8a%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/Gemini_Generated_Image_u8qhssu8qhssu8qh_1-768x1029.jpg",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "إثارة",
+      "استراتيجي",
+      "بطل رمادي",
+      "خيال مظلم",
+      "دراما",
+      "سحر",
+      "سياسية",
+      "غموض",
+      "مؤامرة",
+      "ماساة",
+      "نفسي"
+    ],
+    "status": "مستمر"
   },
   {
     "id": "من طائفة فنون القتال إلى طائفة صقل الخلود",
