@@ -5,64 +5,12 @@
   "description": "صفحة خاصة بتجربة الرفع\n\n1\n\n2\n\n3\n\n4",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-12-05",
+  "last_update": "2026-12-06",
   "rating": "10.0",
-  "genres": [],
+  "genres": [
+    "اكشن",
+    "شوجو"
+  ],
   "is_novel": false,
-  "chapters": {
-    "https://azorafly.com/series/test-1/chapter-17": {
-      "name": "17"
-    },
-    "https://azorafly.com/series/test-1/chapter-16": {
-      "name": "16"
-    },
-    "https://azorafly.com/series/test-1/chapter-15": {
-      "name": "15"
-    },
-    "https://azorafly.com/series/test-1/chapter-12_01": {
-      "name": "12"
-    },
-    "https://azorafly.com/series/test-1/chapter-12": {
-      "name": "12"
-    },
-    "https://azorafly.com/series/test-1/chapter-11_01": {
-      "name": "11"
-    },
-    "https://azorafly.com/series/test-1/chapter-11": {
-      "name": "11"
-    },
-    "https://azorafly.com/series/test-1/chapter-10": {
-      "name": "10"
-    },
-    "https://azorafly.com/series/test-1/chapter-10_01": {
-      "name": "10"
-    },
-    "https://azorafly.com/series/test-1/chapter-9": {
-      "name": "9"
-    },
-    "https://azorafly.com/series/test-1/chapter-8": {
-      "name": "8"
-    },
-    "https://azorafly.com/series/test-1/chapter-7": {
-      "name": "7"
-    },
-    "https://azorafly.com/series/test-1/chapter-6": {
-      "name": "6"
-    },
-    "https://azorafly.com/series/test-1/chapter-5": {
-      "name": "5"
-    },
-    "https://azorafly.com/series/test-1/chapter-4": {
-      "name": "4"
-    },
-    "https://azorafly.com/series/test-1/chapter-3": {
-      "name": "3"
-    },
-    "https://azorafly.com/series/test-1/chapter-2": {
-      "name": "2"
-    },
-    "https://azorafly.com/series/test-1/chapter-1": {
-      "name": "1"
-    }
-  }
+  "chapters": {}
 }

@@ -1335,28 +1335,6 @@
     "status": "مستمر"
   },
   {
-    "id": "سلسلة مونوغاتاري",
-    "title": "سلسلة مونوغاتاري",
-    "url": "https://kolnovel.com/series/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d9%85%d9%88%d9%86%d9%88%d8%ba%d8%a7%d8%aa%d8%a7%d8%b1%d9%8a",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/mono-1498x2048.jpg",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "خارق للطبيعة",
-      "خوارق",
-      "خيال",
-      "دراما",
-      "رومانسية",
-      "غموض",
-      "كوميديا",
-      "ناضج",
-      "نفسي"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "حياتي كمرشد روحي في القصص المصورة الأمريكية",
     "title": "حياتي كمرشد روحي في القصص المصورة الأمريكية",
     "url": "https://kolnovel.com/series/%d8%ad%d9%8a%d8%a7%d8%aa%d9%8a-%d9%83%d9%85%d8%b1%d8%b4%d8%af-%d8%b1%d9%88%d8%ad%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d9%85%d8%b5%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%85",
@@ -1629,23 +1607,6 @@
     "status": "مستمر"
   },
   {
-    "id": "اليونان في العصر البرونزي",
-    "title": "اليونان في العصر البرونزي",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d9%86%d8%b2%d9%8a",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_de128404-1977-46ab-8096-275d01192781-85x150.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 20,
-    "genres": [
-      "غموض",
-      "فانتازيا",
-      "مغامرة",
-      "ميثولوجيا"
-    ]
-  },
-  {
     "id": "الخلود الملعون",
     "title": "الخلود الملعون",
     "url": "https://kolnovel.com/series/%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af-%d8%a7%d9%84%d9%85%d9%84%d8%b9%d9%88%d9%86",
@@ -1721,6 +1682,45 @@
       "نفسي"
     ],
     "status": "مستمر"
+  },
+  {
+    "id": "سلسلة مونوغاتاري",
+    "title": "سلسلة مونوغاتاري",
+    "url": "https://kolnovel.com/series/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d9%85%d9%88%d9%86%d9%88%d8%ba%d8%a7%d8%aa%d8%a7%d8%b1%d9%8a",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/mono-1498x2048.jpg",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [
+      "خارق للطبيعة",
+      "خوارق",
+      "خيال",
+      "دراما",
+      "رومانسية",
+      "غموض",
+      "كوميديا",
+      "ناضج",
+      "نفسي"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "اليونان في العصر البرونزي",
+    "title": "اليونان في العصر البرونزي",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d9%86%d8%b2%d9%8a",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_de128404-1977-46ab-8096-275d01192781-85x150.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 22,
+    "genres": [
+      "غموض",
+      "فانتازيا",
+      "مغامرة",
+      "ميثولوجيا"
+    ]
   },
   {
     "id": "من طائفة فنون القتال إلى طائفة صقل الخلود",

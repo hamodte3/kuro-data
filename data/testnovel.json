@@ -5,15 +5,11 @@
   "description": "لا يوجد وصف.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "",
-  "rating": "9.5",
+  "last_update": "2026-12-06",
+  "rating": "10.0",
   "genres": [
-    "أكشن"
+    "رواية"
   ],
   "is_novel": false,
-  "chapters": {
-    "https://azorafly.com/series/testnovel/chapter-1": {
-      "name": "1"
-    }
-  }
+  "chapters": {}
 }

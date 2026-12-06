@@ -5,15 +5,18 @@
   "description": "من إنتاج استوديو \"Redice Studio\" —الذي قدم لكم أعمالاً مثل <Myst, Might, Mayhem> و<Nano Machine> و<The Wandering Knight’s Survival Manual> وغيرها الكثير!وحدها الروح النقية يمكنها أن تغدو النجم الأكثر سطوعاً، وكان ذلك النجم الأكثر سطوعاً هو نفسه المُقدَّر له أن يكون الأكثر تدميراً. ربما لم يكن \"ملك الشياطين\" و\"البطل\" مختلفين كثيراً في نهاية المطاف.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-09-16",
-  "rating": "9.3",
+  "last_update": "2026-12-01",
+  "rating": "9.2",
   "genres": [
     "اكشن",
-    "دراما",
-    "فنتازيا"
+    "فنتازيا",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-hero's-ballad/chapter-19": {
+      "name": "19"
+    },
     "https://azorafly.com/series/the-hero's-ballad/chapter-18": {
       "name": "18"
     },
