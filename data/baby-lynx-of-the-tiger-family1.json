@@ -6,19 +6,31 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-11-03",
-  "rating": "9.5",
+  "rating": "9.3",
   "genres": [
-    "عائلي",
-    "حيوانات",
     "هوس",
-    "رومانسي",
+    "حيوانات",
+    "عائلي",
+    "كوميدي",
+    "تاريخي",
     "رعاية أطفال",
     "بدون تجسيد",
-    "كوميدي",
-    "تاريخي"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/baby-lynx-of-the-tiger-family1/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/baby-lynx-of-the-tiger-family1/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/baby-lynx-of-the-tiger-family1/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/baby-lynx-of-the-tiger-family1/chapter-2": {
+      "name": "2"
+    },
     "https://azorafly.com/series/baby-lynx-of-the-tiger-family1/chapter-1": {
       "name": "1"
     },
