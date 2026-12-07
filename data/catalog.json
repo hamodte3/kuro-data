@@ -1,63 +1,5 @@
 [
   {
-    "id": "doctor-reborn",
-    "title": "Doctor Reborn",
-    "url": "https://azorafly.com/series/doctor-reborn",
-    "cover_url": "https://storage.azorafly.com/2021/01/resource.jpeg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.3",
-    "total_chapters": 254,
-    "genres": [
-      "اسبوعي",
-      "زمكاني",
-      "دراما",
-      "فنون قتالية",
-      "إعادة إحياء",
-      "أكشن",
-      "شونين",
-      "إثارة",
-      "خيال"
-    ]
-  },
-  {
-    "id": "please-give-me-the-pacifier",
-    "title": "Please Give Me The Pacifier",
-    "url": "https://azorafly.com/series/please-give-me-the-pacifier",
-    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/633fd5b1-cf03-401c-ae75-db63778a4b02.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 149,
-    "genres": [
-      "مانهوا",
-      "إثارة",
-      "خيال",
-      "رومانسي",
-      "سحر",
-      "دراما",
-      "شوجو"
-    ]
-  },
-  {
-    "id": "read-reformation-of-the-deadbeat-noble",
-    "title": "Reformation of the Deadbeat Noble",
-    "url": "https://azorafly.com/series/read-reformation-of-the-deadbeat-noble",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/b8820903-9f26-4738-b6a5-e5cc19837e26.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 170,
-    "genres": [
-      "اكشن",
-      "اسبوعي",
-      "خيال",
-      "سحر",
-      "تاريخي",
-      "مغامرات"
-    ]
-  },
-  {
     "id": "dear-anonymous-sponsor",
     "title": "Dear Anonymous Sponsor",
     "url": "https://azorafly.com/series/dear-anonymous-sponsor",
@@ -1204,7 +1146,7 @@
     "cover_url": "https://storage.azorafly.com/public/upload/2026/03/29/1ce95648-e97c-4da6-9457-fbd9f24ddef6.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.3",
+    "rating": "9.4",
     "total_chapters": 43,
     "genres": [
       "شوجو"
@@ -1395,7 +1337,7 @@
     "cover_url": "https://storage.azorafly.com/public/upload/2026/02/06/9f31675a-79eb-4ff1-b549-dd6af50f71d5.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "7.2",
+    "rating": "7.3",
     "total_chapters": 47,
     "genres": [
       "فانتازيا",
@@ -1446,11 +1388,118 @@
     "cover_url": "https://storage.azorafly.com/public/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/46349e0f-c5af-4a59-919f-c0c596e704e1.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "7.4",
+    "rating": "7.6",
     "total_chapters": 40,
     "genres": [
       "مانهوا",
       "اكشن"
+    ]
+  },
+  {
+    "id": "now-it's-your-turn-to-regret",
+    "title": "Now It’s Your Turn To Regret",
+    "url": "https://azorafly.com/series/now-it's-your-turn-to-regret",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/813664c5-a10b-472c-abb8-c722b3dfe167.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 26,
+    "genres": [
+      "فانتازيا",
+      "دراما",
+      "رومانسي",
+      "شوجو",
+      "انتقام"
+    ]
+  },
+  {
+    "id": "the-martial-genius-who-remembers-everything",
+    "title": "The Martial Genius Who Remembers Everything",
+    "url": "https://azorafly.com/series/the-martial-genius-who-remembers-everything",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/03c313a7-b286-4bf4-81ac-3f0300b24117.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 38,
+    "genres": [
+      "عبقري",
+      "موريم",
+      "اكشن",
+      "مغامرات",
+      "كوميدي",
+      "فنون قتالية"
+    ]
+  },
+  {
+    "id": "goblin-corporation",
+    "title": "Goblin Corporation",
+    "url": "https://azorafly.com/series/goblin-corporation",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/29635484-e96c-44cf-bc64-36d72de17236.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 25,
+    "genres": [
+      "اكشن",
+      "دراما"
+    ]
+  },
+  {
+    "id": "doctor-reborn",
+    "title": "Doctor Reborn",
+    "url": "https://azorafly.com/series/doctor-reborn",
+    "cover_url": "https://storage.azorafly.com/2021/01/resource.jpeg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 254,
+    "genres": [
+      "اسبوعي",
+      "زمكاني",
+      "دراما",
+      "فنون قتالية",
+      "إعادة إحياء",
+      "أكشن",
+      "شونين",
+      "إثارة",
+      "خيال"
+    ]
+  },
+  {
+    "id": "please-give-me-the-pacifier",
+    "title": "Please Give Me The Pacifier",
+    "url": "https://azorafly.com/series/please-give-me-the-pacifier",
+    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/633fd5b1-cf03-401c-ae75-db63778a4b02.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 149,
+    "genres": [
+      "مانهوا",
+      "إثارة",
+      "خيال",
+      "رومانسي",
+      "سحر",
+      "دراما",
+      "شوجو"
+    ]
+  },
+  {
+    "id": "read-reformation-of-the-deadbeat-noble",
+    "title": "Reformation of the Deadbeat Noble",
+    "url": "https://azorafly.com/series/read-reformation-of-the-deadbeat-noble",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/b8820903-9f26-4738-b6a5-e5cc19837e26.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 170,
+    "genres": [
+      "اكشن",
+      "اسبوعي",
+      "خيال",
+      "سحر",
+      "تاريخي",
+      "مغامرات"
     ]
   },
   {
@@ -3168,22 +3217,6 @@
     ]
   },
   {
-    "id": "now-it's-your-turn-to-regret",
-    "title": "Now It’s Your Turn To Regret",
-    "url": "https://azorafly.com/series/now-it's-your-turn-to-regret",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/813664c5-a10b-472c-abb8-c722b3dfe167.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 25,
-    "genres": [
-      "دراما",
-      "انتقام",
-      "فانتازيا",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "at-the-abyss-of-fall-i-find-you",
     "title": "At the Abyss of Fall, I Find You",
     "url": "https://azorafly.com/series/at-the-abyss-of-fall-i-find-you",
@@ -4088,20 +4121,6 @@
     ]
   },
   {
-    "id": "goblin-corporation",
-    "title": "Goblin Corporation",
-    "url": "https://azorafly.com/series/goblin-corporation",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/29635484-e96c-44cf-bc64-36d72de17236.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.0",
-    "total_chapters": 22,
-    "genres": [
-      "اكشن",
-      "دراما"
-    ]
-  },
-  {
     "id": "what-death-taught-me",
     "title": "What Death taught me",
     "url": "https://azorafly.com/series/what-death-taught-me",
@@ -4490,24 +4509,6 @@
       "كوميدي",
       "رومانسى",
       "دراما"
-    ]
-  },
-  {
-    "id": "the-martial-genius-who-remembers-everything",
-    "title": "The Martial Genius Who Remembers Everything",
-    "url": "https://azorafly.com/series/the-martial-genius-who-remembers-everything",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/03c313a7-b286-4bf4-81ac-3f0300b24117.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 37,
-    "genres": [
-      "اكشن",
-      "عبقري",
-      "موريم",
-      "مغامرات",
-      "فنون قتالية",
-      "كوميدي"
     ]
   },
   {

@@ -70,26 +70,6 @@
     "status": "مستمر"
   },
   {
-    "id": "highserk-senki",
-    "title": "Highserk Senki",
-    "url": "https://3asq.online/manga/highserk-senki",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/05/ChatGPT-Image-Dec-10-2025-06_46_15-AM-175x238.png",
-    "type": "مانغا",
-    "rating": "4.2",
-    "total_chapters": 9,
-    "genres": [
-      "أكشن",
-      "إيسيكاي",
-      "تاريخ",
-      "حرب",
-      "خيال",
-      "دراما",
-      "عسكرية",
-      "مأساة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "darling-in-the-franxx",
     "title": "Darling in the Franxx",
     "url": "https://3asq.online/manga/darling-in-the-franxx",
@@ -481,28 +461,6 @@
       "كوميديا",
       "مدرسة",
       "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "3-gatsu-no-lion-2",
-    "title": "3-Gatsu no Lion",
-    "url": "https://3asq.online/manga/3-gatsu-no-lion-2",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/01/mc-1-175x238.png",
-    "type": "مانغا",
-    "rating": "4.2",
-    "total_chapters": 1,
-    "genres": [
-      "استراتيجي",
-      "اضطهاد",
-      "جوائز",
-      "دراما",
-      "سينين",
-      "شريحة من الحياة",
-      "شوغي",
-      "علم نفس",
-      "فلسفة",
-      "مأساة"
     ],
     "status": "مستمر"
   },
@@ -1506,7 +1464,7 @@
     "id": "metaphor-refantazio",
     "title": "Metaphor: ReFantazio",
     "url": "https://3asq.online/manga/metaphor-refantazio",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/cover.jpg",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/cover-175x238.jpg",
     "type": "مانغا",
     "rating": "4.7",
     "total_chapters": 7,
@@ -1534,7 +1492,7 @@
     "id": "baki-rahen",
     "title": "Baki Rahen",
     "url": "https://3asq.online/manga/baki-rahen",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Baki-Rahen-1-480x691.jpg.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Baki-Rahen-1-525x714.jpg.webp",
     "type": "مانغا",
     "rating": "4.5",
     "total_chapters": 73,
@@ -1882,6 +1840,66 @@
       "غموض",
       "مغامرة",
       "ويب-تون"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "usuzumi-no-hate",
+    "title": "Usuzumi no Hate",
+    "url": "https://3asq.online/manga/usuzumi-no-hate",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/14d7d6dc-f006-4426-b317-23ed18dca493-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.6",
+    "total_chapters": 9,
+    "genres": [
+      "خيال علمي",
+      "دراما",
+      "سينين",
+      "غموض",
+      "مأساة",
+      "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "3-gatsu-no-lion-2",
+    "title": "3-Gatsu no Lion",
+    "url": "https://3asq.online/manga/3-gatsu-no-lion-2",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/01/c3a1b0b9-69bf-4a2b-a690-354d1d7d0073-1-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.2",
+    "total_chapters": 1,
+    "genres": [
+      "استراتيجي",
+      "اضطهاد",
+      "جوائز",
+      "دراما",
+      "سينين",
+      "شريحة من الحياة",
+      "شوغي",
+      "علم نفس",
+      "فلسفة",
+      "مأساة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "highserk-senki",
+    "title": "Highserk Senki",
+    "url": "https://3asq.online/manga/highserk-senki",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/05/ChatGPT-Image-Dec-10-2025-06_46_15-AM-175x238.png",
+    "type": "مانغا",
+    "rating": "4.2",
+    "total_chapters": 9,
+    "genres": [
+      "أكشن",
+      "إيسيكاي",
+      "تاريخ",
+      "حرب",
+      "خيال",
+      "دراما",
+      "عسكرية",
+      "مأساة"
     ],
     "status": "مستمر"
   },
@@ -6327,24 +6345,6 @@
       "مغامرة"
     ],
     "status": "مكتمل"
-  },
-  {
-    "id": "usuzumi-no-hate",
-    "title": "Usuzumi no Hate",
-    "url": "https://3asq.online/manga/usuzumi-no-hate",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/7d94c368-f4cc-4703-9c6e-74a9db3abae8.png",
-    "type": "مانغا",
-    "rating": "4.6",
-    "total_chapters": 9,
-    "genres": [
-      "خيال علمي",
-      "دراما",
-      "سينين",
-      "غموض",
-      "مأساة",
-      "مغامرة"
-    ],
-    "status": "مستمر"
   },
   {
     "id": "kusuriya-no-hitorigoto-side-story-sazens-secret",

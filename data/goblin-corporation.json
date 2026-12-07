@@ -5,14 +5,23 @@
   "description": "يجد المدير أوه، وهو موظف عادي، نفسه في عالم الشياطين بدلًا من طريقه المعتاد إلى العمل.يستيقظ ليجد نفسه قد أصبح سيدًا للعفاريت على حافة الهاوية.ليعيش، عليه أن ينهب؛ ولينجو، عليه أن يغزو.بإصرار لا يلين، يقلب عالم الشياطين رأسًا على عقب.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-07-19",
-  "rating": "9.0",
+  "last_update": "2026-12-05",
+  "rating": "9.2",
   "genres": [
     "اكشن",
     "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/goblin-corporation/chapter-25": {
+      "name": "25"
+    },
+    "https://azorafly.com/series/goblin-corporation/chapter-24": {
+      "name": "24"
+    },
+    "https://azorafly.com/series/goblin-corporation/chapter-23": {
+      "name": "23"
+    },
     "https://azorafly.com/series/goblin-corporation/chapter-22": {
       "name": "22"
     },
