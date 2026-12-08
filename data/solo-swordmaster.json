@@ -5,16 +5,22 @@
   "description": "في عصرٍ يستمد فيه الجميع قوتهم من الكوكبات، لا يوجد سوى رجلٍ واحد يؤمن بنصل سيفه.وفي عالمٍ باتت فيه «المهارات» هي مقياس القوة، ارتقى رجلٌ وحيد إلى القمة بلا شيء سوى سيفه—سيد السيف الأخير، ليمون أسبيلدر.وحتى وإن نسيه العالم، فإن سيفه لم يبلغ نهايته بعد.\"مهارات؟ لستُ بحاجةٍ إليها. كل ما أحتاجه هو سيفي.\"",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-09-30",
+  "last_update": "2026-12-05",
   "rating": "8.7",
   "genres": [
     "اكشن",
-    "مغامرات",
     "دراما",
-    "خيال"
+    "خيال",
+    "مغامرات"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/solo-swordmaster/chapter-30": {
+      "name": "30"
+    },
+    "https://azorafly.com/series/solo-swordmaster/chapter-29": {
+      "name": "29"
+    },
     "https://azorafly.com/series/solo-swordmaster/chapter-28": {
       "name": "28"
     },

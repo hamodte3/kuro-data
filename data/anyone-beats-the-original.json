@@ -9,12 +9,15 @@
   "rating": "9.8",
   "genres": [
     "دراما",
-    "فانتازيا",
+    "كوميدي",
     "رومانسي",
-    "كوميدي"
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/anyone-beats-the-original/chapter-100": {
+      "name": "100"
+    },
     "https://azorafly.com/series/anyone-beats-the-original/chapter-99": {
       "name": "99"
     },

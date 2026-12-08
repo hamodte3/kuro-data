@@ -374,22 +374,6 @@
     "status": "مكتمل"
   },
   {
-    "id": "one-punch-man",
-    "title": "One Punch Man",
-    "url": "https://3asq.online/manga/one-punch-man",
-    "cover_url": "https://3asq.online/wp-content/uploads/2022/06/upscaled_4x-UltraSharp-5-175x238.webp",
-    "type": "مانغا",
-    "rating": "4.6",
-    "total_chapters": 50,
-    "genres": [
-      "أكشن",
-      "سينين",
-      "قوى خارقة",
-      "كوميديا"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "yuukoku-no-moriarty",
     "title": "yuukoku no Moriarty",
     "url": "https://3asq.online/manga/yuukoku-no-moriarty",
@@ -1503,7 +1487,7 @@
     "id": "anne-shirley",
     "title": "Anne Shirley",
     "url": "https://3asq.online/manga/anne-shirley",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-480x691.png.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-525x714.png.webp",
     "type": "مانغا",
     "rating": "3.8",
     "total_chapters": 3,
@@ -1875,6 +1859,22 @@
     "rating": "",
     "total_chapters": 1,
     "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "one-punch-man",
+    "title": "One Punch Man",
+    "url": "https://3asq.online/manga/one-punch-man",
+    "cover_url": "https://3asq.online/wp-content/uploads/2022/06/RDT_20261208_0540106416344688454003630-480x691.png.webp",
+    "type": "مانغا",
+    "rating": "4.6",
+    "total_chapters": 176,
+    "genres": [
+      "أكشن",
+      "سينين",
+      "قوى خارقة",
+      "كوميديا"
+    ],
     "status": "مستمر"
   },
   {
