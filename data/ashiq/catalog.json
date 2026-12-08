@@ -1,22 +1,5 @@
 [
   {
-    "id": "the-marshal-king",
-    "title": "The Marshal King",
-    "url": "https://3asq.online/manga/the-marshal-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 27,
-    "genres": [
-      "100%",
-      "أكشن",
-      "جريمة",
-      "خيال",
-      "شونين"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
     "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
     "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
@@ -1509,7 +1492,7 @@
     "id": "detective-conan",
     "title": "Detective Conan",
     "url": "https://3asq.online/manga/detective-conan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/71Yjir9Xf4L._AC_UF10001000_QL80_.jpg",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/71Yjir9Xf4L._AC_UF10001000_QL80_-175x238.jpg",
     "type": "مانغا",
     "rating": "4.3",
     "total_chapters": 4,
@@ -1576,7 +1559,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-480x691.jpg.webp",
     "type": "مانغا",
     "rating": "4.7",
-    "total_chapters": 151,
+    "total_chapters": 152,
     "genres": [
       "أكشن",
       "تاريخ",
@@ -1881,6 +1864,34 @@
     "rating": "5.0",
     "total_chapters": 1,
     "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "unordinary-fedaa-chan",
+    "title": "UnOrdinary",
+    "url": "https://3asq.online/manga/unordinary-fedaa-chan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/medium_10629bb539f7f854a966b63786a0a5e9-480x691.webp",
+    "type": "-",
+    "rating": "",
+    "total_chapters": 1,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "the-marshal-king",
+    "title": "The Marshal King",
+    "url": "https://3asq.online/manga/the-marshal-king",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 27,
+    "genres": [
+      "100%",
+      "أكشن",
+      "جريمة",
+      "خيال",
+      "شونين"
+    ],
     "status": "مستمر"
   },
   {

@@ -11,15 +11,21 @@
     "حروب",
     "سياسة",
     "رواية مؤلفة",
+    "أكشن",
     "سحر",
-    "كوميدي",
-    "فانتازيا",
     "دراما",
+    "فانتازيا",
     "خيال",
-    "أكشن"
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-northern-wolf%3A-the-fifth-kingdom/chapter-137": {
+      "name": "137"
+    },
+    "https://azorafly.com/series/the-northern-wolf%3A-the-fifth-kingdom/chapter-136": {
+      "name": "136"
+    },
     "https://azorafly.com/series/the-northern-wolf%3A-the-fifth-kingdom/chapter-135": {
       "name": "135"
     },

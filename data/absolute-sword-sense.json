@@ -5,13 +5,19 @@
   "description": "[لنفس مؤلف Nano Machine]\n\nبعد أن تخلت عنه عائلته بسبب تدمير طاقته الداخلية، تم اختطاف \"سوه وونهوي\" من قبل طائفة الدم وعاش كجاسوس من الدرجة الثالثة. ذات يوم، مات بينما كان يقوم بالعثور على السجلات السرية للسيف الأسطوري الخالد. إلا أنه عاد إلى يوم اختطافه قبل عشر سنوات وحصل على قدرة غامضة سمحت له بسماع صوت السيف.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-05-15",
+  "last_update": "2026-12-05",
   "rating": "10.0",
   "genres": [
-    "أكشن"
+    "اكشن"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/absolute-sword-sense/chapter-212": {
+      "name": "212"
+    },
+    "https://azorafly.com/series/absolute-sword-sense/chapter-211": {
+      "name": "211"
+    },
     "https://azorafly.com/series/absolute-sword-sense/chapter-210": {
       "name": "210"
     },
