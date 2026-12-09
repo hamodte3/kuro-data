@@ -1,5 +1,22 @@
 [
   {
+    "id": "the-marshal-king",
+    "title": "The Marshal King",
+    "url": "https://3asq.online/manga/the-marshal-king",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 27,
+    "genres": [
+      "100%",
+      "أكشن",
+      "جريمة",
+      "خيال",
+      "شونين"
+    ],
+    "status": "مستمر"
+  },
+  {
     "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
     "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
     "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
@@ -1487,7 +1504,7 @@
     "id": "anne-shirley",
     "title": "Anne Shirley",
     "url": "https://3asq.online/manga/anne-shirley",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-525x714.png.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-480x691.png.webp",
     "type": "مانغا",
     "rating": "3.8",
     "total_chapters": 3,
@@ -1523,7 +1540,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-hero-480-v2.webp",
     "type": "مانغا",
     "rating": "4.7",
-    "total_chapters": 451,
+    "total_chapters": 452,
     "genres": [
       "100%",
       "3asq",
@@ -1840,17 +1857,6 @@
     "status": "مستمر"
   },
   {
-    "id": "skip-beat-2",
-    "title": "!Skip Beat",
-    "url": "https://3asq.online/manga/skip-beat-2",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/skip-beat-vol-40-9781421598291_hr-480x691.jpg.webp",
-    "type": "مانغا",
-    "rating": "5.0",
-    "total_chapters": 1,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "unordinary-fedaa-chan",
     "title": "UnOrdinary",
     "url": "https://3asq.online/manga/unordinary-fedaa-chan",
@@ -1878,20 +1884,14 @@
     "status": "مستمر"
   },
   {
-    "id": "the-marshal-king",
-    "title": "The Marshal King",
-    "url": "https://3asq.online/manga/the-marshal-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
+    "id": "skip-beat-2",
+    "title": "!Skip Beat",
+    "url": "https://3asq.online/manga/skip-beat-2",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/skip-beat-vol-40-9781421598291_hr-480x691.jpg.webp",
     "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 27,
-    "genres": [
-      "100%",
-      "أكشن",
-      "جريمة",
-      "خيال",
-      "شونين"
-    ],
+    "rating": "5.0",
+    "total_chapters": 1,
+    "genres": [],
     "status": "مستمر"
   },
   {

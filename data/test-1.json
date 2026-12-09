@@ -12,5 +12,12 @@
     "شوجو"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/test-1/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/test-1/chapter-1": {
+      "name": "1"
+    }
+  }
 }
