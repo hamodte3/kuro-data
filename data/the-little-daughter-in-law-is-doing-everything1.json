@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.4",
+  "rating": "9.5",
   "genres": [
-    "فانتازيا",
     "دراما",
     "شوجو",
     "كوميديا",
+    "فانتازيا",
     "مغامرة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1/chapter-21": {
+      "name": "21"
+    },
     "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1/chapter-20": {
       "name": "20"
     },

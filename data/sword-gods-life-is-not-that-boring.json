@@ -9,11 +9,14 @@
   "rating": "9.2",
   "genres": [
     "حريم",
-    "أكشن",
-    "كوميدي"
+    "كوميدي",
+    "أكشن"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/sword-gods-life-is-not-that-boring/chapter-3": {
+      "name": "3"
+    },
     "https://azorafly.com/series/sword-gods-life-is-not-that-boring/chapter-2": {
       "name": "2"
     },
