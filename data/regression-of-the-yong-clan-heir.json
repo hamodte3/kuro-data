@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-04",
-  "rating": "8.5",
+  "rating": "8.8",
   "genres": [
-    "اكشن",
     "زمكاني",
+    "اكشن",
     "خيال",
     "فنون قتالية"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/regression-of-the-yong-clan-heir/chapter-73": {
+      "name": "73"
+    },
     "https://azorafly.com/series/regression-of-the-yong-clan-heir/chapter-72": {
       "name": "72"
     },

@@ -9,12 +9,15 @@
   "rating": "10.0",
   "genres": [
     "رعاية اطفال",
-    "فانتازيا",
     "انتقام",
+    "فانتازيا",
     "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/taming-of-heroes/chapter-53": {
+      "name": "53"
+    },
     "https://azorafly.com/series/taming-of-heroes/chapter-52": {
       "name": "52"
     },
