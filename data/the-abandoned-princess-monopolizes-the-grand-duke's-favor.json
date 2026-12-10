@@ -9,11 +9,17 @@
   "rating": "10.0",
   "genres": [
     "خيالي",
-    "انتقام",
-    "رومانسى"
+    "رومانسى",
+    "انتقام"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-abandoned-princess-monopolizes-the-grand-duke's-favor/chapter-36": {
+      "name": "36"
+    },
+    "https://azorafly.com/series/the-abandoned-princess-monopolizes-the-grand-duke's-favor/chapter-35": {
+      "name": "35"
+    },
     "https://azorafly.com/series/the-abandoned-princess-monopolizes-the-grand-duke's-favor/chapter-34": {
       "name": "34"
     },
