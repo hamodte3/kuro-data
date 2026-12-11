@@ -6,14 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-10-31",
-  "rating": "9.5",
+  "rating": "9.4",
   "genres": [
-    "دراما",
     "فانتازيا",
-    "رومانسي"
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/to-the-perfect-duke/chapter-45": {
+      "name": "45"
+    },
+    "https://azorafly.com/series/to-the-perfect-duke/chapter-44": {
+      "name": "44"
+    },
     "https://azorafly.com/series/to-the-perfect-duke/chapter-43": {
       "name": "43"
     },

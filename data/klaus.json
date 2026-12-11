@@ -6,7 +6,7 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-12-10",
-  "rating": "9.8",
+  "rating": "9.9",
   "genres": [
     "رواية",
     "دراما",
@@ -16,6 +16,12 @@
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/klaus/chapter-12": {
+      "name": "12"
+    },
+    "https://azorafly.com/series/klaus/chapter-11": {
+      "name": "11"
+    },
     "https://azorafly.com/series/klaus/chapter-10": {
       "name": "10"
     },
