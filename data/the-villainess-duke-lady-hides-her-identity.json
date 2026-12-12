@@ -9,13 +9,16 @@
   "rating": "9.0",
   "genres": [
     "اطفال",
-    "رومانسى",
-    "فانتازيا",
     "شوجو",
-    "كوميدي"
+    "كوميدي",
+    "رومانسى",
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-villainess-duke-lady-hides-her-identity/chapter-31": {
+      "name": "31"
+    },
     "https://azorafly.com/series/the-villainess-duke-lady-hides-her-identity/chapter-30": {
       "name": "30"
     },

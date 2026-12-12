@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "5.6",
+  "rating": "5.9",
   "genres": [
-    "خيالي",
-    "اكشن",
     "تجسد",
+    "اكشن",
+    "خيالي",
     "اكاديمى",
     "استحواذ"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/30-years-since-the-prologue/chapter-29": {
+      "name": "29"
+    },
     "https://azorafly.com/series/30-years-since-the-prologue/chapter-28": {
       "name": "28"
     },

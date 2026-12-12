@@ -1,7 +1,7 @@
 {
   "id": "urek-mazino",
   "title": "Urek Mazino",
-  "cover_url": "",
+  "cover_url": "https://3asq.online/wp-content/uploads/2025/04/imgi_14_Thumb_Poster_8136.png.webp",
   "description": "أول عمل فرعي ل Tower Of God لقصة “يورك مازينو” الذي دخل البرج لمطاردة فانتامينيوم، وأيامه كمختار.",
   "type": "مانهوا",
   "status": "مستمر",
@@ -14,5 +14,69 @@
     "مغامرة"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://3asq.online/manga/urek-mazino/21": {
+      "name": "21"
+    },
+    "https://3asq.online/manga/urek-mazino/20": {
+      "name": "20"
+    },
+    "https://3asq.online/manga/urek-mazino/19": {
+      "name": "19"
+    },
+    "https://3asq.online/manga/urek-mazino/18": {
+      "name": "18"
+    },
+    "https://3asq.online/manga/urek-mazino/17": {
+      "name": "17"
+    },
+    "https://3asq.online/manga/urek-mazino/16": {
+      "name": "16"
+    },
+    "https://3asq.online/manga/urek-mazino/15": {
+      "name": "15"
+    },
+    "https://3asq.online/manga/urek-mazino/14": {
+      "name": "14"
+    },
+    "https://3asq.online/manga/urek-mazino/13": {
+      "name": "13"
+    },
+    "https://3asq.online/manga/urek-mazino/12": {
+      "name": "12"
+    },
+    "https://3asq.online/manga/urek-mazino/11": {
+      "name": "11"
+    },
+    "https://3asq.online/manga/urek-mazino/10": {
+      "name": "10"
+    },
+    "https://3asq.online/manga/urek-mazino/9": {
+      "name": "9"
+    },
+    "https://3asq.online/manga/urek-mazino/8": {
+      "name": "8"
+    },
+    "https://3asq.online/manga/urek-mazino/7": {
+      "name": "7"
+    },
+    "https://3asq.online/manga/urek-mazino/6": {
+      "name": "6"
+    },
+    "https://3asq.online/manga/urek-mazino/5": {
+      "name": "5"
+    },
+    "https://3asq.online/manga/urek-mazino/4": {
+      "name": "4"
+    },
+    "https://3asq.online/manga/urek-mazino/3": {
+      "name": "3"
+    },
+    "https://3asq.online/manga/urek-mazino/2": {
+      "name": "2"
+    },
+    "https://3asq.online/manga/urek-mazino/1": {
+      "name": "1"
+    }
+  }
 }

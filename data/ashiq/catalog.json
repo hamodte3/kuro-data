@@ -896,22 +896,6 @@
     "status": "مستمر"
   },
   {
-    "id": "urek-mazino",
-    "title": "Urek Mazino",
-    "url": "https://3asq.online/manga/urek-mazino",
-    "cover_url": "",
-    "type": "مانهوا",
-    "rating": "4.7",
-    "total_chapters": 0,
-    "genres": [
-      "أكشن",
-      "خارق للطبيعة",
-      "خيال",
-      "مغامرة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "gizmo-riser",
     "title": "Gizmo Riser",
     "url": "https://3asq.online/manga/gizmo-riser",
@@ -1504,7 +1488,7 @@
     "id": "anne-shirley",
     "title": "Anne Shirley",
     "url": "https://3asq.online/manga/anne-shirley",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-480x691.png.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/new-cover-ANNE-525x714.png.webp",
     "type": "مانغا",
     "rating": "3.8",
     "total_chapters": 4,
@@ -1881,6 +1865,22 @@
     "rating": "",
     "total_chapters": 2,
     "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "urek-mazino",
+    "title": "Urek Mazino",
+    "url": "https://3asq.online/manga/urek-mazino",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/04/imgi_14_Thumb_Poster_8136.png.webp",
+    "type": "مانهوا",
+    "rating": "4.7",
+    "total_chapters": 21,
+    "genres": [
+      "أكشن",
+      "خارق للطبيعة",
+      "خيال",
+      "مغامرة"
+    ],
     "status": "مستمر"
   },
   {

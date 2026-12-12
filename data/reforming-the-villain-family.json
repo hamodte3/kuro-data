@@ -8,15 +8,18 @@
   "last_update": "2026-12-05",
   "rating": "9.9",
   "genres": [
-    "خيالي",
     "اطفال",
-    "دراما",
+    "خيالي",
     "شوجو",
     "كوميدي",
+    "دراما",
     "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/reforming-the-villain-family/chapter-16": {
+      "name": "16"
+    },
     "https://azorafly.com/series/reforming-the-villain-family/chapter-15": {
       "name": "15"
     },
