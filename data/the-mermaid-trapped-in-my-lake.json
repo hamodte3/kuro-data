@@ -6,14 +6,26 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-06-27",
-  "rating": "9.7",
+  "rating": "9.5",
   "genres": [
     "جوسي",
-    "رومانسي",
-    "خيال"
+    "خيال",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-mermaid-trapped-in-my-lake/chapter-44": {
+      "name": "44"
+    },
+    "https://azorafly.com/series/the-mermaid-trapped-in-my-lake/chapter-43": {
+      "name": "43"
+    },
+    "https://azorafly.com/series/the-mermaid-trapped-in-my-lake/chapter-42": {
+      "name": "42"
+    },
+    "https://azorafly.com/series/the-mermaid-trapped-in-my-lake/chapter-41": {
+      "name": "41"
+    },
     "https://azorafly.com/series/the-mermaid-trapped-in-my-lake/chapter-40": {
       "name": "40"
     },

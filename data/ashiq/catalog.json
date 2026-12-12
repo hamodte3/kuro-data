@@ -1242,7 +1242,7 @@
     "url": "https://3asq.online/manga/saigo-no-manga-kyoushitsu",
     "cover_url": "https://3asq.online/wp-content/uploads/2026/10/5-asq-grid-525-v2.webp",
     "type": "مانغا",
-    "rating": "4.0",
+    "rating": "4.3",
     "total_chapters": 2,
     "genres": [
       "سينين"
@@ -1820,17 +1820,6 @@
     "status": "مستمر"
   },
   {
-    "id": "unordinary-fedaa-chan",
-    "title": "UnOrdinary",
-    "url": "https://3asq.online/manga/unordinary-fedaa-chan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/medium_10629bb539f7f854a966b63786a0a5e9-480x691.webp",
-    "type": "-",
-    "rating": "",
-    "total_chapters": 1,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "one-punch-man",
     "title": "One Punch Man",
     "url": "https://3asq.online/manga/one-punch-man",
@@ -1881,6 +1870,17 @@
       "فنون قتالية",
       "مدرسة"
     ],
+    "status": "مستمر"
+  },
+  {
+    "id": "unordinary-fedaa-chan",
+    "title": "UnOrdinary",
+    "url": "https://3asq.online/manga/unordinary-fedaa-chan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/medium_10629bb539f7f854a966b63786a0a5e9-480x691.webp",
+    "type": "-",
+    "rating": "",
+    "total_chapters": 2,
+    "genres": [],
     "status": "مستمر"
   },
   {

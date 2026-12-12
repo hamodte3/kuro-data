@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-08-23",
-  "rating": "10.0",
+  "rating": "9.8",
   "genres": [
-    "دراما",
     "رومانسي",
-    "تاريخي",
-    "شوجو"
+    "دراما",
+    "شوجو",
+    "تاريخي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/ebony-3/chapter-60": {
+      "name": "60"
+    },
     "https://azorafly.com/series/ebony-3/chapter-59": {
       "name": "59"
     },

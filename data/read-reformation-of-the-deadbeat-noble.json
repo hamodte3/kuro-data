@@ -6,17 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "10.0",
+  "rating": "9.8",
   "genres": [
     "اكشن",
     "اسبوعي",
+    "مغامرات",
     "خيال",
-    "سحر",
     "تاريخي",
-    "مغامرات"
+    "سحر"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/read-reformation-of-the-deadbeat-noble/chapter-172": {
+      "name": "172"
+    },
     "https://azorafly.com/series/read-reformation-of-the-deadbeat-noble/chapter-171": {
       "name": "171"
     },

@@ -10,12 +10,36 @@
   "genres": [
     "رواية",
     "دراما",
-    "رومانسي",
     "تاريخي",
+    "رومانسي",
     "بدون تجسيد"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/klaus/chapter-20": {
+      "name": "20"
+    },
+    "https://azorafly.com/series/klaus/chapter-19": {
+      "name": "19"
+    },
+    "https://azorafly.com/series/klaus/chapter-18": {
+      "name": "18"
+    },
+    "https://azorafly.com/series/klaus/chapter-17": {
+      "name": "17"
+    },
+    "https://azorafly.com/series/klaus/chapter-16": {
+      "name": "16"
+    },
+    "https://azorafly.com/series/klaus/chapter-15": {
+      "name": "15"
+    },
+    "https://azorafly.com/series/klaus/chapter-14": {
+      "name": "14"
+    },
+    "https://azorafly.com/series/klaus/chapter-13": {
+      "name": "13"
+    },
     "https://azorafly.com/series/klaus/chapter-12": {
       "name": "12"
     },
