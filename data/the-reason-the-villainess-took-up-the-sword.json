@@ -9,13 +9,16 @@
   "rating": "9.5",
   "genres": [
     "تناسخ",
-    "خيال",
     "شوجو",
-    "رومانسي",
-    "انتقام"
+    "انتقام",
+    "خيال",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-reason-the-villainess-took-up-the-sword/chapter-89": {
+      "name": "89"
+    },
     "https://azorafly.com/series/the-reason-the-villainess-took-up-the-sword/chapter-88": {
       "name": "88"
     },
