@@ -11,14 +11,17 @@
     "موريم",
     "اكشن",
     "شونين",
-    "كوميدي",
+    "فنون قتالية",
     "مغامرات",
-    "دراما",
     "خيال",
-    "فنون قتالية"
+    "كوميدي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/invincible-mumu/chapter-10": {
+      "name": "10"
+    },
     "https://azorafly.com/series/invincible-mumu/chapter-9": {
       "name": "9"
     },

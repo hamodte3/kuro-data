@@ -5,19 +5,31 @@
   "description": "شو تينغ، طالبة في المدرسة الثانوية، غالبًا ما كانت تتعرض للتنمر من قبل زملائها في الفصل بسبب شخصيتها، إلى أن يأتي يوم ينقذها عامل إصلاح جديد في المدرسة، إذ يلفت مظهره الوسيم وطباعه الغامضة إنتباه زملائها وتعرب شو تينغ عن إمتنانها لمساعدته إلا أنَّها تصطدمت بسره الخفيَّ في الباحة بعد المدرسة...!؟",
   "type": "مانها",
   "status": "مستمر",
-  "last_update": "2026-06-03",
+  "last_update": "2026-12-01",
   "rating": "9.7",
   "genres": [
-    "شريحة من الحياة",
     "مانها",
-    "دراما",
-    "رومانسي",
+    "شريحة من الحياة",
+    "شوجو",
     "خيال",
     "كوميدي",
-    "شوجو"
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/back-to-spring/chapter-92": {
+      "name": "92"
+    },
+    "https://azorafly.com/series/back-to-spring/chapter-91": {
+      "name": "91"
+    },
+    "https://azorafly.com/series/back-to-spring/chapter-90": {
+      "name": "90"
+    },
+    "https://azorafly.com/series/back-to-spring/chapter-89.5": {
+      "name": "89.5"
+    },
     "https://azorafly.com/series/back-to-spring/chapter-89": {
       "name": "89"
     },
