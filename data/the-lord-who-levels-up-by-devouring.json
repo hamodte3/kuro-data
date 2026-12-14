@@ -5,15 +5,21 @@
   "description": "قدرتي التي تسمح لي باستيعاب مواهب وقوى كائن كامل. ولكن بين الحين والآخر... ينتهي بي الأمر باكتساب شيء لم أتخيله قط.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-10-21",
+  "last_update": "2026-12-05",
   "rating": "9.0",
   "genres": [
-    "أكشن",
+    "اكشن",
     "مغامرات",
     "فنتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-lord-who-levels-up-by-devouring/chapter-36": {
+      "name": "36"
+    },
+    "https://azorafly.com/series/the-lord-who-levels-up-by-devouring/chapter-35": {
+      "name": "35"
+    },
     "https://azorafly.com/series/the-lord-who-levels-up-by-devouring/chapter-34": {
       "name": "34"
     },

@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.1",
+  "rating": "8.8",
   "genres": [
     "شوجو",
+    "رومانسي",
     "دراما",
-    "فانتازيا",
-    "رومانسي"
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/at-the-abyss-of-fall-i-find-you/chapter-35": {
+      "name": "35"
+    },
     "https://azorafly.com/series/at-the-abyss-of-fall-i-find-you/chapter-34": {
       "name": "34"
     },

@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.9",
+  "rating": "9.1",
   "genres": [
     "خيالي",
-    "دراما",
+    "رومانسي",
     "شوجو",
-    "رومانسي"
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-terminally-ill-miss-goes-undercover-in-the-villains-household/chapter-62": {
+      "name": "62"
+    },
     "https://azorafly.com/series/the-terminally-ill-miss-goes-undercover-in-the-villains-household/chapter-61": {
       "name": "61"
     },

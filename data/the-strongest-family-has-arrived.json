@@ -10,14 +10,17 @@
   "genres": [
     "عائلي",
     "كوميدى",
-    "عودة بالزمن",
-    "رومانسى",
     "شوجو",
+    "خيال",
+    "عودة بالزمن",
     "دراما",
-    "خيال"
+    "رومانسى"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-strongest-family-has-arrived/chapter-22": {
+      "name": "22"
+    },
     "https://azorafly.com/series/the-strongest-family-has-arrived/chapter-21": {
       "name": "21"
     },
