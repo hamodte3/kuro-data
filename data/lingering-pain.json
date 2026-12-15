@@ -8,13 +8,16 @@
   "last_update": "2026-12-05",
   "rating": "9.1",
   "genres": [
-    "دراما",
-    "شوجو",
     "رومانسي",
+    "شوجو",
+    "دراما",
     "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/lingering-pain/chapter-38": {
+      "name": "38"
+    },
     "https://azorafly.com/series/lingering-pain/chapter-37": {
       "name": "37"
     },

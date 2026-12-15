@@ -9,12 +9,15 @@
   "rating": "8.7",
   "genres": [
     "اكشن",
+    "مغامرات",
     "دراما",
-    "خيال",
-    "مغامرات"
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/solo-swordmaster/chapter-31": {
+      "name": "31"
+    },
     "https://azorafly.com/series/solo-swordmaster/chapter-30": {
       "name": "30"
     },

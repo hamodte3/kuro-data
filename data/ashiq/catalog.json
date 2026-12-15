@@ -1,22 +1,5 @@
 [
   {
-    "id": "the-marshal-king",
-    "title": "The Marshal King",
-    "url": "https://3asq.online/manga/the-marshal-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 27,
-    "genres": [
-      "100%",
-      "أكشن",
-      "جريمة",
-      "خيال",
-      "شونين"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
     "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
     "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
@@ -1505,7 +1488,7 @@
     "id": "vanitas-no-carte",
     "title": "Vanitas no Carte",
     "url": "https://3asq.online/manga/vanitas-no-carte",
-    "cover_url": "https://3asq.online/wp-content/uploads/2020/07/2-asq-hero-480-v2.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2020/07/2-asq-grid-525-v2.webp",
     "type": "مانغا",
     "rating": "4.4",
     "total_chapters": 7,
@@ -1880,6 +1863,38 @@
       "خارق للطبيعة",
       "خيال",
       "مغامرة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "skip-beat",
+    "title": "Skip Beat",
+    "url": "https://3asq.online/manga/skip-beat",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/skip-beat-vol-40-9781421598291_hr-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.6",
+    "total_chapters": 44,
+    "genres": [
+      "دراما",
+      "شوجو",
+      "كوميديا"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "the-marshal-king",
+    "title": "The Marshal King",
+    "url": "https://3asq.online/manga/the-marshal-king",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/Untitled213_20251106171019-175x238.jpg",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 27,
+    "genres": [
+      "100%",
+      "أكشن",
+      "جريمة",
+      "خيال",
+      "شونين"
     ],
     "status": "مستمر"
   },
@@ -2286,22 +2301,6 @@
       "رومانسية",
       "شريحة من الحياة",
       "شونين"
-    ],
-    "status": "مستمر"
-  },
-  {
-    "id": "skip-beat",
-    "title": "Skip Beat",
-    "url": "https://3asq.online/manga/skip-beat",
-    "cover_url": "https://3asq.online/wp-content/uploads/2019/04/27774_vo.jpg",
-    "type": "مانغا",
-    "rating": "4.6",
-    "total_chapters": 43,
-    "genres": [
-      "3asq",
-      "دراما",
-      "شوجو",
-      "كوميديا"
     ],
     "status": "مستمر"
   },

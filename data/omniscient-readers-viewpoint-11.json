@@ -5,19 +5,28 @@
   "description": "هذا هو التطور الذي قرأت عنه'. في اللحظة التي فكر بها هكذا، كان العالم قد تدمر، و كون جديد قد فتح أمامه. الحياة الجديدة لقارئ عادي بدأت ضمن عالم الرواية، رواية هو الوحيد الذي أنهاها",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-11-24",
+  "last_update": "2026-12-05",
   "rating": "9.9",
   "genres": [
-    "قوة خارقة",
     "ويبتون",
+    "قوة خارقة",
+    "اكشن",
     "اسبوعي",
-    "أكشن",
     "وحوش",
     "إثارة",
     "مميز"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/omniscient-readers-viewpoint-11/chapter-320": {
+      "name": "320"
+    },
+    "https://azorafly.com/series/omniscient-readers-viewpoint-11/chapter-319": {
+      "name": "319"
+    },
+    "https://azorafly.com/series/omniscient-readers-viewpoint-11/chapter-318": {
+      "name": "318"
+    },
     "https://azorafly.com/series/omniscient-readers-viewpoint-11/chapter-317": {
       "name": "317"
     },

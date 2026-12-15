@@ -1,14 +1,13 @@
 {
   "id": "skip-beat",
   "title": "Skip Beat",
-  "cover_url": "https://3asq.online/wp-content/uploads/2019/04/27774_vo.jpg",
+  "cover_url": "https://3asq.online/wp-content/uploads/2026/12/skip-beat-vol-40-9781421598291_hr-480x691.jpg.webp",
   "description": "موجامي كيوكو، فتاة غبية ولكنها مجدة، تتبع حبها الحقيقي شوتارو إلى طوكيو لتحقيق حلمه بأن يصبح نجم غناء، لكنها تكتشف فجأة أن الشخص الذي كرست حياتها لأجله يخونها مع مديرة أعماله، فتقرر الانتقام بأي ثمن والدخول لعالم الفن والاستعراض لمنافسته وتدمير مسيرته، فما الذي سيحدث مع كيوكو في مسيرة الانتقام هذه؟ تابعوا المانجا لتعرفوا",
   "type": "مانغا",
   "status": "مستمر",
   "rating": "4.6",
   "favorites": "28",
   "genres": [
-    "3asq",
     "دراما",
     "شوجو",
     "كوميديا"
@@ -143,6 +142,9 @@
     },
     "https://3asq.online/manga/skip-beat/227": {
       "name": "227"
+    },
+    "https://3asq.online/manga/skip-beat/354": {
+      "name": "354"
     }
   }
 }
