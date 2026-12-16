@@ -9,14 +9,17 @@
   "rating": "9.6",
   "genres": [
     "اكشن",
-    "شونين",
     "دراما",
     "خيال",
-    "سحر",
-    "مغامرة"
+    "شونين",
+    "مغامرة",
+    "سحر"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/infinite-mage/chapter-198": {
+      "name": "198"
+    },
     "https://azorafly.com/series/infinite-mage/chapter-197": {
       "name": "197"
     },
