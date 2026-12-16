@@ -6,13 +6,16 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "7.7",
+  "rating": "7.3",
   "genres": [
-    "شوجو",
-    "رومانسي"
+    "رومانسي",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/from-disgraced-lady-to-beloved-stepmother/chapter-54": {
+      "name": "54"
+    },
     "https://azorafly.com/series/from-disgraced-lady-to-beloved-stepmother/chapter-53": {
       "name": "53"
     },

@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-11-30",
-  "rating": "9.8",
+  "rating": "9.9",
   "genres": [
     "فانتازيا",
-    "شوجو",
     "فانتازيا",
+    "شوجو",
     "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/looking-for-my-fiances-lover/chapter-23": {
+      "name": "23"
+    },
     "https://azorafly.com/series/looking-for-my-fiances-lover/chapter-22": {
       "name": "22"
     },
