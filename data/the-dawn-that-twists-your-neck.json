@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.7",
+  "rating": "9.6",
   "genres": [
     "خيالي",
-    "دراما",
-    "شوجو",
+    "انتقام",
     "تاريخي",
-    "انتقام"
+    "شوجو",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-dawn-that-twists-your-neck/chapter-77": {
+      "name": "77"
+    },
     "https://azorafly.com/series/the-dawn-that-twists-your-neck/chapter-76": {
       "name": "76"
     },
