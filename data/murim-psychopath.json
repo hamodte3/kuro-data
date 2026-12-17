@@ -10,12 +10,15 @@
   "genres": [
     "موريم",
     "اكشن",
-    "نفسي",
     "فنون قتالية",
+    "نفسي",
     "مغامرة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/murim-psychopath/chapter-55": {
+      "name": "55"
+    },
     "https://azorafly.com/series/murim-psychopath/chapter-54": {
       "name": "54"
     },
