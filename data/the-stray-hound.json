@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-08-24",
-  "rating": "9.7",
+  "rating": "9.6",
   "genres": [
     "اكشن",
-    "شونين",
-    "انتقام"
+    "انتقام",
+    "شونين"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-stray-hound/chapter-10": {
+      "name": "10"
+    },
     "https://azorafly.com/series/the-stray-hound/chapter-9": {
       "name": "9"
     },

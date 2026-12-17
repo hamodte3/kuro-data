@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-11-06",
-  "rating": "9.6",
+  "rating": "9.7",
   "genres": [
-    "قوة خارقة",
     "اكشن",
+    "قوة خارقة",
     "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
-    "https://azorafly.com/series/rise-of-the-living-forge/chapter-0.5": {
-      "name": "0.5"
+    "https://azorafly.com/series/rise-of-the-living-forge/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/rise-of-the-living-forge/chapter-1": {
+      "name": "1"
     }
   }
 }

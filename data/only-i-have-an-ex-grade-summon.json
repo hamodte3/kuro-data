@@ -5,15 +5,21 @@
   "description": "هناك رُتب للاستدعاءات،تبدأ من الفئة F الأدنى… وصولًا إلى الفئة S الأعلى.لكن هناك شيء غريب…\"لماذا استدعائي من فئة EX؟!\"",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-09-14",
+  "last_update": "2026-12-05",
   "rating": "9.3",
   "genres": [
     "مانهوا",
     "ويبتون",
-    "أكشن"
+    "اكشن"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/only-i-have-an-ex-grade-summon/chapter-51": {
+      "name": "51"
+    },
+    "https://azorafly.com/series/only-i-have-an-ex-grade-summon/chapter-50": {
+      "name": "50"
+    },
     "https://azorafly.com/series/only-i-have-an-ex-grade-summon/chapter-49": {
       "name": "49"
     },
