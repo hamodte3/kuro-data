@@ -1,58 +1,5 @@
 [
   {
-    "id": "solo-swordmaster",
-    "title": "Solo Swordmaster",
-    "url": "https://azorafly.com/series/solo-swordmaster",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/155cace4-74d3-4dc4-91c7-fbdfedc483fd.png",
-    "type": "مانهوا",
-    "total_chapters": 31,
-    "genres": [
-      "اكشن",
-      "مغامرات",
-      "دراما",
-      "خيال"
-    ],
-    "status": "مستمر",
-    "rating": "8.7"
-  },
-  {
-    "id": "omniscient-readers-viewpoint-11",
-    "title": "Omniscient Reader's Viewpoint",
-    "url": "https://azorafly.com/series/omniscient-readers-viewpoint-11",
-    "cover_url": "https://storage.azorafly.com/2020/03/بدون-عنوان-26_480p_1_1.gif",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.9",
-    "total_chapters": 319,
-    "genres": [
-      "ويبتون",
-      "قوة خارقة",
-      "اكشن",
-      "اسبوعي",
-      "وحوش",
-      "إثارة",
-      "مميز"
-    ]
-  },
-  {
-    "id": "i-picked-up-a-framed-prince",
-    "title": "I Picked Up a Framed Prince",
-    "url": "https://azorafly.com/series/i-picked-up-a-framed-prince",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/b182a342-f0b5-4d57-b5a4-3299f15b1540.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.4",
-    "total_chapters": 55,
-    "genres": [
-      "رومانسي",
-      "تاريخي",
-      "دراما",
-      "خيال",
-      "كوميدي",
-      "بدون تجسيد"
-    ]
-  },
-  {
     "id": "the-maid-with-a-child",
     "title": "The Maid With a Child",
     "url": "https://azorafly.com/series/the-maid-with-a-child",
@@ -1113,25 +1060,6 @@
     ]
   },
   {
-    "id": "the-grand-dukes-troublesome-young-lady-wants-to-live-alone",
-    "title": "The Grand Duke's Troublesome Young Lady Wants to Live Alone",
-    "url": "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/fe7fca58-3424-4d63-8681-9a25ea791820.jpg",
-    "type": "رواية",
-    "total_chapters": 0,
-    "genres": [
-      "كوميدي",
-      "رعاية أطفال",
-      "خيال",
-      "دراما",
-      "رومانسي",
-      "تاريخي",
-      "تجسيد"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
-  },
-  {
     "id": "hiding-my-identity-from-my-husband",
     "title": "Hiding My Identity From My Husband",
     "url": "https://azorafly.com/series/hiding-my-identity-from-my-husband",
@@ -1275,8 +1203,8 @@
     "type": "رواية",
     "total_chapters": 1,
     "genres": [
-      "أكشن",
       "مغامرات",
+      "أكشن",
       "رعب",
       "دراما"
     ],
@@ -1291,9 +1219,9 @@
     "type": "مانهوا",
     "total_chapters": 9,
     "genres": [
-      "دراما",
       "فانتازيا",
       "شوجو",
+      "دراما",
       "رومانسى"
     ],
     "status": "مستمر",
@@ -1310,10 +1238,10 @@
     "total_chapters": 43,
     "genres": [
       "جوسي",
-      "دراما",
       "تاريخي",
       "شوجو",
-      "رومانسي"
+      "رومانسي",
+      "دراما"
     ]
   },
   {
@@ -1329,10 +1257,10 @@
       "رعاية اطفال",
       "عائلي",
       "كوميدي",
-      "خيال",
       "سحر",
       "شوجو",
-      "رومانسي"
+      "رومانسي",
+      "خيال"
     ]
   },
   {
@@ -1345,11 +1273,11 @@
     "rating": "9.2",
     "total_chapters": 56,
     "genres": [
-      "دراما",
       "كوميدي",
-      "خيال",
       "شوجو",
-      "رومانسي"
+      "رومانسي",
+      "دراما",
+      "خيال"
     ]
   },
   {
@@ -1363,9 +1291,9 @@
     "total_chapters": 34,
     "genres": [
       "اطفال",
+      "شوجو",
       "دراما",
       "خيال",
-      "شوجو",
       "رومانسى"
     ]
   },
@@ -1376,11 +1304,11 @@
     "cover_url": "https://storage.azorafly.com/2025/04/بدون-اسم1280_20250419065125.png",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "8.9",
+    "rating": "8.5",
     "total_chapters": 69,
     "genres": [
-      "دراما",
-      "رومانسي"
+      "رومانسي",
+      "دراما"
     ]
   },
   {
@@ -1392,8 +1320,8 @@
     "total_chapters": 40,
     "genres": [
       "رواية",
-      "دراما",
       "تاريخي",
+      "دراما",
       "رومانسي",
       "بدون تجسيد"
     ],
@@ -1410,8 +1338,8 @@
     "genres": [
       "رواية",
       "حياة يومية",
-      "دراما",
       "كوميدي",
+      "دراما",
       "خيال",
       "تمثيل"
     ],
@@ -1431,8 +1359,8 @@
       "خيالى",
       "تجسد",
       "كوميدا",
-      "دراما",
       "شوجو",
+      "دراما",
       "رومانسى"
     ]
   },
@@ -1465,10 +1393,10 @@
       "هوس",
       "عائلي",
       "كوميدي",
-      "خيال",
       "سحر",
       "شوجو",
-      "رومانسي"
+      "رومانسي",
+      "خيال"
     ]
   },
   {
@@ -1494,13 +1422,138 @@
     "cover_url": "https://storage.azorafly.com/2024/11/01JDMBHETFZQC2F72X6KG8T1AF-optimized-scaled.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.1",
+    "rating": "9.2",
     "total_chapters": 110,
     "genres": [
       "تناسخ",
       "اكشن",
       "فنون قتالية",
       "فانتازيا"
+    ]
+  },
+  {
+    "id": "the-grand-dukes-troublesome-young-lady-wants-to-live-alone",
+    "title": "The Grand Duke's Troublesome Young Lady Wants to Live Alone",
+    "url": "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/fe7fca58-3424-4d63-8681-9a25ea791820.jpg",
+    "type": "رواية",
+    "total_chapters": 10,
+    "genres": [
+      "رعاية أطفال",
+      "تاريخي",
+      "تجسيد",
+      "كوميدي",
+      "رومانسي",
+      "دراما",
+      "خيال"
+    ],
+    "status": "مستمر",
+    "rating": "9.7"
+  },
+  {
+    "id": "i-think-this-contract-marriage-is-doomed1",
+    "title": "I Think This Contract Marriage Is Doomed",
+    "url": "https://azorafly.com/series/i-think-this-contract-marriage-is-doomed1",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/13/abf78e0b-c815-470d-b609-ddf75b55e874.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 50,
+    "genres": [
+      "تجسيد",
+      "كوميدي",
+      "رومانسي",
+      "خيال",
+      "سوء فهم",
+      "علاقة تعاقدية"
+    ]
+  },
+  {
+    "id": "the-youngest-daughter-of-the-great-wizard-of-the-famous-swordsmanship",
+    "title": "The youngest daughter of the great wizard of the famous swordsmanship",
+    "url": "https://azorafly.com/series/the-youngest-daughter-of-the-great-wizard-of-the-famous-swordsmanship",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/27/d4e1d4b6-312a-4c82-9e10-491da910fec5.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 20,
+    "genres": [
+      "عائلي",
+      "رعاية أطفال",
+      "سحر",
+      "رومانسي",
+      "خيال",
+      "مأساة"
+    ]
+  },
+  {
+    "id": "i'm-the-real-daughter-but-i-don't-want-to-return-to-the-duke's-family",
+    "title": "I’m the real daughter, but I don’t want to return to the duke’s family",
+    "url": "https://azorafly.com/series/i'm-the-real-daughter-but-i-don't-want-to-return-to-the-duke's-family",
+    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/2c1eec5d-35dd-469e-aeab-44c5cd10932d.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 20,
+    "genres": [
+      "تاريخي",
+      "تجسيد",
+      "خيال",
+      "رومانسي",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "solo-swordmaster",
+    "title": "Solo Swordmaster",
+    "url": "https://azorafly.com/series/solo-swordmaster",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/155cace4-74d3-4dc4-91c7-fbdfedc483fd.png",
+    "type": "مانهوا",
+    "total_chapters": 31,
+    "genres": [
+      "اكشن",
+      "مغامرات",
+      "دراما",
+      "خيال"
+    ],
+    "status": "مستمر",
+    "rating": "8.7"
+  },
+  {
+    "id": "omniscient-readers-viewpoint-11",
+    "title": "Omniscient Reader's Viewpoint",
+    "url": "https://azorafly.com/series/omniscient-readers-viewpoint-11",
+    "cover_url": "https://storage.azorafly.com/2020/03/بدون-عنوان-26_480p_1_1.gif",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.9",
+    "total_chapters": 319,
+    "genres": [
+      "ويبتون",
+      "قوة خارقة",
+      "اكشن",
+      "اسبوعي",
+      "وحوش",
+      "إثارة",
+      "مميز"
+    ]
+  },
+  {
+    "id": "i-picked-up-a-framed-prince",
+    "title": "I Picked Up a Framed Prince",
+    "url": "https://azorafly.com/series/i-picked-up-a-framed-prince",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/b182a342-f0b5-4d57-b5a4-3299f15b1540.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "9.4",
+    "total_chapters": 55,
+    "genres": [
+      "رومانسي",
+      "تاريخي",
+      "دراما",
+      "خيال",
+      "كوميدي",
+      "بدون تجسيد"
     ]
   },
   {
@@ -9816,25 +9869,6 @@
     ]
   },
   {
-    "id": "the-youngest-daughter-of-the-great-wizard-of-the-famous-swordsmanship",
-    "title": "The youngest daughter of the great wizard of the famous swordsmanship",
-    "url": "https://azorafly.com/series/the-youngest-daughter-of-the-great-wizard-of-the-famous-swordsmanship",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/27/d4e1d4b6-312a-4c82-9e10-491da910fec5.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 2,
-    "genres": [
-      "أكشن",
-      "عائلي",
-      "سحر",
-      "مأساة",
-      "خيال",
-      "رعاية أطفال",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "chick-class-hunter-is-doing-the-duty1",
     "title": "Chick Class Hunter is Doing The Duty!",
     "url": "https://azorafly.com/series/chick-class-hunter-is-doing-the-duty1",
@@ -11804,24 +11838,6 @@
       "رومانسي",
       "دراما",
       "فانتازيا"
-    ]
-  },
-  {
-    "id": "i-think-this-contract-marriage-is-doomed1",
-    "title": "I Think This Contract Marriage Is Doomed",
-    "url": "https://azorafly.com/series/i-think-this-contract-marriage-is-doomed1",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/13/abf78e0b-c815-470d-b609-ddf75b55e874.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 40,
-    "genres": [
-      "سوء فهم",
-      "علاقة تعاقدية",
-      "تجسيد",
-      "كوميدي",
-      "خيال",
-      "رومانسي"
     ]
   },
   {
@@ -29476,24 +29492,6 @@
       "أكشن",
       "تاريخي",
       "رومانسي"
-    ]
-  },
-  {
-    "id": "i'm-the-real-daughter-but-i-don't-want-to-return-to-the-duke's-family",
-    "title": "I’m the real daughter, but I don’t want to return to the duke’s family",
-    "url": "https://azorafly.com/series/i'm-the-real-daughter-but-i-don't-want-to-return-to-the-duke's-family",
-    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/2c1eec5d-35dd-469e-aeab-44c5cd10932d.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 5,
-    "genres": [
-      "أكشن",
-      "تاريخي",
-      "رومانسي",
-      "كوميدي",
-      "خيال",
-      "تجسيد"
     ]
   },
   {

@@ -6,16 +6,47 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-12-16",
-  "rating": "10.0",
+  "rating": "9.7",
   "genres": [
-    "كوميدي",
     "رعاية أطفال",
-    "خيال",
-    "دراما",
-    "رومانسي",
     "تاريخي",
-    "تجسيد"
+    "تجسيد",
+    "كوميدي",
+    "رومانسي",
+    "دراما",
+    "خيال"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-10": {
+      "name": "10"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-9": {
+      "name": "9"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-8": {
+      "name": "8"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-7": {
+      "name": "7"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-6": {
+      "name": "6"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/the-grand-dukes-troublesome-young-lady-wants-to-live-alone/chapter-1": {
+      "name": "1"
+    }
+  }
 }
