@@ -6,7 +6,7 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-12-16",
-  "rating": "10.0",
+  "rating": "9.0",
   "genres": [
     "أكشن",
     "مغامرات",
@@ -14,5 +14,9 @@
     "دراما"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/the-strange-tales-of-banwoldang1/chapter-0": {
+      "name": "0"
+    }
+  }
 }

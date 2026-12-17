@@ -6,7 +6,7 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-03",
-  "rating": "9.6",
+  "rating": "9.5",
   "genres": [
     "عصري",
     "شوجو",
@@ -15,6 +15,9 @@
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/summer-sweetness/chapter-13": {
+      "name": "13"
+    },
     "https://azorafly.com/series/summer-sweetness/chapter-12": {
       "name": "12"
     },
