@@ -1317,23 +1317,6 @@
     "status": "مستمر"
   },
   {
-    "id": "غوامض النبلاء",
-    "title": "غوامض النبلاء",
-    "url": "https://kolnovel.com/series/%d8%ba%d9%88%d8%a7%d9%85%d8%b6-%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/بدون-اسم151_20260929090619.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "دراما",
-      "غموض"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "ولادة&السيف&الشيطاني-",
     "title": "ولادة&السيف&الشيطاني-",
     "url": "https://kolnovel.com/series/birthof-tha-demon1c-sword-kol",
@@ -1341,9 +1324,14 @@
     "type": "رواية",
     "status": "مستمر",
     "is_novel": true,
-    "rating": "",
+    "rating": "9.0",
     "total_chapters": 24,
-    "genres": []
+    "genres": [
+      "أكشن",
+      "خيال",
+      "دراما",
+      "سحر"
+    ]
   },
   {
     "id": "سعي بربري",
@@ -1566,6 +1554,18 @@
     "title": "الليتش المجنون",
     "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%84%d9%8a%d8%aa%d8%b4-%d8%a7%d9%84%d9%85%d8%ac%d9%86%d9%88%d9%86",
     "cover_url": "https://kolnovel.com/wp-content/uploads/2021/03/113272.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "غوامض النبلاء",
+    "title": "غوامض النبلاء",
+    "url": "https://kolnovel.com/series/%d8%ba%d9%88%d8%a7%d9%85%d8%b6-%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/بدون-اسم151_20260929090619.png",
     "type": "رواية",
     "is_novel": true,
     "rating": "",
