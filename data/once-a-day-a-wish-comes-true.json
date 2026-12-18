@@ -8,16 +8,22 @@
   "last_update": "2026-10-22",
   "rating": "9.2",
   "genres": [
-    "عصري",
     "هوس",
+    "عصري",
+    "بدون تجسيد",
     "خيال",
     "دراما",
     "مدرسي",
-    "رومانسي",
-    "بدون تجسيد"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/once-a-day-a-wish-comes-true/chapter-101": {
+      "name": "101"
+    },
+    "https://azorafly.com/series/once-a-day-a-wish-comes-true/chapter-100": {
+      "name": "100"
+    },
     "https://azorafly.com/series/once-a-day-a-wish-comes-true/chapter-99": {
       "name": "99"
     },
