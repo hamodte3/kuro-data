@@ -8,15 +8,18 @@
   "last_update": "2026-12-01",
   "rating": "8.9",
   "genres": [
-    "الحياة المدرسية",
     "خارق للطبيعة",
-    "دراما",
-    "شوجو",
+    "الحياة المدرسية",
     "رومانسي",
-    "كوميدي"
+    "دراما",
+    "كوميدي",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/operation-name-pure-love/chapter-153": {
+      "name": "153"
+    },
     "https://azorafly.com/series/operation-name-pure-love/chapter-152": {
       "name": "152"
     },

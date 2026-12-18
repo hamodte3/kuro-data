@@ -6,14 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-04",
-  "rating": "9.4",
+  "rating": "9.5",
   "genres": [
-    "شوجو",
     "رومانسي",
-    "خيال"
+    "خيال",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-reincarnated-as-the-daughter-of-a-runaway-sub-heroine/chapter-23": {
+      "name": "23"
+    },
+    "https://azorafly.com/series/i-reincarnated-as-the-daughter-of-a-runaway-sub-heroine/chapter-22": {
+      "name": "22"
+    },
     "https://azorafly.com/series/i-reincarnated-as-the-daughter-of-a-runaway-sub-heroine/chapter-21": {
       "name": "21"
     },

@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.5",
+  "rating": "9.3",
   "genres": [
-    "خيال",
     "رومانسي",
-    "شوجو",
-    "كوميدي"
+    "خيال",
+    "كوميدي",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-contract-husband-resembles-the-male-protagonist/chapter-76": {
+      "name": "76"
+    },
     "https://azorafly.com/series/my-contract-husband-resembles-the-male-protagonist/chapter-75": {
       "name": "75"
     },

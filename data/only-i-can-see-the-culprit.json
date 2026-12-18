@@ -10,23 +10,38 @@
   "genres": [
     "فقدان ذاكرة",
     "خيالي",
-    "زمكاني",
     "خارق للطبيعة",
     "جريمة",
     "نبلاء",
+    "زمكاني",
     "اثارة",
     "خيال اكشن",
     "رواية",
     "قوة خارقة",
     "تحقيق",
-    "غموض",
-    "خيال",
-    "كوميدي",
     "أكشن",
-    "كوميدى"
+    "غموض",
+    "كوميدى",
+    "خيال",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/only-i-can-see-the-culprit/chapter-25": {
+      "name": "25"
+    },
+    "https://azorafly.com/series/only-i-can-see-the-culprit/chapter-24": {
+      "name": "24"
+    },
+    "https://azorafly.com/series/only-i-can-see-the-culprit/chapter-23": {
+      "name": "23"
+    },
+    "https://azorafly.com/series/only-i-can-see-the-culprit/chapter-22": {
+      "name": "22"
+    },
+    "https://azorafly.com/series/only-i-can-see-the-culprit/chapter-21": {
+      "name": "21"
+    },
     "https://azorafly.com/series/only-i-can-see-the-culprit/chapter-20": {
       "name": "20"
     },
