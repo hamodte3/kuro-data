@@ -9,14 +9,17 @@
   "rating": "9.8",
   "genres": [
     "ويبتون",
-    "اكشن",
     "اسبوعي",
+    "اكشن",
     "مغامرات",
     "مميز",
     "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/overgeared-12/chapter-353": {
+      "name": "353"
+    },
     "https://azorafly.com/series/overgeared-12/chapter-352": {
       "name": "352"
     },

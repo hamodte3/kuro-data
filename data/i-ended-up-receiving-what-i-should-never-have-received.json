@@ -6,12 +6,31 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-18",
-  "rating": "5.0",
+  "rating": "8.0",
   "genres": [
+    "رومانسى",
     "تاريخي",
-    "دراما",
-    "رومانسى"
+    "دراما"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/i-ended-up-receiving-what-i-should-never-have-received/chapter-6": {
+      "name": "6"
+    },
+    "https://azorafly.com/series/i-ended-up-receiving-what-i-should-never-have-received/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/i-ended-up-receiving-what-i-should-never-have-received/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/i-ended-up-receiving-what-i-should-never-have-received/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/i-ended-up-receiving-what-i-should-never-have-received/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/i-ended-up-receiving-what-i-should-never-have-received/chapter-1": {
+      "name": "1"
+    }
+  }
 }
