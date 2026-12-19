@@ -1,79 +1,5 @@
 [
   {
-    "id": "only-i-can-see-the-culprit",
-    "title": "Only I Can See The Culprit",
-    "url": "https://azorafly.com/series/only-i-can-see-the-culprit",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/ULG2UBwURN8jc7p0ddlrloSkVefp4EEj/43de65bd-1a14-407a-ac67-6f1f71580aae.png",
-    "type": "رواية",
-    "total_chapters": 25,
-    "genres": [
-      "فقدان ذاكرة",
-      "خيالي",
-      "خارق للطبيعة",
-      "جريمة",
-      "نبلاء",
-      "زمكاني",
-      "اثارة",
-      "خيال اكشن",
-      "رواية",
-      "قوة خارقة",
-      "تحقيق",
-      "أكشن",
-      "غموض",
-      "كوميدى",
-      "خيال",
-      "كوميدي"
-    ],
-    "status": "مستمر",
-    "rating": "9.0"
-  },
-  {
-    "id": "face-genius-0-year-old-top-star",
-    "title": "Face Genius, 0-Year-Old Top Star",
-    "url": "https://azorafly.com/series/face-genius-0-year-old-top-star",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/f9ba9b4c-7b86-4ed5-abf3-5b86ab33ce62.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 83,
-    "genres": [
-      "خيال",
-      "دراما"
-    ]
-  },
-  {
-    "id": "100-days-of-nahong",
-    "title": "100 days of nahong",
-    "url": "https://azorafly.com/series/100-days-of-nahong",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/84593241-2ed3-4d11-87b8-43d55a25d399.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 35,
-    "genres": [
-      "سحر",
-      "كوميدي",
-      "رومانسى"
-    ]
-  },
-  {
-    "id": "the-counts-secret-maid",
-    "title": "The Count's Secret Maid",
-    "url": "https://azorafly.com/series/the-counts-secret-maid",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/107c5190-5259-4477-87ed-959c7a894b3e.jpg",
-    "type": "مانهوا",
-    "status": "مكتمل",
-    "rating": "9.4",
-    "total_chapters": 120,
-    "genres": [
-      "غموض",
-      "رومانسي",
-      "خيال",
-      "دراما",
-      "شوجو"
-    ]
-  },
-  {
     "id": "a-maid-with-a-child1",
     "title": "A maid with a child",
     "url": "https://azorafly.com/series/a-maid-with-a-child1",
@@ -1276,12 +1202,12 @@
       "تاريخي",
       "فنتازيا",
       "غموض",
-      "رومانسي",
       "شوجو",
       "دراما",
       "انتقام",
-      "عالم اخر",
-      "كوميدي"
+      "رومانسي",
+      "كوميدي",
+      "عالم اخر"
     ]
   },
   {
@@ -1296,8 +1222,8 @@
     "genres": [
       "عائلى",
       "رعاية اطفال",
-      "رومانسي",
       "خيال",
+      "رومانسي",
       "كوميدي"
     ]
   },
@@ -1341,10 +1267,10 @@
     "total_chapters": 62,
     "genres": [
       "زمكاني",
-      "رومانسي",
       "شوجو",
-      "فانتازيا",
-      "انتقام"
+      "انتقام",
+      "رومانسي",
+      "فانتازيا"
     ]
   },
   {
@@ -1357,9 +1283,9 @@
     "rating": "7.8",
     "total_chapters": 56,
     "genres": [
-      "رومانسي",
       "شوجو",
-      "دراما"
+      "دراما",
+      "رومانسي"
     ]
   },
   {
@@ -1390,10 +1316,10 @@
     "total_chapters": 18,
     "genres": [
       "تاريخي",
-      "رومانسي",
       "دراما",
-      "بدون تجسيد",
-      "كوميدي"
+      "رومانسي",
+      "كوميدي",
+      "بدون تجسيد"
     ],
     "status": "مستمر",
     "rating": "9.6"
@@ -1423,9 +1349,9 @@
     "rating": "9.2",
     "total_chapters": 77,
     "genres": [
-      "رومانسي",
       "شوجو",
       "خيال",
+      "رومانسي",
       "كوميدي"
     ]
   },
@@ -1458,8 +1384,8 @@
     "rating": "9.7",
     "total_chapters": 42,
     "genres": [
-      "ممثلة",
       "اكشن",
+      "ممثلة",
       "دراما"
     ]
   },
@@ -1470,12 +1396,12 @@
     "cover_url": "https://storage.azorafly.com/upload/series/featured/ba3ee2b7-9312-4e67-8389-a607e6837edf/ba654052-5f26-48ae-9b3c-908003e845d7.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.8",
+    "rating": "9.3",
     "total_chapters": 11,
     "genres": [
       "الأرواح",
-      "لعبة",
       "اكشن",
+      "لعبة",
       "نظام",
       "مغامرات",
       "فانتازيا"
@@ -1507,8 +1433,8 @@
     "total_chapters": 106,
     "genres": [
       "خيالي",
-      "رومانسي",
       "شوجو",
+      "رومانسي",
       "تجسيد"
     ]
   },
@@ -1527,6 +1453,141 @@
       "أكشن",
       "إعادة إحياء",
       "خيال"
+    ]
+  },
+  {
+    "id": "i-became-the-youngest-sister-in-law-of-the-male-leads-ruined-harem",
+    "title": "I Became the youngest sister-in-law of the male leads ruined harem",
+    "url": "https://azorafly.com/series/i-became-the-youngest-sister-in-law-of-the-male-leads-ruined-harem",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/18adec3c-15ce-4651-a037-277ef8b83eeb.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 99,
+    "genres": [
+      "شوجو"
+    ]
+  },
+  {
+    "id": "to-the-wolfs-forest",
+    "title": "To the Wolf's Forest",
+    "url": "https://azorafly.com/series/to-the-wolfs-forest",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ddd2df1c-dda9-4cd7-b7cd-97d87eb92a04.jpg",
+    "type": "مانهوا",
+    "total_chapters": 2,
+    "genres": [
+      "خيالي",
+      "شوجو",
+      "فانتازيا"
+    ],
+    "status": "مستمر",
+    "rating": "9.4"
+  },
+  {
+    "id": "i-will-return-the-cup-of-destruction",
+    "title": "I Will Return the Cup of Destruction",
+    "url": "https://azorafly.com/series/i-will-return-the-cup-of-destruction",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/623ce9f9-c468-4080-a7ef-492bb79d93d6.jpg",
+    "type": "مانهوا",
+    "total_chapters": 25,
+    "genres": [
+      "رومانسى",
+      "شوجو",
+      "دراما",
+      "انتقام"
+    ],
+    "status": "مستمر",
+    "rating": "9.2"
+  },
+  {
+    "id": "the-immortal-genius-spearman",
+    "title": "The Immortal Genius Spearman",
+    "url": "https://azorafly.com/series/the-immortal-genius-spearman",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/776a6697-f6a3-473a-9bed-1326bd738b70.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.0",
+    "total_chapters": 41,
+    "genres": [
+      "اكشن",
+      "تراجع",
+      "نمو",
+      "مغامرات",
+      "فنتازيا"
+    ]
+  },
+  {
+    "id": "only-i-can-see-the-culprit",
+    "title": "Only I Can See The Culprit",
+    "url": "https://azorafly.com/series/only-i-can-see-the-culprit",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/ULG2UBwURN8jc7p0ddlrloSkVefp4EEj/43de65bd-1a14-407a-ac67-6f1f71580aae.png",
+    "type": "رواية",
+    "total_chapters": 25,
+    "genres": [
+      "فقدان ذاكرة",
+      "خيالي",
+      "خارق للطبيعة",
+      "جريمة",
+      "نبلاء",
+      "زمكاني",
+      "اثارة",
+      "خيال اكشن",
+      "رواية",
+      "قوة خارقة",
+      "تحقيق",
+      "أكشن",
+      "غموض",
+      "كوميدى",
+      "خيال",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "9.0"
+  },
+  {
+    "id": "face-genius-0-year-old-top-star",
+    "title": "Face Genius, 0-Year-Old Top Star",
+    "url": "https://azorafly.com/series/face-genius-0-year-old-top-star",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/f9ba9b4c-7b86-4ed5-abf3-5b86ab33ce62.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 83,
+    "genres": [
+      "خيال",
+      "دراما"
+    ]
+  },
+  {
+    "id": "100-days-of-nahong",
+    "title": "100 days of nahong",
+    "url": "https://azorafly.com/series/100-days-of-nahong",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/84593241-2ed3-4d11-87b8-43d55a25d399.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 35,
+    "genres": [
+      "سحر",
+      "كوميدي",
+      "رومانسى"
+    ]
+  },
+  {
+    "id": "the-counts-secret-maid",
+    "title": "The Count's Secret Maid",
+    "url": "https://azorafly.com/series/the-counts-secret-maid",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/107c5190-5259-4477-87ed-959c7a894b3e.jpg",
+    "type": "مانهوا",
+    "status": "مكتمل",
+    "rating": "9.4",
+    "total_chapters": 120,
+    "genres": [
+      "غموض",
+      "رومانسي",
+      "خيال",
+      "دراما",
+      "شوجو"
     ]
   },
   {
@@ -4919,19 +4980,6 @@
     ]
   },
   {
-    "id": "i-became-the-youngest-sister-in-law-of-the-male-leads-ruined-harem",
-    "title": "I Became the youngest sister-in-law of the male leads ruined harem",
-    "url": "https://azorafly.com/series/i-became-the-youngest-sister-in-law-of-the-male-leads-ruined-harem",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/21/7c48143f-6d5a-4afd-9660-34ef09b1e5e8.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.3",
-    "total_chapters": 98,
-    "genres": [
-      "شوجو"
-    ]
-  },
-  {
     "id": "i-only-need-the-duke's-child1",
     "title": "I Only Need the Duke's Child",
     "url": "https://azorafly.com/series/i-only-need-the-duke's-child1",
@@ -5111,23 +5159,6 @@
       "مميز",
       "فنون قتالية",
       "مغامرات"
-    ]
-  },
-  {
-    "id": "the-immortal-genius-spearman",
-    "title": "The Immortal Genius Spearman",
-    "url": "https://azorafly.com/series/the-immortal-genius-spearman",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/776a6697-f6a3-473a-9bed-1326bd738b70.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.2",
-    "total_chapters": 38,
-    "genres": [
-      "اكشن",
-      "تراجع",
-      "نمو",
-      "مغامرات",
-      "فنتازيا"
     ]
   },
   {
@@ -5835,22 +5866,6 @@
       "رومانسي",
       "مأساة"
     ]
-  },
-  {
-    "id": "i-will-return-the-cup-of-destruction",
-    "title": "I Will Return the Cup of Destruction",
-    "url": "https://azorafly.com/series/i-will-return-the-cup-of-destruction",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/623ce9f9-c468-4080-a7ef-492bb79d93d6.jpg",
-    "type": "مانهوا",
-    "total_chapters": 24,
-    "genres": [
-      "دراما",
-      "شوجو",
-      "رومانسى",
-      "انتقام"
-    ],
-    "status": "مستمر",
-    "rating": "9.2"
   },
   {
     "id": "the-vampires-sons",
@@ -6575,21 +6590,6 @@
       "رواية",
       "مغامرات"
     ]
-  },
-  {
-    "id": "to-the-wolfs-forest",
-    "title": "To the Wolf's Forest",
-    "url": "https://azorafly.com/series/to-the-wolfs-forest",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ddd2df1c-dda9-4cd7-b7cd-97d87eb92a04.jpg",
-    "type": "مانهوا",
-    "total_chapters": 1,
-    "genres": [
-      "خيالي",
-      "شوجو",
-      "فانتازيا"
-    ],
-    "status": "مستمر",
-    "rating": "9.5"
   },
   {
     "id": "everyone-was-obsessed-with-me-after-i-became-the-youngest-princess-favourite1",
