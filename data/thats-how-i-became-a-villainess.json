@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "10.0",
+  "rating": "9.8",
   "genres": [
     "فنتازيا",
-    "دراما",
-    "شوجو"
+    "شوجو",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/thats-how-i-became-a-villainess/chapter-27": {
+      "name": "27"
+    },
     "https://azorafly.com/series/thats-how-i-became-a-villainess/chapter-26": {
       "name": "26"
     },

@@ -9,15 +9,18 @@
   "rating": "9.9",
   "genres": [
     "من أصدقاء لأحباء",
-    "شوجو",
-    "كوميدي",
-    "خيال",
-    "دراما",
     "رومانسي",
-    "بدون تجسيد"
+    "شوجو",
+    "دراما",
+    "خيال",
+    "بدون تجسيد",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/erica-when-a-friend-is-obsessed-with-me1/chapter-36": {
+      "name": "36"
+    },
     "https://azorafly.com/series/erica-when-a-friend-is-obsessed-with-me1/chapter-35": {
       "name": "35"
     },

@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مكتمل",
   "last_update": "2026-12-07",
-  "rating": "8.9",
+  "rating": "9.0",
   "genres": [
     "خيالي",
-    "شوجو",
     "رومانسي",
+    "شوجو",
     "تجسيد"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/grand-duke-of-the-north/chapter-106": {
+      "name": "106"
+    },
     "https://azorafly.com/series/grand-duke-of-the-north/chapter-105": {
       "name": "105"
     },

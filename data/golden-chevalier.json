@@ -6,16 +6,22 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.9",
+  "rating": "8.8",
   "genres": [
     "زمكاني",
-    "انتقام",
-    "فانتازيا",
+    "رومانسي",
     "شوجو",
-    "رومانسي"
+    "فانتازيا",
+    "انتقام"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/golden-chevalier/chapter-62": {
+      "name": "62"
+    },
+    "https://azorafly.com/series/golden-chevalier/chapter-61": {
+      "name": "61"
+    },
     "https://azorafly.com/series/golden-chevalier/chapter-60": {
       "name": "60"
     },
