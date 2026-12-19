@@ -1,18 +1,5 @@
 [
   {
-    "id": "serim's-iron-rule",
-    "title": "Serim’s Iron Rule",
-    "url": "https://azorafly.com/series/serim's-iron-rule",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/aa62eab9-2293-44cd-99b8-236779d7d1ad.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 27,
-    "genres": [
-      "شوجو"
-    ]
-  },
-  {
     "id": "why-are-you-obsessed-even-though-youre-dead",
     "title": "Why Are You Obsessed? Even Though You're Dead",
     "url": "https://azorafly.com/series/why-are-you-obsessed-even-though-youre-dead",
@@ -1208,8 +1195,8 @@
       "أكشن",
       "غموض",
       "كوميدى",
-      "كوميدي",
-      "خيال"
+      "خيال",
+      "كوميدي"
     ],
     "status": "مستمر",
     "rating": "9.0"
@@ -1254,8 +1241,8 @@
     "total_chapters": 35,
     "genres": [
       "سحر",
-      "رومانسى",
-      "كوميدي"
+      "كوميدي",
+      "رومانسى"
     ]
   },
   {
@@ -1287,13 +1274,13 @@
       "هوس",
       "رعاية أطفال",
       "بدون تجسيد",
-      "كوميدي",
       "رومانسي",
       "خيال",
-      "دراما"
+      "دراما",
+      "كوميدي"
     ],
     "status": "مستمر",
-    "rating": "10.0"
+    "rating": "8.0"
   },
   {
     "id": "the-male-lead-i-raised-is-obsessed-with-me",
@@ -1303,9 +1290,9 @@
     "type": "مانهوا",
     "total_chapters": 14,
     "genres": [
+      "فانتازيا",
       "رومانسى",
       "كوميدي",
-      "فانتازيا",
       "شوجو"
     ],
     "status": "مستمر",
@@ -1340,12 +1327,12 @@
       "نفسي",
       "غموض",
       "رعب",
-      "كوميدي",
       "تجسيد",
       "رومانسي",
       "تاريخي",
       "خيال",
-      "دراما"
+      "دراما",
+      "كوميدي"
     ]
   },
   {
@@ -1358,9 +1345,9 @@
     "rating": "9.2",
     "total_chapters": 76,
     "genres": [
-      "كوميدي",
       "رومانسي",
       "خيال",
+      "كوميدي",
       "شوجو"
     ]
   },
@@ -1391,8 +1378,8 @@
     "total_chapters": 60,
     "genres": [
       "ايسكاي",
-      "فانتازيا",
-      "رومانسي"
+      "رومانسي",
+      "فانتازيا"
     ]
   },
   {
@@ -1405,10 +1392,10 @@
     "rating": "9.7",
     "total_chapters": 34,
     "genres": [
-      "فانتازيا",
-      "رومانسى",
       "كوميدي",
-      "شوجو"
+      "رومانسى",
+      "شوجو",
+      "فانتازيا"
     ]
   },
   {
@@ -1455,12 +1442,12 @@
     "type": "مانهوا",
     "total_chapters": 6,
     "genres": [
-      "رومانسى",
       "تاريخي",
+      "رومانسى",
       "دراما"
     ],
     "status": "مستمر",
-    "rating": "8.0"
+    "rating": "7.7"
   },
   {
     "id": "please-give-me-the-pacifier",
@@ -1513,6 +1500,38 @@
     ],
     "status": "مستمر",
     "rating": "10.0"
+  },
+  {
+    "id": "the-troublemaker-daughter-of-the-grand-duke-wants-to-live-alone",
+    "title": "The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
+    "url": "https://azorafly.com/series/the-troublemaker-daughter-of-the-grand-duke-wants-to-live-alone",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/1dc958b9-dbb9-4919-9237-352f72a5a30b.jpg",
+    "type": "مانهوا",
+    "total_chapters": 20,
+    "genres": [
+      "عائلى",
+      "رعاية اطفال",
+      "رومانسى",
+      "دراما",
+      "كوميدي",
+      "شوجو",
+      "فانتازيا"
+    ],
+    "status": "مستمر",
+    "rating": "10.0"
+  },
+  {
+    "id": "serim's-iron-rule",
+    "title": "Serim’s Iron Rule",
+    "url": "https://azorafly.com/series/serim's-iron-rule",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/aa62eab9-2293-44cd-99b8-236779d7d1ad.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 27,
+    "genres": [
+      "شوجو"
+    ]
   },
   {
     "id": "the-imperial-maiden",
