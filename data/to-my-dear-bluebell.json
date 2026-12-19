@@ -6,20 +6,35 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-10-28",
-  "rating": "9.7",
+  "rating": "9.5",
   "genres": [
     "شفاء",
     "تاريخي",
-    "سوء فهم",
-    "خيال",
-    "وجهة نظر البطل",
     "دراما",
-    "الحب الأول",
     "رومانسي",
-    "بدون تجسيد"
+    "سوء فهم",
+    "وجهة نظر البطل",
+    "بدون تجسيد",
+    "خيال",
+    "الحب الأول"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/to-my-dear-bluebell/chapter-20": {
+      "name": "20"
+    },
+    "https://azorafly.com/series/to-my-dear-bluebell/chapter-19": {
+      "name": "19"
+    },
+    "https://azorafly.com/series/to-my-dear-bluebell/chapter-18": {
+      "name": "18"
+    },
+    "https://azorafly.com/series/to-my-dear-bluebell/chapter-17": {
+      "name": "17"
+    },
+    "https://azorafly.com/series/to-my-dear-bluebell/chapter-16": {
+      "name": "16"
+    },
     "https://azorafly.com/series/to-my-dear-bluebell/chapter-15": {
       "name": "15"
     },

@@ -9,13 +9,16 @@
   "rating": "8.5",
   "genres": [
     "خيالى",
-    "كوميدى",
     "شوجو",
+    "رومانسي",
     "مغامره",
-    "رومانسي"
+    "كوميدى"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-king-is-born-on-the-road/chapter-24": {
+      "name": "24"
+    },
     "https://azorafly.com/series/a-king-is-born-on-the-road/chapter-23": {
       "name": "23"
     },

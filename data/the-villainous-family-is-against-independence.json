@@ -6,15 +6,21 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.1",
+  "rating": "9.2",
   "genres": [
-    "دراما",
+    "فنتازيا",
     "شوجو",
-    "رومانسي",
-    "فنتازيا"
+    "دراما",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-villainous-family-is-against-independence/chapter-116": {
+      "name": "116"
+    },
+    "https://azorafly.com/series/the-villainous-family-is-against-independence/chapter-115": {
+      "name": "115"
+    },
     "https://azorafly.com/series/the-villainous-family-is-against-independence/chapter-114": {
       "name": "114"
     },
