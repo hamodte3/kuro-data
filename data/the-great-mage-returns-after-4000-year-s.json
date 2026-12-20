@@ -6,19 +6,22 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.6",
+  "rating": "8.4",
   "genres": [
-    "ويبتون",
-    "قوة خارقة",
     "اكشن",
+    "ويبتون",
     "اسبوعي",
-    "وحوش",
-    "إثارة",
+    "قوة خارقة",
     "مغامرات",
-    "مميز"
+    "مميز",
+    "وحوش",
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-288": {
+      "name": "288"
+    },
     "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-287": {
       "name": "287"
     },

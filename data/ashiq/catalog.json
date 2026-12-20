@@ -812,23 +812,6 @@
     "status": "مستمر"
   },
   {
-    "id": "kengan-omega",
-    "title": "Kengan Omega",
-    "url": "https://3asq.online/manga/kengan-omega",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B3%D9%85203-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 50,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "رياضة",
-      "شونين",
-      "فنون قتالية"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "ikoku-nikki",
     "title": "Ikoku Nikki",
     "url": "https://3asq.online/manga/ikoku-nikki",
@@ -1512,7 +1495,7 @@
     "id": "the-return-of-the-corpse-king",
     "title": "The Return of The Corpse King",
     "url": "https://3asq.online/manga/the-return-of-the-corpse-king",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/ecf61b0f-bb4b-4865-a7a4-9407abc1ba49-480x691.png.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/ecf61b0f-bb4b-4865-a7a4-9407abc1ba49-525x714.png.webp",
     "type": "مانغا",
     "rating": "4.1",
     "total_chapters": 21,
@@ -1878,6 +1861,23 @@
       "رياضة",
       "شونين",
       "كوميديا"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "kengan-omega",
+    "title": "Kengan Omega",
+    "url": "https://3asq.online/manga/kengan-omega",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B3%D9%851118_20261220183545-480x691.png.webp",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 383,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "رياضة",
+      "شونين",
+      "فنون قتالية"
     ],
     "status": "مستمر"
   },

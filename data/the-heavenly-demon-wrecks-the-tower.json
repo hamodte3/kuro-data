@@ -9,14 +9,17 @@
   "rating": "8.9",
   "genres": [
     "اكشن",
-    "برج",
-    "غموض",
-    "فنون قتالية",
     "مغامرات",
-    "فنتازيا"
+    "فنتازيا",
+    "غموض",
+    "برج",
+    "فنون قتالية"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-23": {
+      "name": "23"
+    },
     "https://azorafly.com/series/the-heavenly-demon-wrecks-the-tower/chapter-22": {
       "name": "22"
     },
