@@ -9,14 +9,17 @@
   "rating": "9.8",
   "genres": [
     "خيالي",
-    "شوجو",
     "مغامرات",
+    "سحر",
     "كوميدي",
     "رومانسي",
-    "سحر"
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-flower-with-a-sword/chapter-71": {
+      "name": "71"
+    },
     "https://azorafly.com/series/the-flower-with-a-sword/chapter-70": {
       "name": "70"
     },
