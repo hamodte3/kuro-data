@@ -622,22 +622,6 @@
     "status": "مكتمل"
   },
   {
-    "id": "hajime-no-ippo-baki",
-    "title": "Hajime No Ippo (BAKI)",
-    "url": "https://3asq.online/manga/hajime-no-ippo-baki",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/06/1000698876-scaled-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.5",
-    "total_chapters": 4,
-    "genres": [
-      "دراما",
-      "رياضة",
-      "شونين",
-      "كوميديا"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "wistoria-wand-and-sword",
     "title": "WISTORIA: WAND AND SWORD",
     "url": "https://3asq.online/manga/wistoria-wand-and-sword",
@@ -1507,7 +1491,7 @@
     "id": "kingdom-2",
     "title": "Kingdom (WAN)",
     "url": "https://3asq.online/manga/kingdom-2",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-480x691.jpg.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/03/01-1-525x714.jpg.webp",
     "type": "مانغا",
     "rating": "4.7",
     "total_chapters": 152,
@@ -1878,6 +1862,22 @@
       "رياضة",
       "شونين",
       "فنون قتالية"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "hajime-no-ippo-baki",
+    "title": "Hajime No Ippo (BAKI)",
+    "url": "https://3asq.online/manga/hajime-no-ippo-baki",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/06/1797757939947-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "4.5",
+    "total_chapters": 4,
+    "genres": [
+      "دراما",
+      "رياضة",
+      "شونين",
+      "كوميديا"
     ],
     "status": "مستمر"
   },

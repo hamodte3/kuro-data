@@ -9,11 +9,17 @@
   "rating": "9.9",
   "genres": [
     "اكشن",
-    "شونين",
-    "مغامرة"
+    "مغامرة",
+    "شونين"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/chronicles-of-the-demon-faction/chapter-202": {
+      "name": "202"
+    },
+    "https://azorafly.com/series/chronicles-of-the-demon-faction/chapter-201": {
+      "name": "201"
+    },
     "https://azorafly.com/series/chronicles-of-the-demon-faction/chapter-200": {
       "name": "200"
     },
