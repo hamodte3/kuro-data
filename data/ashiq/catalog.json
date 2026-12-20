@@ -1440,23 +1440,6 @@
     "status": "مستمر"
   },
   {
-    "id": "baki-rahen",
-    "title": "Baki Rahen",
-    "url": "https://3asq.online/manga/baki-rahen",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/Baki-Rahen-1-525x714.jpg.webp",
-    "type": "مانغا",
-    "rating": "4.5",
-    "total_chapters": 73,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "رياضة",
-      "شونين",
-      "فنون قتالية"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "detective-conan",
     "title": "Detective Conan",
     "url": "https://3asq.online/manga/detective-conan",
@@ -1504,7 +1487,7 @@
     "id": "one-piece",
     "title": "One Piece",
     "url": "https://3asq.online/manga/one-piece",
-    "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-hero-480-v2.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2019/04/v1-1-asq-grid-525-v2.webp",
     "type": "مانغا",
     "rating": "4.7",
     "total_chapters": 453,
@@ -1878,6 +1861,23 @@
       "أكشن",
       "فنون قتالية",
       "مدرسة"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "baki-rahen",
+    "title": "Baki Rahen",
+    "url": "https://3asq.online/manga/baki-rahen",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B3%D9%851117-480x691.png.webp",
+    "type": "مانغا",
+    "rating": "4.5",
+    "total_chapters": 73,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "رياضة",
+      "شونين",
+      "فنون قتالية"
     ],
     "status": "مستمر"
   },

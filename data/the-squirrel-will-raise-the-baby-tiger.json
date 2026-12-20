@@ -9,12 +9,18 @@
   "rating": "9.8",
   "genres": [
     "رومانسى",
-    "دراما",
     "شوجو",
+    "دراما",
     "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-squirrel-will-raise-the-baby-tiger/chapter-27": {
+      "name": "27"
+    },
+    "https://azorafly.com/series/the-squirrel-will-raise-the-baby-tiger/chapter-26": {
+      "name": "26"
+    },
     "https://azorafly.com/series/the-squirrel-will-raise-the-baby-tiger/chapter-25": {
       "name": "25"
     },

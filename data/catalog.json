@@ -1,46 +1,5 @@
 [
   {
-    "id": "a-maid-with-a-child1",
-    "title": "A maid with a child",
-    "url": "https://azorafly.com/series/a-maid-with-a-child1",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/a1a65a8a-8c08-4cbc-8789-66b0a613c3b0.jpg",
-    "type": "رواية",
-    "total_chapters": 60,
-    "genres": [
-      "الحياة اليومية",
-      "هوس",
-      "رعاية أطفال",
-      "بدون تجسيد",
-      "رومانسي",
-      "خيال",
-      "دراما",
-      "كوميدي"
-    ],
-    "status": "مستمر",
-    "rating": "8.0"
-  },
-  {
-    "id": "i'm-a-former-office-worker-reborn-as-the-villainess-of-the-apocalypse1",
-    "title": "‏I’m a Former Office Worker Reborn as the Villainess of the Apocalypse",
-    "url": "https://azorafly.com/series/i'm-a-former-office-worker-reborn-as-the-villainess-of-the-apocalypse1",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/11/a2ca5659-bec7-4031-8c25-af66fe1fb1e8.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.9",
-    "total_chapters": 150,
-    "genres": [
-      "نفسي",
-      "غموض",
-      "رعب",
-      "تجسيد",
-      "رومانسي",
-      "تاريخي",
-      "خيال",
-      "دراما",
-      "كوميدي"
-    ]
-  },
-  {
     "id": "the-beloved-gardener-of-the-world-tree",
     "title": "The Beloved Gardener of the World Tree",
     "url": "https://azorafly.com/series/the-beloved-gardener-of-the-world-tree",
@@ -817,22 +776,6 @@
     ]
   },
   {
-    "id": "star-coin",
-    "title": "Star coin",
-    "url": "https://azorafly.com/series/star-coin",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/e4b8e296-f8d8-442e-81d7-927feec6edbc.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 18,
-    "genres": [
-      "موسيقي",
-      "صداقة",
-      "انتقام",
-      "دراما"
-    ]
-  },
-  {
     "id": "i-was-reincarnated-as-the-villainesss-sister",
     "title": "I Was Reincarnated as the Villainess's Sister",
     "url": "https://azorafly.com/series/i-was-reincarnated-as-the-villainesss-sister",
@@ -1116,22 +1059,6 @@
     ]
   },
   {
-    "id": "the-grand-dukes-bride-is-a-hellborn-warrior",
-    "title": "The Grand Duke’s Bride Is a Hellborn Warrior",
-    "url": "https://azorafly.com/series/the-grand-dukes-bride-is-a-hellborn-warrior",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/caa7019b-2ed4-4088-91c7-7a60952a092d/f95d7842-d8c0-4346-a1bd-1a0eabc94fc3.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 53,
-    "genres": [
-      "زواج مدبر",
-      "غموض",
-      "شوجو",
-      "فانتازيا"
-    ]
-  },
-  {
     "id": "the-price-is-your-everything",
     "title": "The Price Is Your Everything",
     "url": "https://azorafly.com/series/the-price-is-your-everything",
@@ -1269,8 +1196,8 @@
       "زمكاني",
       "شوجو",
       "انتقام",
-      "رومانسي",
-      "فانتازيا"
+      "فانتازيا",
+      "رومانسي"
     ]
   },
   {
@@ -1336,22 +1263,6 @@
     "genres": [
       "فنتازيا",
       "شوجو",
-      "كوميدي"
-    ]
-  },
-  {
-    "id": "my-contract-husband-resembles-the-male-protagonist",
-    "title": "My Contract Husband Resembles the Male Protagonist",
-    "url": "https://azorafly.com/series/my-contract-husband-resembles-the-male-protagonist",
-    "cover_url": "https://storage.azorafly.com/2025/05/photo_٢٠٢٥-٠٥-١٧_١٦-٠٦-٤٠.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 77,
-    "genres": [
-      "شوجو",
-      "خيال",
-      "رومانسي",
       "كوميدي"
     ]
   },
@@ -1423,22 +1334,6 @@
     "rating": "9.8"
   },
   {
-    "id": "grand-duke-of-the-north",
-    "title": "Grand Duke of the North",
-    "url": "https://azorafly.com/series/grand-duke-of-the-north",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/e0466f82-09bd-4938-b3ff-d3264c2651b0.png",
-    "type": "مانهوا",
-    "status": "مكتمل",
-    "rating": "9.0",
-    "total_chapters": 106,
-    "genres": [
-      "خيالي",
-      "شوجو",
-      "رومانسي",
-      "تجسيد"
-    ]
-  },
-  {
     "id": "dukedoms-legendary-prodigy",
     "title": "Dukedom's Legendary Prodigy",
     "url": "https://azorafly.com/series/dukedoms-legendary-prodigy",
@@ -1453,6 +1348,72 @@
       "أكشن",
       "إعادة إحياء",
       "خيال"
+    ]
+  },
+  {
+    "id": "my-fiance-is-a-former-assassin-prince",
+    "title": "My Fiance Is a Former Assassin Prince",
+    "url": "https://azorafly.com/series/my-fiance-is-a-former-assassin-prince",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d4d39619-dc49-495d-96f3-59f453e82602.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.6",
+    "total_chapters": 49,
+    "genres": [
+      "رومانسي",
+      "شوجو",
+      "انتقام",
+      "دراما",
+      "فانتازيا",
+      "تشويق"
+    ]
+  },
+  {
+    "id": "star-coin",
+    "title": "Star coin",
+    "url": "https://azorafly.com/series/star-coin",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/e4b8e296-f8d8-442e-81d7-927feec6edbc.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 18,
+    "genres": [
+      "موسيقي",
+      "صداقة",
+      "انتقام",
+      "دراما"
+    ]
+  },
+  {
+    "id": "my-contract-husband-resembles-the-male-protagonist",
+    "title": "My Contract Husband Resembles the Male Protagonist",
+    "url": "https://azorafly.com/series/my-contract-husband-resembles-the-male-protagonist",
+    "cover_url": "https://storage.azorafly.com/2025/05/photo_٢٠٢٥-٠٥-١٧_١٦-٠٦-٤٠.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 77,
+    "genres": [
+      "شوجو",
+      "رومانسي",
+      "خيال",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "grand-duke-of-the-north",
+    "title": "Grand Duke of the North",
+    "url": "https://azorafly.com/series/grand-duke-of-the-north",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/e0466f82-09bd-4938-b3ff-d3264c2651b0.png",
+    "type": "مانهوا",
+    "status": "مكتمل",
+    "rating": "9.0",
+    "total_chapters": 106,
+    "genres": [
+      "خيالي",
+      "شوجو",
+      "رومانسي",
+      "تجسيد"
     ]
   },
   {
@@ -1489,15 +1450,31 @@
     "url": "https://azorafly.com/series/i-will-return-the-cup-of-destruction",
     "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/623ce9f9-c468-4080-a7ef-492bb79d93d6.jpg",
     "type": "مانهوا",
-    "total_chapters": 25,
+    "total_chapters": 26,
     "genres": [
       "رومانسى",
       "شوجو",
-      "دراما",
-      "انتقام"
+      "انتقام",
+      "دراما"
     ],
     "status": "مستمر",
     "rating": "9.2"
+  },
+  {
+    "id": "the-grand-dukes-bride-is-a-hellborn-warrior",
+    "title": "The Grand Duke’s Bride Is a Hellborn Warrior",
+    "url": "https://azorafly.com/series/the-grand-dukes-bride-is-a-hellborn-warrior",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/caa7019b-2ed4-4088-91c7-7a60952a092d/f95d7842-d8c0-4346-a1bd-1a0eabc94fc3.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.6",
+    "total_chapters": 54,
+    "genres": [
+      "زواج مدبر",
+      "غموض",
+      "شوجو",
+      "فانتازيا"
+    ]
   },
   {
     "id": "the-immortal-genius-spearman",
@@ -1514,6 +1491,63 @@
       "نمو",
       "مغامرات",
       "فنتازيا"
+    ]
+  },
+  {
+    "id": "the-squirrel-will-raise-the-baby-tiger",
+    "title": "The Squirrel Will Raise The Baby Tiger",
+    "url": "https://azorafly.com/series/the-squirrel-will-raise-the-baby-tiger",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/64eb6eb9-058c-4f5b-9175-851b39db4697.jpg",
+    "type": "مانهوا",
+    "total_chapters": 27,
+    "genres": [
+      "رومانسى",
+      "شوجو",
+      "دراما",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "9.8"
+  },
+  {
+    "id": "a-maid-with-a-child1",
+    "title": "A maid with a child",
+    "url": "https://azorafly.com/series/a-maid-with-a-child1",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/a1a65a8a-8c08-4cbc-8789-66b0a613c3b0.jpg",
+    "type": "رواية",
+    "total_chapters": 60,
+    "genres": [
+      "الحياة اليومية",
+      "هوس",
+      "رعاية أطفال",
+      "بدون تجسيد",
+      "رومانسي",
+      "خيال",
+      "دراما",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "8.0"
+  },
+  {
+    "id": "i'm-a-former-office-worker-reborn-as-the-villainess-of-the-apocalypse1",
+    "title": "‏I’m a Former Office Worker Reborn as the Villainess of the Apocalypse",
+    "url": "https://azorafly.com/series/i'm-a-former-office-worker-reborn-as-the-villainess-of-the-apocalypse1",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/11/a2ca5659-bec7-4031-8c25-af66fe1fb1e8.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "9.9",
+    "total_chapters": 150,
+    "genres": [
+      "نفسي",
+      "غموض",
+      "رعب",
+      "تجسيد",
+      "رومانسي",
+      "تاريخي",
+      "خيال",
+      "دراما",
+      "كوميدي"
     ]
   },
   {
@@ -5014,24 +5048,6 @@
     "rating": "9.5"
   },
   {
-    "id": "my-fiance-is-a-former-assassin-prince",
-    "title": "My Fiance Is a Former Assassin Prince",
-    "url": "https://azorafly.com/series/my-fiance-is-a-former-assassin-prince",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d4d39619-dc49-495d-96f3-59f453e82602.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.6",
-    "total_chapters": 48,
-    "genres": [
-      "فانتازيا",
-      "شوجو",
-      "انتقام",
-      "دراما",
-      "تشويق",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "the-golden-handed-baby-fixes-everything",
     "title": "The Golden Handed Baby Fixes Everything!",
     "url": "https://azorafly.com/series/the-golden-handed-baby-fixes-everything",
@@ -5326,22 +5342,6 @@
     ],
     "status": "مستمر",
     "rating": "9.5"
-  },
-  {
-    "id": "the-squirrel-will-raise-the-baby-tiger",
-    "title": "The Squirrel Will Raise The Baby Tiger",
-    "url": "https://azorafly.com/series/the-squirrel-will-raise-the-baby-tiger",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/64eb6eb9-058c-4f5b-9175-851b39db4697.jpg",
-    "type": "مانهوا",
-    "total_chapters": 25,
-    "genres": [
-      "رومانسى",
-      "دراما",
-      "شوجو",
-      "كوميدي"
-    ],
-    "status": "مستمر",
-    "rating": "9.8"
   },
   {
     "id": "regression-of-the-yong-clan-heir",
