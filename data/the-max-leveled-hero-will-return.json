@@ -5,22 +5,28 @@
   "description": "الأمير دايفيد، الذي استيقظ غيبوبة، وصل إلى ممر ضخم حيث كانت أرواح الأبطال مجتمعة. عاد ليصبح بطلا للعالم كله!",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-05-07",
-  "rating": "8.9",
+  "last_update": "2026-12-05",
+  "rating": "9.0",
   "genres": [
     "خارق للطبيعة",
+    "اكشن",
     "مانهوا",
-    "قوة خارقة",
     "اسبوعي",
-    "مغامرات",
-    "شونين",
+    "قوة خارقة",
+    "مميز",
     "سحر",
-    "أكشن",
-    "إثارة",
-    "مميز"
+    "شونين",
+    "مغامرات",
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-max-leveled-hero-will-return/chapter-258": {
+      "name": "258"
+    },
+    "https://azorafly.com/series/the-max-leveled-hero-will-return/chapter-257": {
+      "name": "257"
+    },
     "https://azorafly.com/series/the-max-leveled-hero-will-return/chapter-256": {
       "name": "256"
     },

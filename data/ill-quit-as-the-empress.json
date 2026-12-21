@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.2",
+  "rating": "9.0",
   "genres": [
     "رعاية اطفال",
+    "رومانسى",
     "شوجو",
     "خيال",
-    "دراما",
-    "رومانسى"
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/ill-quit-as-the-empress/chapter-31": {
+      "name": "31"
+    },
     "https://azorafly.com/series/ill-quit-as-the-empress/chapter-30": {
       "name": "30"
     },

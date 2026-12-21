@@ -9,12 +9,15 @@
   "rating": "9.8",
   "genres": [
     "اكشن",
-    "فنون قتالية",
     "إعادة إحياء",
-    "فانتازيا"
+    "فانتازيا",
+    "فنون قتالية"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-dragonslayers-peerless-regression/chapter-116": {
+      "name": "116"
+    },
     "https://azorafly.com/series/a-dragonslayers-peerless-regression/chapter-115": {
       "name": "115"
     },

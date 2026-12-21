@@ -8,14 +8,17 @@
   "last_update": "2026-12-05",
   "rating": "9.3",
   "genres": [
-    "شوجو",
-    "دراما",
-    "فانتازيا",
     "انتقام",
-    "خيال"
+    "شوجو",
+    "فانتازيا",
+    "خيال",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-price-is-your-everything/chapter-138": {
+      "name": "138"
+    },
     "https://azorafly.com/series/the-price-is-your-everything/chapter-137": {
       "name": "137"
     },

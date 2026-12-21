@@ -9,14 +9,17 @@
   "rating": "9.7",
   "genres": [
     "خيالي",
-    "كوميدي",
-    "مغامرات",
+    "رومانسي",
     "شوجو",
-    "دراما",
-    "رومانسي"
+    "مغامرات",
+    "كوميدي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-watched-a-play/chapter-63": {
+      "name": "63"
+    },
     "https://azorafly.com/series/i-watched-a-play/chapter-62": {
       "name": "62"
     },
