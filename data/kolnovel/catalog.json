@@ -1429,18 +1429,6 @@
     "status": "مستمر"
   },
   {
-    "id": "أسرار سيد الدمى الخالد",
-    "title": "أسرار سيد الدمى الخالد",
-    "url": "https://kolnovel.com/series/%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d8%b3%d9%8a%d8%af-%d8%a7%d9%84%d8%af%d9%85%d9%89-%d8%a7%d9%84%d8%ae%d8%a7%d9%84%d8%af",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/07/بدون-اسم67_20260622033133.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "سيد التمنّي",
     "title": "سيد التمنّي",
     "url": "https://kolnovel.com/series/%d8%b3%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d9%85%d9%86%d9%91%d9%8a",
@@ -1489,18 +1477,6 @@
     "status": "مستمر"
   },
   {
-    "id": "اليونان في العصر البرونزي",
-    "title": "اليونان في العصر البرونزي",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d9%86%d8%b2%d9%8a",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_de128404-1977-46ab-8096-275d01192781.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": []
-  },
-  {
     "id": "بوابة الخلود",
     "title": "بوابة الخلود",
     "url": "https://kolnovel.com/series/%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af",
@@ -1537,18 +1513,6 @@
     "status": "مستمر"
   },
   {
-    "id": "منظور قارئ كلي العلم",
-    "title": "منظور قارئ كلي العلم",
-    "url": "https://kolnovel.com/series/%d9%85%d9%86%d8%b8%d9%88%d8%b1-%d9%82%d8%a7%d8%b1%d8%a6-%d9%83%d9%84%d9%8a-%d8%a7%d9%84%d8%b9%d9%84%d9%85",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/11/Omniscient_readers_viewpoint.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": []
-  },
-  {
     "id": "كيف أعاد بطل واقعي بناء المملكة",
     "title": "كيف أعاد بطل واقعي بناء المملكة",
     "url": "https://kolnovel.com/series/%d9%83%d9%8a%d9%81-%d8%a3%d8%b9%d8%a7%d8%af-%d8%a8%d8%b7%d9%84-%d9%88%d8%a7%d9%82%d8%b9%d9%8a-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9",
@@ -1565,6 +1529,42 @@
     "title": "سليل المملكة",
     "url": "https://kolnovel.com/series/kingdoms-bloodline",
     "cover_url": "https://kolnovel.com/wp-content/uploads/2022/10/سليل-المملكة_20250918_161202_٠٠٠٠.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "اليونان في العصر البرونزي",
+    "title": "اليونان في العصر البرونزي",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d9%86%d8%b2%d9%8a",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_de128404-1977-46ab-8096-275d01192781.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": []
+  },
+  {
+    "id": "منظور قارئ كلي العلم",
+    "title": "منظور قارئ كلي العلم",
+    "url": "https://kolnovel.com/series/%d9%85%d9%86%d8%b8%d9%88%d8%b1-%d9%82%d8%a7%d8%b1%d8%a6-%d9%83%d9%84%d9%8a-%d8%a7%d9%84%d8%b9%d9%84%d9%85",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/11/Omniscient_readers_viewpoint.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": []
+  },
+  {
+    "id": "أسرار سيد الدمى الخالد",
+    "title": "أسرار سيد الدمى الخالد",
+    "url": "https://kolnovel.com/series/%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d8%b3%d9%8a%d8%af-%d8%a7%d9%84%d8%af%d9%85%d9%89-%d8%a7%d9%84%d8%ae%d8%a7%d9%84%d8%af",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/07/بدون-اسم67_20260622033133.png",
     "type": "رواية",
     "is_novel": true,
     "rating": "",
