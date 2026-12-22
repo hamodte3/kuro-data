@@ -1,51 +1,5 @@
 [
   {
-    "id": "thats-how-i-became-a-villainess",
-    "title": "That’s How I Became a Villainess",
-    "url": "https://azorafly.com/series/thats-how-i-became-a-villainess",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/1daaa8f5-066e-4458-8db2-3ba88e0518f1.png",
-    "type": "مانهوا",
-    "total_chapters": 27,
-    "genres": [
-      "فنتازيا",
-      "شوجو",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "9.8"
-  },
-  {
-    "id": "to-the-wolfs-forest",
-    "title": "To the Wolf's Forest",
-    "url": "https://azorafly.com/series/to-the-wolfs-forest",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ddd2df1c-dda9-4cd7-b7cd-97d87eb92a04.jpg",
-    "type": "مانهوا",
-    "total_chapters": 2,
-    "genres": [
-      "خيالي",
-      "شوجو",
-      "فانتازيا"
-    ],
-    "status": "مستمر",
-    "rating": "9.4"
-  },
-  {
-    "id": "the-grand-dukes-bride-is-a-hellborn-warrior",
-    "title": "The Grand Duke’s Bride Is a Hellborn Warrior",
-    "url": "https://azorafly.com/series/the-grand-dukes-bride-is-a-hellborn-warrior",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/caa7019b-2ed4-4088-91c7-7a60952a092d/f95d7842-d8c0-4346-a1bd-1a0eabc94fc3.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 54,
-    "genres": [
-      "زواج مدبر",
-      "غموض",
-      "شوجو",
-      "فانتازيا"
-    ]
-  },
-  {
     "id": "the-immortal-genius-spearman",
     "title": "The Immortal Genius Spearman",
     "url": "https://azorafly.com/series/the-immortal-genius-spearman",
@@ -1236,9 +1190,9 @@
     "total_chapters": 89,
     "genres": [
       "مانهوا",
-      "رومانسي",
       "شوجو",
       "فانتازيا",
+      "رومانسي",
       "دراما"
     ]
   },
@@ -1287,10 +1241,10 @@
     "total_chapters": 33,
     "genres": [
       "اطفال",
-      "رومانسي",
       "شوجو",
-      "كوميدي",
-      "فانتازيا"
+      "فانتازيا",
+      "رومانسي",
+      "كوميدي"
     ]
   },
   {
@@ -1339,8 +1293,8 @@
     "genres": [
       "فنتازيا",
       "إعادة إحياء",
-      "رومانسي",
       "شوجو",
+      "رومانسي",
       "كوميدي",
       "دراما"
     ]
@@ -1394,9 +1348,9 @@
       "عائلي",
       "سحر",
       "انتقام",
-      "رومانسي",
       "بدون تجسيد",
       "كوميدي",
+      "رومانسي",
       "رعاية أطفال",
       "خيال",
       "دراما"
@@ -1429,11 +1383,11 @@
       "لعبة",
       "رواية",
       "سوء فهم",
-      "رومانسي",
       "علاقة تعاقدية",
+      "رومانسي",
       "رعاية أطفال",
-      "تاريخي",
       "كوميدي",
+      "تاريخي",
       "تجسيد",
       "خيال",
       "دراما"
@@ -1452,8 +1406,8 @@
     "total_chapters": 68,
     "genres": [
       "عودة بالزمن",
-      "رومانسي",
       "شوجو",
+      "رومانسي",
       "كوميدي",
       "خيال",
       "دراما"
@@ -1487,30 +1441,10 @@
     "total_chapters": 63,
     "genres": [
       "خيالي",
-      "رومانسي",
       "شوجو",
       "مغامرات",
-      "كوميدي",
-      "دراما"
-    ]
-  },
-  {
-    "id": "looking-for-the-villainess's-contract-husband1",
-    "title": "Looking For The Villainess’s Contract Husband",
-    "url": "https://azorafly.com/series/looking-for-the-villainess's-contract-husband1",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/48e10e84-3c04-4b24-aa4f-a0d5d7870997/cd0d346b-63d5-4fef-83aa-71161b9841a1.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 100,
-    "genres": [
-      "عائلي",
-      "رعاية أطفال",
-      "تاريخي",
       "رومانسي",
       "كوميدي",
-      "تجسيد",
-      "خيال",
       "دراما"
     ]
   },
@@ -1530,6 +1464,127 @@
     ],
     "status": "مستمر",
     "rating": "9.0"
+  },
+  {
+    "id": "a-child-who-looks-like-me",
+    "title": "A Child Who Looks Like Me",
+    "url": "https://azorafly.com/series/a-child-who-looks-like-me",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/64fe7479-b0b9-4e66-aedb-1c55238c82f1.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 63,
+    "genres": [
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-dukes-wife-obsession",
+    "title": "The Duke’s Wife Obsession",
+    "url": "https://azorafly.com/series/the-dukes-wife-obsession",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/17/79fa42f5-66b9-4d5f-b351-f54f134a18de.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.9",
+    "total_chapters": 57,
+    "genres": [
+      "مانهوا",
+      "ويبتون",
+      "تناسخ",
+      "فيكتوري",
+      "عصور وسطى",
+      "هوس",
+      "زواج مدبر",
+      "عودة بالزمن",
+      "فنتازيا",
+      "عالم اخر",
+      "شوجو",
+      "فانتازيا",
+      "رومانسي",
+      "كوميدي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-detective-agency-for-regretful-male-leads-is-now-open-for-business",
+    "title": "The Detective Agency For Regretful Male Leads Is Now Open For Business!",
+    "url": "https://azorafly.com/series/the-detective-agency-for-regretful-male-leads-is-now-open-for-business",
+    "cover_url": "https://storage.azorafly.com/2025/07/neuralpony.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.6",
+    "total_chapters": 69,
+    "genres": [
+      "رومانسي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "looking-for-the-villainess's-contract-husband1",
+    "title": "Looking For The Villainess’s Contract Husband",
+    "url": "https://azorafly.com/series/looking-for-the-villainess's-contract-husband1",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/48e10e84-3c04-4b24-aa4f-a0d5d7870997/cd0d346b-63d5-4fef-83aa-71161b9841a1.jpg",
+    "type": "رواية",
+    "status": "مكتمل",
+    "rating": "10.0",
+    "total_chapters": 144,
+    "genres": [
+      "عائلي",
+      "رومانسي",
+      "رعاية أطفال",
+      "كوميدي",
+      "تاريخي",
+      "تجسيد",
+      "خيال",
+      "دراما"
+    ]
+  },
+  {
+    "id": "thats-how-i-became-a-villainess",
+    "title": "That’s How I Became a Villainess",
+    "url": "https://azorafly.com/series/thats-how-i-became-a-villainess",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/1daaa8f5-066e-4458-8db2-3ba88e0518f1.png",
+    "type": "مانهوا",
+    "total_chapters": 27,
+    "genres": [
+      "فنتازيا",
+      "شوجو",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.8"
+  },
+  {
+    "id": "to-the-wolfs-forest",
+    "title": "To the Wolf's Forest",
+    "url": "https://azorafly.com/series/to-the-wolfs-forest",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ddd2df1c-dda9-4cd7-b7cd-97d87eb92a04.jpg",
+    "type": "مانهوا",
+    "total_chapters": 2,
+    "genres": [
+      "خيالي",
+      "شوجو",
+      "فانتازيا"
+    ],
+    "status": "مستمر",
+    "rating": "9.4"
+  },
+  {
+    "id": "the-grand-dukes-bride-is-a-hellborn-warrior",
+    "title": "The Grand Duke’s Bride Is a Hellborn Warrior",
+    "url": "https://azorafly.com/series/the-grand-dukes-bride-is-a-hellborn-warrior",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/caa7019b-2ed4-4088-91c7-7a60952a092d/f95d7842-d8c0-4346-a1bd-1a0eabc94fc3.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.6",
+    "total_chapters": 54,
+    "genres": [
+      "زواج مدبر",
+      "غموض",
+      "شوجو",
+      "فانتازيا"
+    ]
   },
   {
     "id": "the-male-lead-i-raised-is-obsessed-with-me",
@@ -6952,20 +7007,6 @@
     ]
   },
   {
-    "id": "the-detective-agency-for-regretful-male-leads-is-now-open-for-business",
-    "title": "The Detective Agency For Regretful Male Leads Is Now Open For Business!",
-    "url": "https://azorafly.com/series/the-detective-agency-for-regretful-male-leads-is-now-open-for-business",
-    "cover_url": "https://storage.azorafly.com/2025/07/neuralpony.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.6",
-    "total_chapters": 67,
-    "genres": [
-      "رومانسي",
-      "دراما"
-    ]
-  },
-  {
     "id": "what-death-taught-me",
     "title": "What Death taught me",
     "url": "https://azorafly.com/series/what-death-taught-me",
@@ -7483,33 +7524,6 @@
       "دراما",
       "شوجو",
       "رومانسي",
-      "فنتازيا"
-    ]
-  },
-  {
-    "id": "the-dukes-wife-obsession",
-    "title": "The Duke’s Wife Obsession",
-    "url": "https://azorafly.com/series/the-dukes-wife-obsession",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/17/79fa42f5-66b9-4d5f-b351-f54f134a18de.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.9",
-    "total_chapters": 56,
-    "genres": [
-      "مانهوا",
-      "تناسخ",
-      "ويبتون",
-      "هوس",
-      "زواج مدبر",
-      "فيكتوري",
-      "عصور وسطى",
-      "فانتازيا",
-      "عودة بالزمن",
-      "دراما",
-      "شوجو",
-      "كوميدي",
-      "رومانسي",
-      "عالم اخر",
       "فنتازيا"
     ]
   },
@@ -29178,21 +29192,6 @@
       "رومانسي",
       "خيال",
       "كوميدي"
-    ]
-  },
-  {
-    "id": "a-child-who-looks-like-me",
-    "title": "A Child Who Looks Like Me",
-    "url": "https://azorafly.com/series/a-child-who-looks-like-me",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/01/04/097a3d54-8f6e-4df1-83dc-d236815e73fa.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 62,
-    "genres": [
-      "أكشن",
-      "رومانسي",
-      "شوجو"
     ]
   },
   {
