@@ -9,12 +9,18 @@
   "rating": "9.9",
   "genres": [
     "فنتازيا",
-    "شوجو",
     "رومانسى",
+    "شوجو",
     "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-maid-with-a-child/chapter-43": {
+      "name": "43"
+    },
+    "https://azorafly.com/series/the-maid-with-a-child/chapter-42": {
+      "name": "42"
+    },
     "https://azorafly.com/series/the-maid-with-a-child/chapter-41": {
       "name": "41"
     },

@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-03",
-  "rating": "7.3",
+  "rating": "7.5",
   "genres": [
+    "فانتازيا",
     "دراما",
     "شوجو",
-    "رومانسي",
-    "فانتازيا"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-forgotten-field/chapter-45": {
+      "name": "45"
+    },
     "https://azorafly.com/series/the-forgotten-field/chapter-44": {
       "name": "44"
     },

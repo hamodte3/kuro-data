@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.7",
+  "rating": "7.7",
   "genres": [
     "اكشن",
-    "مغامرات",
+    "خيال",
     "دراما",
-    "خيال"
+    "مغامرات"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/solo-swordmaster/chapter-32": {
+      "name": "32"
+    },
     "https://azorafly.com/series/solo-swordmaster/chapter-31": {
       "name": "31"
     },

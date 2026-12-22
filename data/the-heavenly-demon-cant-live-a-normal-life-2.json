@@ -10,11 +10,14 @@
   "genres": [
     "اسبوعي",
     "اكشن",
-    "خيال",
-    "فنتازيا"
+    "فنتازيا",
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-heavenly-demon-cant-live-a-normal-life-2/chapter-220": {
+      "name": "220"
+    },
     "https://azorafly.com/series/the-heavenly-demon-cant-live-a-normal-life-2/chapter-219": {
       "name": "219"
     },

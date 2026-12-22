@@ -9,15 +9,18 @@
   "rating": "9.9",
   "genres": [
     "ويبتون",
-    "قوة خارقة",
-    "اكشن",
     "اسبوعي",
+    "اكشن",
+    "قوة خارقة",
+    "مميز",
     "وحوش",
-    "إثارة",
-    "مميز"
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/omniscient-readers-viewpoint-11/chapter-321": {
+      "name": "321"
+    },
     "https://azorafly.com/series/omniscient-readers-viewpoint-11/chapter-320": {
       "name": "320"
     },
