@@ -10,14 +10,17 @@
   "genres": [
     "رعاية اطفال",
     "عائلي",
-    "كوميدي",
+    "رومانسي",
+    "خيال",
     "سحر",
     "شوجو",
-    "رومانسي",
-    "خيال"
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-little-tyrant-is-making-a-scene/chapter-58": {
+      "name": "58"
+    },
     "https://azorafly.com/series/the-little-tyrant-is-making-a-scene/chapter-57": {
       "name": "57"
     },

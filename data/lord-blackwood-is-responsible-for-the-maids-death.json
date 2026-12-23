@@ -9,11 +9,14 @@
   "rating": "9.4",
   "genres": [
     "خيالي",
-    "شوجو",
-    "رومانسى"
+    "رومانسى",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/lord-blackwood-is-responsible-for-the-maids-death/chapter-22": {
+      "name": "22"
+    },
     "https://azorafly.com/series/lord-blackwood-is-responsible-for-the-maids-death/chapter-21": {
       "name": "21"
     },

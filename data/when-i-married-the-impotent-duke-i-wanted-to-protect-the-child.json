@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.1",
+  "rating": "9.2",
   "genres": [
     "اطفال",
-    "شوجو",
-    "دراما",
     "خيال",
-    "رومانسى"
+    "رومانسى",
+    "شوجو",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/when-i-married-the-impotent-duke-i-wanted-to-protect-the-child/chapter-35": {
+      "name": "35"
+    },
     "https://azorafly.com/series/when-i-married-the-impotent-duke-i-wanted-to-protect-the-child/chapter-34": {
       "name": "34"
     },
