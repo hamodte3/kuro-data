@@ -1,22 +1,119 @@
 [
   {
-    "id": "the-strongest-family-has-arrived",
-    "title": "The Strongest Family Has Arrived!",
-    "url": "https://azorafly.com/series/the-strongest-family-has-arrived",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/d7a60dfd-668f-4e4e-bc20-3fca39d77171.jpg",
+    "id": "doctor-reborn",
+    "title": "Doctor Reborn",
+    "url": "https://azorafly.com/series/doctor-reborn",
+    "cover_url": "https://storage.azorafly.com/2021/01/resource.jpeg",
     "type": "مانهوا",
-    "total_chapters": 22,
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 256,
     "genres": [
-      "عائلي",
-      "كوميدى",
-      "شوجو",
+      "اكشن",
+      "اسبوعي",
+      "زمكاني",
+      "إعادة إحياء",
       "خيال",
-      "عودة بالزمن",
       "دراما",
-      "رومانسى"
+      "شونين",
+      "فنون قتالية",
+      "إثارة"
+    ]
+  },
+  {
+    "id": "ceo",
+    "title": "CEO",
+    "url": "https://azorafly.com/series/ceo",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/1f851b0b-e01f-4808-8fe3-837ecf380e84.jpg",
+    "type": "مانهوا",
+    "total_chapters": 1,
+    "genres": [
+      "اكشن",
+      "شونين"
     ],
     "status": "مستمر",
-    "rating": "9.4"
+    "rating": "10.0"
+  },
+  {
+    "id": "wasn't-i-the-female-lead-of-a-regret-novel",
+    "title": "Wasn't I the Female Lead of a Regret Novel?",
+    "url": "https://azorafly.com/series/wasn't-i-the-female-lead-of-a-regret-novel",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/5f84467c-bc81-4f6a-9853-b19d57a26b3d.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 37,
+    "genres": [
+      "حريم عكسي",
+      "مثلث حب",
+      "رومانسي",
+      "سوء فهم",
+      "تجسيد",
+      "خيال",
+      "دراما",
+      "كوميدي",
+      "شوجو",
+      "علاقة تعاقدية"
+    ]
+  },
+  {
+    "id": "i-wasnt-planning-to-board-the-ghost-ship",
+    "title": "I Wasn’t Planning to Board the Ghost Ship!",
+    "url": "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/280ff4e4-aed6-428d-9d70-59cef28a3ed8.jpg",
+    "type": "رواية",
+    "total_chapters": 15,
+    "genres": [
+      "خارق للطبيعة",
+      "خيال",
+      "رومانسي",
+      "بدون تجسيد",
+      "دراما",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "10.0"
+  },
+  {
+    "id": "undead-calamity",
+    "title": "Undead Calamity",
+    "url": "https://azorafly.com/series/undead-calamity",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d67a0533-a5b8-4193-ab58-07aff300de24.webp",
+    "type": "مانهوا",
+    "total_chapters": 0,
+    "genres": []
+  },
+  {
+    "id": "surviving-as-the-crown-princes-childhood-friend",
+    "title": "Surviving as the crown prince’s childhood friend",
+    "url": "https://azorafly.com/series/surviving-as-the-crown-princes-childhood-friend",
+    "cover_url": "https://storage.azorafly.com/2025/10/BD_C3_B8_AE_C1_EE__C6_F7.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.9",
+    "total_chapters": 43,
+    "genres": [
+      "جوسي",
+      "تاريخي",
+      "شوجو",
+      "رومانسي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-princess-who-returned-by-dying-became-the-tyrants-personal-chef",
+    "title": "The Princess Who Returned by Dying Became the Tyrant’s Personal Chef",
+    "url": "https://azorafly.com/series/the-princess-who-returned-by-dying-became-the-tyrants-personal-chef",
+    "cover_url": "https://storage.azorafly.com/2025/12/resource-1.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.6",
+    "total_chapters": 49,
+    "genres": [
+      "عودة بالزمن",
+      "كوميدي",
+      "رومانسي"
+    ]
   },
   {
     "id": "never-mind-the-heir-i'll-focus-on-healing",
@@ -32,59 +129,6 @@
       "تناسخ",
       "اكشن",
       "نبلاء"
-    ]
-  },
-  {
-    "id": "the-baby-raising-a-devil",
-    "title": "The Baby Raising a Devil",
-    "url": "https://azorafly.com/series/the-baby-raising-a-devil",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/01/10/ad9d711a-7a59-4834-8e38-3abdd4c84eb7.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 69,
-    "genres": [
-      "ايسكاي",
-      "الحياة اليومية",
-      "غموض",
-      "سحر",
-      "رومانسي",
-      "شوجو",
-      "مغامرات",
-      "تاريخي",
-      "خيال",
-      "دراما",
-      "إثارة"
-    ]
-  },
-  {
-    "id": "i-am-the-commander-of-the-second-male-leads-knights",
-    "title": "I Am The Commander Of The Second Male Lead's Knights",
-    "url": "https://azorafly.com/series/i-am-the-commander-of-the-second-male-leads-knights",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/7ba028a7-c598-4494-997c-01f10178bb90.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.4",
-    "total_chapters": 46,
-    "genres": [
-      "تناسخ",
-      "رومانسي",
-      "شوجو",
-      "فانتازيا",
-      "دراما"
-    ]
-  },
-  {
-    "id": "the-crown-princes-fiancee",
-    "title": "The Crown Prince’s Fiancée",
-    "url": "https://azorafly.com/series/the-crown-princes-fiancee",
-    "cover_url": "https://storage.azorafly.com/2022/10/20221031_144231.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 61,
-    "genres": [
-      "شوجو"
     ]
   },
   {
@@ -139,23 +183,6 @@
     ]
   },
   {
-    "id": "the-grand-duke's-new-daughter-in-law-is-a-little-fierce",
-    "title": "The Grand Duke’s New Daughter-In-law is a Little Fierce",
-    "url": "https://azorafly.com/series/the-grand-duke's-new-daughter-in-law-is-a-little-fierce",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/b733f3b5-9882-4fa9-bff9-af003d42e73f.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 33,
-    "genres": [
-      "اطفال",
-      "شوجو",
-      "فانتازيا",
-      "رومانسي",
-      "كوميدي"
-    ]
-  },
-  {
     "id": "the-baby-sprout-who-bloomed-in-the-villain-duke's-family",
     "title": "The Baby Sprout Who Bloomed in the Villain Duke’s Family",
     "url": "https://azorafly.com/series/the-baby-sprout-who-bloomed-in-the-villain-duke's-family",
@@ -187,46 +214,6 @@
       "اكشن",
       "فنتازيا",
       "مغامرات"
-    ]
-  },
-  {
-    "id": "24-hours-resurrection-of-the-villainess",
-    "title": "24 Hours Resurrection of the Villainess",
-    "url": "https://azorafly.com/series/24-hours-resurrection-of-the-villainess",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/b00a38e1-1b46-478b-80f0-5d1a7feed33f/65097ddf-48b3-4a0f-be80-9fed715b5c55.jpeg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.1",
-    "total_chapters": 100,
-    "genres": [
-      "رومانسي",
-      "فنتازيا",
-      "إعادة إحياء",
-      "شوجو",
-      "كوميدي",
-      "دراما"
-    ]
-  },
-  {
-    "id": "the-max-leveled-hero-will-return",
-    "title": "The MAX leveled hero will return!",
-    "url": "https://azorafly.com/series/the-max-leveled-hero-will-return",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/01/20/c28fc823-beb6-46fe-84d9-bbaf419116d1.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.0",
-    "total_chapters": 258,
-    "genres": [
-      "خارق للطبيعة",
-      "اكشن",
-      "مانهوا",
-      "اسبوعي",
-      "قوة خارقة",
-      "سحر",
-      "مميز",
-      "شونين",
-      "مغامرات",
-      "إثارة"
     ]
   },
   {
@@ -302,90 +289,6 @@
     ],
     "status": "مستمر",
     "rating": "10.0"
-  },
-  {
-    "id": "marriage-of-convenience-2-an-unforgettable-song",
-    "title": "Marriage of Convenience 2: An Unforgettable Song",
-    "url": "https://azorafly.com/series/marriage-of-convenience-2-an-unforgettable-song",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/7bf80bdd-7a74-4645-a428-8aa5ab95a29e.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 68,
-    "genres": [
-      "عودة بالزمن",
-      "خيال",
-      "رومانسي",
-      "شوجو",
-      "كوميدي",
-      "دراما"
-    ]
-  },
-  {
-    "id": "a-ghostly-song",
-    "title": "A Ghostly Song",
-    "url": "https://azorafly.com/series/a-ghostly-song",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/795a4dcb-d26d-4359-94cf-ec3ed28285d6.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 79,
-    "genres": [
-      "اكشن",
-      "رعب",
-      "نفسي",
-      "شوجو",
-      "تشويق"
-    ]
-  },
-  {
-    "id": "i-watched-a-play",
-    "title": "I Watched a Play",
-    "url": "https://azorafly.com/series/i-watched-a-play",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/e98a54a9-8355-4078-a769-ed6c39f8a95f.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 63,
-    "genres": [
-      "خيالي",
-      "رومانسي",
-      "شوجو",
-      "مغامرات",
-      "كوميدي",
-      "دراما"
-    ]
-  },
-  {
-    "id": "ill-quit-as-the-empress",
-    "title": "I’ll Quit as The Empress",
-    "url": "https://azorafly.com/series/ill-quit-as-the-empress",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/75409bc0-4bfd-484b-af48-793fabb5f602.jpg",
-    "type": "مانهوا",
-    "total_chapters": 31,
-    "genres": [
-      "رعاية اطفال",
-      "خيال",
-      "رومانسى",
-      "شوجو",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "9.0"
-  },
-  {
-    "id": "a-child-who-looks-like-me",
-    "title": "A Child Who Looks Like Me",
-    "url": "https://azorafly.com/series/a-child-who-looks-like-me",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/64fe7479-b0b9-4e66-aedb-1c55238c82f1.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.3",
-    "total_chapters": 63,
-    "genres": [
-      "رومانسي",
-      "شوجو"
-    ]
   },
   {
     "id": "the-dukes-wife-obsession",
@@ -498,22 +401,6 @@
     ],
     "status": "مستمر",
     "rating": "10.0"
-  },
-  {
-    "id": "star-coin",
-    "title": "Star coin",
-    "url": "https://azorafly.com/series/star-coin",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/e4b8e296-f8d8-442e-81d7-927feec6edbc.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.0",
-    "total_chapters": 18,
-    "genres": [
-      "موسيقي",
-      "صداقة",
-      "انتقام",
-      "دراما"
-    ]
   },
   {
     "id": "cry-or-better-yet-beg",
@@ -639,23 +526,6 @@
     ]
   },
   {
-    "id": "now-it's-your-turn-to-regret",
-    "title": "Now It’s Your Turn To Regret",
-    "url": "https://azorafly.com/series/now-it's-your-turn-to-regret",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/813664c5-a10b-472c-abb8-c722b3dfe167.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.6",
-    "total_chapters": 27,
-    "genres": [
-      "انتقام",
-      "دراما",
-      "شوجو",
-      "رومانسي",
-      "فانتازيا"
-    ]
-  },
-  {
     "id": "i-married-the-dragon-i-killed",
     "title": "I Married the Dragon I Killed",
     "url": "https://azorafly.com/series/i-married-the-dragon-i-killed",
@@ -686,23 +556,6 @@
       "رومانسي",
       "دراما"
     ]
-  },
-  {
-    "id": "this-young-lady-hates-being-productive",
-    "title": "This Young Lady Hates Being Productive",
-    "url": "https://azorafly.com/series/this-young-lady-hates-being-productive",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/ffebdfac-798e-4f1f-9d9b-3a0acf323e9d.jpg",
-    "type": "مانهوا",
-    "total_chapters": 18,
-    "genres": [
-      "خيالي",
-      "تاريخي",
-      "كوميدي",
-      "شوجو",
-      "رومانسي"
-    ],
-    "status": "مستمر",
-    "rating": "9.4"
   },
   {
     "id": "dad-i'll-leave-it-up-to-you",
@@ -790,22 +643,6 @@
     "rating": "7.7"
   },
   {
-    "id": "the-forgotten-field",
-    "title": "The Forgotten Field",
-    "url": "https://azorafly.com/series/the-forgotten-field",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/c146147d-bc65-428b-ac40-89596d8fd49c.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "7.5",
-    "total_chapters": 45,
-    "genres": [
-      "فانتازيا",
-      "دراما",
-      "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "omniscient-readers-viewpoint-11",
     "title": "Omniscient Reader's Viewpoint",
     "url": "https://azorafly.com/series/omniscient-readers-viewpoint-11",
@@ -822,23 +659,6 @@
       "مميز",
       "وحوش",
       "إثارة"
-    ]
-  },
-  {
-    "id": "looking-for-the-villainess's-contract-husband",
-    "title": "Looking For The Villainess’s Contract Husband",
-    "url": "https://azorafly.com/series/looking-for-the-villainess's-contract-husband",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/15b9d4ec-b2f0-4a30-8cec-b47d13fa0a5e.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 39,
-    "genres": [
-      "عائلى",
-      "خيال",
-      "دراما",
-      "شوجو",
-      "رومانسي"
     ]
   },
   {
@@ -888,23 +708,6 @@
       "مغامرة",
       "سحر",
       "دراما"
-    ]
-  },
-  {
-    "id": "isnt-being-a-wicked-woman-much-better",
-    "title": "Isn’t Being A Wicked Woman Much Better?",
-    "url": "https://azorafly.com/series/isnt-being-a-wicked-woman-much-better",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/6d63839b-220c-49b2-97ea-4cd898bbc47d.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.9",
-    "total_chapters": 116,
-    "genres": [
-      "تجسد",
-      "خيال",
-      "دراما",
-      "شوجو",
-      "رومانسي"
     ]
   },
   {
@@ -980,22 +783,6 @@
     ]
   },
   {
-    "id": "the-heavenly-demon-wants-a-quiet-life",
-    "title": "The Heavenly Demon Wants a Quiet Life",
-    "url": "https://azorafly.com/series/the-heavenly-demon-wants-a-quiet-life",
-    "cover_url": "https://storage.azorafly.com/2024/11/01JDMBHETFZQC2F72X6KG8T1AF-optimized-scaled.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 111,
-    "genres": [
-      "تناسخ",
-      "اكشن",
-      "فانتازيا",
-      "فنون قتالية"
-    ]
-  },
-  {
     "id": "the-good-daughter-in-law-is-gone",
     "title": "The Good Daughter-in-Law Is Gone",
     "url": "https://azorafly.com/series/the-good-daughter-in-law-is-gone",
@@ -1010,51 +797,6 @@
     ],
     "status": "مستمر",
     "rating": "9.4"
-  },
-  {
-    "id": "my-dream-is-to-get-my-own-house",
-    "title": "My Dream is to Get My Own House",
-    "url": "https://azorafly.com/series/my-dream-is-to-get-my-own-house",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6O4Arw5hQAyLnefnfArvrkKoAaKke57K/1cc2a174-6458-4735-b1c0-dd3c82a3fe41.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.5",
-    "total_chapters": 80,
-    "genres": [
-      "خيالي",
-      "دراما",
-      "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
-    "id": "becoming-the-villains-family",
-    "title": "Becoming The Villain’s Family",
-    "url": "https://azorafly.com/series/becoming-the-villains-family",
-    "cover_url": "https://storage.azorafly.com/2021/12/DM_20251013200441_001-1.jpg",
-    "type": "مانهوا",
-    "status": "مكتمل",
-    "rating": "9.6",
-    "total_chapters": 190,
-    "genres": [
-      "شوجو"
-    ]
-  },
-  {
-    "id": "im-the-dying-emperors-doctor",
-    "title": "I'm the dying emperor's doctor",
-    "url": "https://azorafly.com/series/im-the-dying-emperors-doctor",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/a2926e60-8aa4-4f98-b2e0-1bff8c1da752.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 69,
-    "genres": [
-      "كوميدي",
-      "خيال",
-      "شوجو",
-      "رومانسي"
-    ]
   },
   {
     "id": "sister-im-the-queen-in-this-life",
@@ -1085,6 +827,556 @@
       "فانتازيا",
       "خيال",
       "رومانسي",
+      "شوجو"
+    ]
+  },
+  {
+    "id": "the-world-after-the-fall",
+    "title": "The World After the Fall",
+    "url": "https://azorafly.com/series/the-world-after-the-fall",
+    "cover_url": "https://storage.azorafly.com/2022/02/mir-posle-padeniya.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.6",
+    "total_chapters": 265,
+    "genres": [
+      "اكشن",
+      "مميز",
+      "شونين",
+      "خيال",
+      "فنون قتالية",
+      "مغامرات"
+    ]
+  },
+  {
+    "id": "a-baby-dragon-saves-the-dukedom",
+    "title": "A baby dragon saves the dukedom",
+    "url": "https://azorafly.com/series/a-baby-dragon-saves-the-dukedom",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/e1dffe99-69c1-40b9-a4f9-d4b82a0118c1.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 46,
+    "genres": [
+      "خيال",
+      "دراما",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "how-i-became-a-married-man-in-another-world",
+    "title": "How I Became a Married Man in Another World",
+    "url": "https://azorafly.com/series/how-i-became-a-married-man-in-another-world",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/63515a2c-9822-4b80-bc61-048d1b2e9df7.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 40,
+    "genres": [
+      "سينين",
+      "فنتازيا",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "anyone-beats-the-original",
+    "title": "Anyone Beats the Original",
+    "url": "https://azorafly.com/series/anyone-beats-the-original",
+    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/134b52b4-c6fe-42c8-9bae-4ae24f83337f.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 102,
+    "genres": [
+      "كوميدي",
+      "دراما",
+      "رومانسي",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "the-regressed-son-of-a-duke-is-an-assassin",
+    "title": "The Regressed Son of a Duke Is an Assassin",
+    "url": "https://azorafly.com/series/the-regressed-son-of-a-duke-is-an-assassin",
+    "cover_url": "https://storage.azorafly.com/2024/02/New.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 158,
+    "genres": [
+      "اكشن",
+      "فنتازيا",
+      "شونين",
+      "دراما"
+    ]
+  },
+  {
+    "id": "dearest-fiance-i-know-you-despise-me",
+    "title": "Dearest fiance i know you despise me",
+    "url": "https://azorafly.com/series/dearest-fiance-i-know-you-despise-me",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d98db37f-aacb-4e94-be04-c142553802f2.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.8",
+    "total_chapters": 79,
+    "genres": [
+      "تاريخي",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-vampires-sons",
+    "title": "The Vampire’s Sons",
+    "url": "https://azorafly.com/series/the-vampires-sons",
+    "cover_url": "https://storage.azorafly.com/2025/07/2025-07-17-12.11.36.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.4",
+    "total_chapters": 72,
+    "genres": [
+      "مصاصي الدماء",
+      "دراما",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "i-need-a-sponsor",
+    "title": "I Need a Sponsor",
+    "url": "https://azorafly.com/series/i-need-a-sponsor",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/XmobBPSXplFbDKFUOX47YIgw9gSlzTDE/022458a4-1640-433e-92e2-3a5accff0c20.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 59,
+    "genres": [
+      "مانهوا",
+      "أيتام",
+      "رعاية اطفال",
+      "عائلي",
+      "دراما",
+      "رومانسي",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "spoiler",
+    "title": "Spoiler",
+    "url": "https://azorafly.com/series/spoiler",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/04/01/6582f8fc-c350-439e-8779-dd1de1aeae5d.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.5",
+    "total_chapters": 26,
+    "genres": [
+      "خارق للطبيعة",
+      "جريمة",
+      "حياة مدرسية",
+      "غموض",
+      "إثارة"
+    ]
+  },
+  {
+    "id": "to-my-sweet-scoundrel",
+    "title": "To my sweet scoundrel",
+    "url": "https://azorafly.com/series/to-my-sweet-scoundrel",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/aa1aeee7-dae2-428f-b7fd-76f6c2c18f79.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "6.4",
+    "total_chapters": 36,
+    "genres": [
+      "خيال",
+      "انتقام",
+      "رومانسي",
+      "سوء فهم"
+    ]
+  },
+  {
+    "id": "the-abandoned-princess-monopolizes-the-grand-duke's-favor",
+    "title": "The Abandoned Princess Monopolizes the Grand Duke's Favor",
+    "url": "https://azorafly.com/series/the-abandoned-princess-monopolizes-the-grand-duke's-favor",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d4c0457d-16b9-4f6e-8c79-58e5fcd8335c.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 38,
+    "genres": [
+      "خيالي",
+      "انتقام",
+      "رومانسى"
+    ]
+  },
+  {
+    "id": "how-to-survive-the-horror-novel-i-wrote",
+    "title": "How to Survive the Horror Novel I Wrote",
+    "url": "https://azorafly.com/series/how-to-survive-the-horror-novel-i-wrote",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/7c15149a-b437-4aaa-b6dd-47d76ad93994.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.7",
+    "total_chapters": 19,
+    "genres": [
+      "خيالي",
+      "رعب",
+      "رومانسى",
+      "شوجو",
+      "درما"
+    ]
+  },
+  {
+    "id": "the-second-times-the-charm",
+    "title": "The Second Time's the Charm",
+    "url": "https://azorafly.com/series/the-second-times-the-charm",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/0dccb745-799e-48d2-a55d-614cc8abf1ac.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.4",
+    "total_chapters": 44,
+    "genres": [
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-crown-i-will-take-from-you",
+    "title": "The Crown I Will Take From You",
+    "url": "https://azorafly.com/series/the-crown-i-will-take-from-you",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/173aade7-b421-406f-abc3-58e7363cbb41.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.5",
+    "total_chapters": 59,
+    "genres": [
+      "خيال",
+      "رومانسي",
+      "انتقام",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-strongest-family-has-arrived",
+    "title": "The Strongest Family Has Arrived!",
+    "url": "https://azorafly.com/series/the-strongest-family-has-arrived",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/d7a60dfd-668f-4e4e-bc20-3fca39d77171.jpg",
+    "type": "مانهوا",
+    "total_chapters": 22,
+    "genres": [
+      "عائلي",
+      "كوميدى",
+      "شوجو",
+      "خيال",
+      "عودة بالزمن",
+      "دراما",
+      "رومانسى"
+    ],
+    "status": "مستمر",
+    "rating": "9.4"
+  },
+  {
+    "id": "the-baby-raising-a-devil",
+    "title": "The Baby Raising a Devil",
+    "url": "https://azorafly.com/series/the-baby-raising-a-devil",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/01/10/ad9d711a-7a59-4834-8e38-3abdd4c84eb7.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 69,
+    "genres": [
+      "ايسكاي",
+      "الحياة اليومية",
+      "غموض",
+      "سحر",
+      "رومانسي",
+      "شوجو",
+      "مغامرات",
+      "تاريخي",
+      "خيال",
+      "دراما",
+      "إثارة"
+    ]
+  },
+  {
+    "id": "the-crown-princes-fiancee",
+    "title": "The Crown Prince’s Fiancée",
+    "url": "https://azorafly.com/series/the-crown-princes-fiancee",
+    "cover_url": "https://storage.azorafly.com/2022/10/20221031_144231.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.6",
+    "total_chapters": 61,
+    "genres": [
+      "شوجو"
+    ]
+  },
+  {
+    "id": "i-am-the-commander-of-the-second-male-leads-knights",
+    "title": "I Am The Commander Of The Second Male Lead's Knights",
+    "url": "https://azorafly.com/series/i-am-the-commander-of-the-second-male-leads-knights",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/7ba028a7-c598-4494-997c-01f10178bb90.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.4",
+    "total_chapters": 46,
+    "genres": [
+      "تناسخ",
+      "رومانسي",
+      "شوجو",
+      "فانتازيا",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-grand-duke's-new-daughter-in-law-is-a-little-fierce",
+    "title": "The Grand Duke’s New Daughter-In-law is a Little Fierce",
+    "url": "https://azorafly.com/series/the-grand-duke's-new-daughter-in-law-is-a-little-fierce",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/b733f3b5-9882-4fa9-bff9-af003d42e73f.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.5",
+    "total_chapters": 33,
+    "genres": [
+      "اطفال",
+      "شوجو",
+      "فانتازيا",
+      "رومانسي",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "i'm-a-sickly-mother-but-i'll-raise-my-villainous-son!",
+    "title": "‏I'm a Sickly Mother, But I'll Raise My Villainous Son!",
+    "url": "https://azorafly.com/series/i'm-a-sickly-mother-but-i'll-raise-my-villainous-son!",
+    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/c2a728c5-f644-4d54-8d8b-254bc0362f79.jpeg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.8",
+    "total_chapters": 54,
+    "genres": [
+      "خيالي",
+      "رومانسي",
+      "شوجو",
+      "دراما"
+    ]
+  },
+  {
+    "id": "24-hours-resurrection-of-the-villainess",
+    "title": "24 Hours Resurrection of the Villainess",
+    "url": "https://azorafly.com/series/24-hours-resurrection-of-the-villainess",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/b00a38e1-1b46-478b-80f0-5d1a7feed33f/65097ddf-48b3-4a0f-be80-9fed715b5c55.jpeg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.1",
+    "total_chapters": 100,
+    "genres": [
+      "رومانسي",
+      "فنتازيا",
+      "إعادة إحياء",
+      "شوجو",
+      "كوميدي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-max-leveled-hero-will-return",
+    "title": "The MAX leveled hero will return!",
+    "url": "https://azorafly.com/series/the-max-leveled-hero-will-return",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/01/20/c28fc823-beb6-46fe-84d9-bbaf419116d1.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.0",
+    "total_chapters": 258,
+    "genres": [
+      "خارق للطبيعة",
+      "اكشن",
+      "مانهوا",
+      "اسبوعي",
+      "قوة خارقة",
+      "سحر",
+      "مميز",
+      "شونين",
+      "مغامرات",
+      "إثارة"
+    ]
+  },
+  {
+    "id": "marriage-of-convenience-2-an-unforgettable-song",
+    "title": "Marriage of Convenience 2: An Unforgettable Song",
+    "url": "https://azorafly.com/series/marriage-of-convenience-2-an-unforgettable-song",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/7bf80bdd-7a74-4645-a428-8aa5ab95a29e.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 68,
+    "genres": [
+      "عودة بالزمن",
+      "خيال",
+      "رومانسي",
+      "شوجو",
+      "كوميدي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "i-watched-a-play",
+    "title": "I Watched a Play",
+    "url": "https://azorafly.com/series/i-watched-a-play",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/e98a54a9-8355-4078-a769-ed6c39f8a95f.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 63,
+    "genres": [
+      "خيالي",
+      "رومانسي",
+      "شوجو",
+      "مغامرات",
+      "كوميدي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "ill-quit-as-the-empress",
+    "title": "I’ll Quit as The Empress",
+    "url": "https://azorafly.com/series/ill-quit-as-the-empress",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/75409bc0-4bfd-484b-af48-793fabb5f602.jpg",
+    "type": "مانهوا",
+    "total_chapters": 31,
+    "genres": [
+      "رعاية اطفال",
+      "خيال",
+      "رومانسى",
+      "شوجو",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.0"
+  },
+  {
+    "id": "this-young-lady-hates-being-productive",
+    "title": "This Young Lady Hates Being Productive",
+    "url": "https://azorafly.com/series/this-young-lady-hates-being-productive",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/ffebdfac-798e-4f1f-9d9b-3a0acf323e9d.jpg",
+    "type": "مانهوا",
+    "total_chapters": 18,
+    "genres": [
+      "خيالي",
+      "تاريخي",
+      "كوميدي",
+      "شوجو",
+      "رومانسي"
+    ],
+    "status": "مستمر",
+    "rating": "9.4"
+  },
+  {
+    "id": "the-forgotten-field",
+    "title": "The Forgotten Field",
+    "url": "https://azorafly.com/series/the-forgotten-field",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/c146147d-bc65-428b-ac40-89596d8fd49c.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "7.5",
+    "total_chapters": 45,
+    "genres": [
+      "فانتازيا",
+      "دراما",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "looking-for-the-villainess's-contract-husband",
+    "title": "Looking For The Villainess’s Contract Husband",
+    "url": "https://azorafly.com/series/looking-for-the-villainess's-contract-husband",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/15b9d4ec-b2f0-4a30-8cec-b47d13fa0a5e.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 39,
+    "genres": [
+      "عائلى",
+      "خيال",
+      "دراما",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "isnt-being-a-wicked-woman-much-better",
+    "title": "Isn’t Being A Wicked Woman Much Better?",
+    "url": "https://azorafly.com/series/isnt-being-a-wicked-woman-much-better",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/6d63839b-220c-49b2-97ea-4cd898bbc47d.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.9",
+    "total_chapters": 116,
+    "genres": [
+      "تجسد",
+      "خيال",
+      "دراما",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-heavenly-demon-wants-a-quiet-life",
+    "title": "The Heavenly Demon Wants a Quiet Life",
+    "url": "https://azorafly.com/series/the-heavenly-demon-wants-a-quiet-life",
+    "cover_url": "https://storage.azorafly.com/2024/11/01JDMBHETFZQC2F72X6KG8T1AF-optimized-scaled.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 111,
+    "genres": [
+      "تناسخ",
+      "اكشن",
+      "فانتازيا",
+      "فنون قتالية"
+    ]
+  },
+  {
+    "id": "my-dream-is-to-get-my-own-house",
+    "title": "My Dream is to Get My Own House",
+    "url": "https://azorafly.com/series/my-dream-is-to-get-my-own-house",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6O4Arw5hQAyLnefnfArvrkKoAaKke57K/1cc2a174-6458-4735-b1c0-dd3c82a3fe41.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.5",
+    "total_chapters": 80,
+    "genres": [
+      "خيالي",
+      "دراما",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "im-the-dying-emperors-doctor",
+    "title": "I'm the dying emperor's doctor",
+    "url": "https://azorafly.com/series/im-the-dying-emperors-doctor",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/a2926e60-8aa4-4f98-b2e0-1bff8c1da752.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 69,
+    "genres": [
+      "كوميدي",
+      "خيال",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "becoming-the-villains-family",
+    "title": "Becoming The Villain’s Family",
+    "url": "https://azorafly.com/series/becoming-the-villains-family",
+    "cover_url": "https://storage.azorafly.com/2021/12/DM_20251013200441_001-1.jpg",
+    "type": "مانهوا",
+    "status": "مكتمل",
+    "rating": "9.6",
+    "total_chapters": 190,
+    "genres": [
       "شوجو"
     ]
   },
@@ -1154,23 +1446,6 @@
     ]
   },
   {
-    "id": "30-years-since-the-prologue",
-    "title": "30 Years Since the Prologue",
-    "url": "https://azorafly.com/series/30-years-since-the-prologue",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/98689293-3970-4558-ba60-42ccdf5e223a.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "6.1",
-    "total_chapters": 29,
-    "genres": [
-      "تجسد",
-      "اكشن",
-      "خيالي",
-      "اكاديمى",
-      "استحواذ"
-    ]
-  },
-  {
     "id": "i-became-the-daughter-of-a-ghost-duke",
     "title": "I Became the Daughter of a Ghost Duke",
     "url": "https://azorafly.com/series/i-became-the-daughter-of-a-ghost-duke",
@@ -1178,12 +1453,29 @@
     "type": "مانهوا",
     "status": "مستمر",
     "rating": "9.6",
-    "total_chapters": 42,
+    "total_chapters": 43,
     "genres": [
       "اشباح",
       "شوجو",
       "خيال",
       "رومانسي"
+    ]
+  },
+  {
+    "id": "30-years-since-the-prologue",
+    "title": "30 Years Since the Prologue",
+    "url": "https://azorafly.com/series/30-years-since-the-prologue",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/98689293-3970-4558-ba60-42ccdf5e223a.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "6.3",
+    "total_chapters": 30,
+    "genres": [
+      "خيالي",
+      "اكشن",
+      "تجسد",
+      "اكاديمى",
+      "استحواذ"
     ]
   },
   {
@@ -1193,14 +1485,14 @@
     "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ab1e3cec-dafb-401b-8c44-2c391affcc0a.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 44,
+    "rating": "7.9",
+    "total_chapters": 46,
     "genres": [
-      "دراما",
+      "فانتازيا",
       "شوجو",
       "كوميدي",
-      "رومانسي",
-      "فانتازيا"
+      "دراما",
+      "رومانسي"
     ]
   },
   {
@@ -1235,114 +1527,18 @@
     ]
   },
   {
-    "id": "the-world-after-the-fall",
-    "title": "The World After the Fall",
-    "url": "https://azorafly.com/series/the-world-after-the-fall",
-    "cover_url": "https://storage.azorafly.com/2022/02/mir-posle-padeniya.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 265,
-    "genres": [
-      "اكشن",
-      "مميز",
-      "شونين",
-      "خيال",
-      "فنون قتالية",
-      "مغامرات"
-    ]
-  },
-  {
-    "id": "a-baby-dragon-saves-the-dukedom",
-    "title": "A baby dragon saves the dukedom",
-    "url": "https://azorafly.com/series/a-baby-dragon-saves-the-dukedom",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/e1dffe99-69c1-40b9-a4f9-d4b82a0118c1.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 46,
-    "genres": [
-      "خيال",
-      "دراما",
-      "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
-    "id": "how-i-became-a-married-man-in-another-world",
-    "title": "How I Became a Married Man in Another World",
-    "url": "https://azorafly.com/series/how-i-became-a-married-man-in-another-world",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/63515a2c-9822-4b80-bc61-048d1b2e9df7.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 40,
-    "genres": [
-      "سينين",
-      "فنتازيا",
-      "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "its-a-regret-genre-female-lead-but-her-mentality-is-way-too-strong",
     "title": "It's a regret genre female lead, but her mentality is way too strong",
     "url": "https://azorafly.com/series/its-a-regret-genre-female-lead-but-her-mentality-is-way-too-strong",
     "cover_url": "https://storage.azorafly.com/public/upload/2026/03/26/b49d1976-9f28-4a83-95e5-18027c70210f.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "8.8",
+    "rating": "8.9",
     "total_chapters": 74,
     "genres": [
-      "دراما",
       "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
-    "id": "anyone-beats-the-original",
-    "title": "Anyone Beats the Original",
-    "url": "https://azorafly.com/series/anyone-beats-the-original",
-    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/134b52b4-c6fe-42c8-9bae-4ae24f83337f.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 102,
-    "genres": [
-      "كوميدي",
-      "دراما",
       "رومانسي",
-      "فانتازيا"
-    ]
-  },
-  {
-    "id": "the-regressed-son-of-a-duke-is-an-assassin",
-    "title": "The Regressed Son of a Duke Is an Assassin",
-    "url": "https://azorafly.com/series/the-regressed-son-of-a-duke-is-an-assassin",
-    "cover_url": "https://storage.azorafly.com/2024/02/New.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 158,
-    "genres": [
-      "اكشن",
-      "فنتازيا",
-      "شونين",
       "دراما"
-    ]
-  },
-  {
-    "id": "dearest-fiance-i-know-you-despise-me",
-    "title": "Dearest fiance i know you despise me",
-    "url": "https://azorafly.com/series/dearest-fiance-i-know-you-despise-me",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d98db37f-aacb-4e94-be04-c142553802f2.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.8",
-    "total_chapters": 79,
-    "genres": [
-      "تاريخي",
-      "رومانسي"
     ]
   },
   {
@@ -1356,98 +1552,10 @@
     "total_chapters": 86,
     "genres": [
       "مانهوا",
-      "خيال",
-      "دراما",
       "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
-    "id": "the-vampires-sons",
-    "title": "The Vampire’s Sons",
-    "url": "https://azorafly.com/series/the-vampires-sons",
-    "cover_url": "https://storage.azorafly.com/2025/07/2025-07-17-12.11.36.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.4",
-    "total_chapters": 72,
-    "genres": [
-      "مصاصي الدماء",
-      "دراما",
-      "رومانسي"
-    ]
-  },
-  {
-    "id": "my-husband-and-i-cannot-live-in-the-same-world",
-    "title": "My Husband and I Cannot Live in the Same World",
-    "url": "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/79d57a90-a7cc-4edf-a40d-96cb2c033c13.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.1",
-    "total_chapters": 56,
-    "genres": [
-      "قصة قصيرة",
-      "أصدقاء طفولة",
-      "مأساة",
-      "دراما",
-      "شوجو",
-      "سوء فهم",
-      "إثارة",
-      "رومانسي",
-      "الحب الأول"
-    ]
-  },
-  {
-    "id": "i-need-a-sponsor",
-    "title": "I Need a Sponsor",
-    "url": "https://azorafly.com/series/i-need-a-sponsor",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/XmobBPSXplFbDKFUOX47YIgw9gSlzTDE/022458a4-1640-433e-92e2-3a5accff0c20.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 59,
-    "genres": [
-      "مانهوا",
-      "أيتام",
-      "رعاية اطفال",
-      "عائلي",
-      "دراما",
-      "رومانسي",
-      "فانتازيا"
-    ]
-  },
-  {
-    "id": "spoiler",
-    "title": "Spoiler",
-    "url": "https://azorafly.com/series/spoiler",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/04/01/6582f8fc-c350-439e-8779-dd1de1aeae5d.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.5",
-    "total_chapters": 26,
-    "genres": [
-      "خارق للطبيعة",
-      "جريمة",
-      "حياة مدرسية",
-      "غموض",
-      "إثارة"
-    ]
-  },
-  {
-    "id": "to-my-sweet-scoundrel",
-    "title": "To my sweet scoundrel",
-    "url": "https://azorafly.com/series/to-my-sweet-scoundrel",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/aa1aeee7-dae2-428f-b7fd-76f6c2c18f79.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "6.4",
-    "total_chapters": 36,
-    "genres": [
       "خيال",
-      "انتقام",
       "رومانسي",
-      "سوء فهم"
+      "دراما"
     ]
   },
   {
@@ -1467,35 +1575,54 @@
     ]
   },
   {
-    "id": "the-abandoned-princess-monopolizes-the-grand-duke's-favor",
-    "title": "The Abandoned Princess Monopolizes the Grand Duke's Favor",
-    "url": "https://azorafly.com/series/the-abandoned-princess-monopolizes-the-grand-duke's-favor",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d4c0457d-16b9-4f6e-8c79-58e5fcd8335c.png",
+    "id": "black-haze-remake",
+    "title": "Black haze [Remake]",
+    "url": "https://azorafly.com/series/black-haze-remake",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/6b6d479c-c1e7-4c75-b051-9f8fd04c895c.png",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 38,
+    "rating": "9.6",
+    "total_chapters": 103,
     "genres": [
-      "خيالي",
-      "انتقام",
-      "رومانسى"
+      "اكشن",
+      "مغامرة",
+      "كوميدي",
+      "خيال",
+      "دراما"
     ]
   },
   {
-    "id": "how-to-survive-the-horror-novel-i-wrote",
-    "title": "How to Survive the Horror Novel I Wrote",
-    "url": "https://azorafly.com/series/how-to-survive-the-horror-novel-i-wrote",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/7c15149a-b437-4aaa-b6dd-47d76ad93994.webp",
+    "id": "a-ghostly-song",
+    "title": "A Ghostly Song",
+    "url": "https://azorafly.com/series/a-ghostly-song",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/795a4dcb-d26d-4359-94cf-ec3ed28285d6.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "8.7",
-    "total_chapters": 19,
+    "rating": "9.7",
+    "total_chapters": 79,
     "genres": [
-      "خيالي",
+      "اكشن",
       "رعب",
-      "رومانسى",
+      "نفسي",
       "شوجو",
-      "درما"
+      "تشويق"
+    ]
+  },
+  {
+    "id": "now-it's-your-turn-to-regret",
+    "title": "Now It’s Your Turn To Regret",
+    "url": "https://azorafly.com/series/now-it's-your-turn-to-regret",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/813664c5-a10b-472c-abb8-c722b3dfe167.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.6",
+    "total_chapters": 28,
+    "genres": [
+      "انتقام",
+      "فانتازيا",
+      "شوجو",
+      "رومانسي",
+      "دراما"
     ]
   },
   {
@@ -1504,31 +1631,150 @@
     "url": "https://azorafly.com/series/a-maid-with-a-child1",
     "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/a1a65a8a-8c08-4cbc-8789-66b0a613c3b0.jpg",
     "type": "رواية",
-    "total_chapters": 120,
+    "total_chapters": 133,
     "genres": [
-      "هوس",
       "الحياة اليومية",
-      "رعاية أطفال",
+      "هوس",
       "كوميدي",
+      "رعاية أطفال",
       "خيال",
-      "دراما",
       "رومانسي",
-      "بدون تجسيد"
+      "بدون تجسيد",
+      "دراما"
     ],
-    "status": "مستمر",
-    "rating": "9.5"
+    "status": "مكتمل",
+    "rating": "9.4"
   },
   {
-    "id": "the-second-times-the-charm",
-    "title": "The Second Time's the Charm",
-    "url": "https://azorafly.com/series/the-second-times-the-charm",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/0dccb745-799e-48d2-a55d-614cc8abf1ac.webp",
+    "id": "the-hero's-ballad",
+    "title": "The Hero’s Ballad",
+    "url": "https://azorafly.com/series/the-hero's-ballad",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/ee39c5b3-9eee-4b33-a68e-5a656517d1f4.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 25,
+    "genres": [
+      "اكشن",
+      "فنتازيا",
+      "دراما"
+    ]
+  },
+  {
+    "id": "a-child-who-looks-like-me",
+    "title": "A Child Who Looks Like Me",
+    "url": "https://azorafly.com/series/a-child-who-looks-like-me",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/64fe7479-b0b9-4e66-aedb-1c55238c82f1.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 64,
+    "genres": [
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "star-coin",
+    "title": "Star coin",
+    "url": "https://azorafly.com/series/star-coin",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/e4b8e296-f8d8-442e-81d7-927feec6edbc.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.0",
+    "total_chapters": 18,
+    "genres": [
+      "موسيقي",
+      "صداقة",
+      "انتقام",
+      "دراما"
+    ]
+  },
+  {
+    "id": "daytime-star",
+    "title": "DAYTIME STAR",
+    "url": "https://azorafly.com/series/daytime-star",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/htRsdrXwe4fYrUfWP1nq1I8FAqUOYTRB/d2751005-8526-4804-856e-e149a4878de8.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 14,
+    "genres": [
+      "شوجو",
+      "ايسيكاي",
+      "رومانسي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-forgotten-fields",
+    "title": "The Forgotten Fields",
+    "url": "https://azorafly.com/series/the-forgotten-fields",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/gXgURMWDiDJ221UEUfe7aZFaAE1PF9X1/51afaa77-bf26-4041-b8ee-038f818330ba.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "9.5",
+    "total_chapters": 347,
+    "genres": [
+      "عصور وسطى",
+      "كراهية",
+      "رجل نادم",
+      "زواج مرتب",
+      "مأساة",
+      "تاريخي",
+      "دراما",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "my-husband-and-i-cannot-live-in-the-same-world",
+    "title": "My Husband and I Cannot Live in the Same World",
+    "url": "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/79d57a90-a7cc-4edf-a40d-96cb2c033c13.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.1",
+    "total_chapters": 58,
+    "genres": [
+      "قصة قصيرة",
+      "أصدقاء طفولة",
+      "مأساة",
+      "سوء فهم",
+      "شوجو",
+      "دراما",
+      "إثارة",
+      "رومانسي",
+      "الحب الأول"
+    ]
+  },
+  {
+    "id": "the-ghost-duchess",
+    "title": "The Ghost Duchess",
+    "url": "https://azorafly.com/series/the-ghost-duchess",
+    "cover_url": "https://storage.azorafly.com/2025/10/IMG_20251004_121242_686.webp",
     "type": "مانهوا",
     "status": "مستمر",
     "rating": "9.4",
-    "total_chapters": 44,
+    "total_chapters": 46,
     "genres": [
+      "غموض",
+      "شوجو",
       "رومانسي"
+    ]
+  },
+  {
+    "id": "why-are-you-obsessed-even-though-youre-dead",
+    "title": "Why Are You Obsessed? Even Though You're Dead",
+    "url": "https://azorafly.com/series/why-are-you-obsessed-even-though-youre-dead",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/37047630-3742-45a7-b056-7f7c7c2e54bc.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 64,
+    "genres": [
+      "خيال",
+      "رومانسي",
+      "دراما"
     ]
   },
   {
@@ -1808,138 +2054,6 @@
     "rating": "9.5"
   },
   {
-    "id": "doctor-reborn",
-    "title": "Doctor Reborn",
-    "url": "https://azorafly.com/series/doctor-reborn",
-    "cover_url": "https://storage.azorafly.com/2021/01/resource.jpeg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 256,
-    "genres": [
-      "اكشن",
-      "اسبوعي",
-      "زمكاني",
-      "إعادة إحياء",
-      "خيال",
-      "دراما",
-      "شونين",
-      "فنون قتالية",
-      "إثارة"
-    ]
-  },
-  {
-    "id": "ceo",
-    "title": "CEO",
-    "url": "https://azorafly.com/series/ceo",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/1f851b0b-e01f-4808-8fe3-837ecf380e84.jpg",
-    "type": "مانهوا",
-    "total_chapters": 1,
-    "genres": [
-      "اكشن",
-      "شونين"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
-  },
-  {
-    "id": "wasn't-i-the-female-lead-of-a-regret-novel",
-    "title": "Wasn't I the Female Lead of a Regret Novel?",
-    "url": "https://azorafly.com/series/wasn't-i-the-female-lead-of-a-regret-novel",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/5f84467c-bc81-4f6a-9853-b19d57a26b3d.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 37,
-    "genres": [
-      "حريم عكسي",
-      "مثلث حب",
-      "رومانسي",
-      "سوء فهم",
-      "تجسيد",
-      "خيال",
-      "دراما",
-      "كوميدي",
-      "شوجو",
-      "علاقة تعاقدية"
-    ]
-  },
-  {
-    "id": "i-wasnt-planning-to-board-the-ghost-ship",
-    "title": "I Wasn’t Planning to Board the Ghost Ship!",
-    "url": "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/280ff4e4-aed6-428d-9d70-59cef28a3ed8.jpg",
-    "type": "رواية",
-    "total_chapters": 15,
-    "genres": [
-      "خارق للطبيعة",
-      "خيال",
-      "رومانسي",
-      "بدون تجسيد",
-      "دراما",
-      "كوميدي"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
-  },
-  {
-    "id": "undead-calamity",
-    "title": "Undead Calamity",
-    "url": "https://azorafly.com/series/undead-calamity",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d67a0533-a5b8-4193-ab58-07aff300de24.webp",
-    "type": "مانهوا",
-    "total_chapters": 0,
-    "genres": []
-  },
-  {
-    "id": "the-crown-i-will-take-from-you",
-    "title": "The Crown I Will Take From You",
-    "url": "https://azorafly.com/series/the-crown-i-will-take-from-you",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/173aade7-b421-406f-abc3-58e7363cbb41.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 59,
-    "genres": [
-      "خيال",
-      "رومانسي",
-      "انتقام",
-      "دراما"
-    ]
-  },
-  {
-    "id": "surviving-as-the-crown-princes-childhood-friend",
-    "title": "Surviving as the crown prince’s childhood friend",
-    "url": "https://azorafly.com/series/surviving-as-the-crown-princes-childhood-friend",
-    "cover_url": "https://storage.azorafly.com/2025/10/BD_C3_B8_AE_C1_EE__C6_F7.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.9",
-    "total_chapters": 43,
-    "genres": [
-      "جوسي",
-      "تاريخي",
-      "شوجو",
-      "رومانسي",
-      "دراما"
-    ]
-  },
-  {
-    "id": "the-princess-who-returned-by-dying-became-the-tyrants-personal-chef",
-    "title": "The Princess Who Returned by Dying Became the Tyrant’s Personal Chef",
-    "url": "https://azorafly.com/series/the-princess-who-returned-by-dying-became-the-tyrants-personal-chef",
-    "cover_url": "https://storage.azorafly.com/2025/12/resource-1.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 49,
-    "genres": [
-      "عودة بالزمن",
-      "كوميدي",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "chronicles-of-the-demon-faction",
     "title": "Chronicles of the Demon Faction",
     "url": "https://azorafly.com/series/chronicles-of-the-demon-faction",
@@ -2020,23 +2134,6 @@
     ],
     "status": "مستمر",
     "rating": "8.9"
-  },
-  {
-    "id": "black-haze-remake",
-    "title": "Black haze [Remake]",
-    "url": "https://azorafly.com/series/black-haze-remake",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/6b6d479c-c1e7-4c75-b051-9f8fd04c895c.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.6",
-    "total_chapters": 103,
-    "genres": [
-      "اكشن",
-      "مغامرة",
-      "كوميدي",
-      "خيال",
-      "دراما"
-    ]
   },
   {
     "id": "asha-of-the-borderlands",
@@ -2670,21 +2767,6 @@
     "total_chapters": 27,
     "genres": [
       "شوجو"
-    ]
-  },
-  {
-    "id": "why-are-you-obsessed-even-though-youre-dead",
-    "title": "Why Are You Obsessed? Even Though You're Dead",
-    "url": "https://azorafly.com/series/why-are-you-obsessed-even-though-youre-dead",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/37047630-3742-45a7-b056-7f7c7c2e54bc.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 63,
-    "genres": [
-      "دراما",
-      "رومانسي",
-      "خيال"
     ]
   },
   {
@@ -4371,20 +4453,6 @@
     ]
   },
   {
-    "id": "the-ghost-duchess",
-    "title": "The Ghost Duchess",
-    "url": "https://azorafly.com/series/the-ghost-duchess",
-    "cover_url": "https://storage.azorafly.com/2025/10/IMG_20251004_121242_686.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.4",
-    "total_chapters": 45,
-    "genres": [
-      "غموض",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "the-timid-frontier-heiress-never-gives-up-her-revenge",
     "title": "The Timid Frontier Heiress Never Gives Up Her Revenge",
     "url": "https://azorafly.com/series/the-timid-frontier-heiress-never-gives-up-her-revenge",
@@ -5106,22 +5174,6 @@
     ]
   },
   {
-    "id": "i'm-a-sickly-mother-but-i'll-raise-my-villainous-son!",
-    "title": "‏I'm a Sickly Mother, But I'll Raise My Villainous Son!",
-    "url": "https://azorafly.com/series/i'm-a-sickly-mother-but-i'll-raise-my-villainous-son!",
-    "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/c2a728c5-f644-4d54-8d8b-254bc0362f79.jpeg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.8",
-    "total_chapters": 54,
-    "genres": [
-      "خيالي",
-      "رومانسي",
-      "شوجو",
-      "دراما"
-    ]
-  },
-  {
     "id": "the-terminally-ill-miss-goes-undercover-in-the-villains-household",
     "title": "The Terminally Ill Miss Goes Undercover in the Villain’s Household",
     "url": "https://azorafly.com/series/the-terminally-ill-miss-goes-undercover-in-the-villains-household",
@@ -5335,21 +5387,6 @@
       "كوميدي",
       "رومانسي",
       "فانتازيا"
-    ]
-  },
-  {
-    "id": "the-hero's-ballad",
-    "title": "The Hero’s Ballad",
-    "url": "https://azorafly.com/series/the-hero's-ballad",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/ee39c5b3-9eee-4b33-a68e-5a656517d1f4.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 21,
-    "genres": [
-      "اكشن",
-      "فنتازيا",
-      "دراما"
     ]
   },
   {
@@ -5726,26 +5763,6 @@
     ]
   },
   {
-    "id": "the-forgotten-fields",
-    "title": "The Forgotten Fields",
-    "url": "https://azorafly.com/series/the-forgotten-fields",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/gXgURMWDiDJ221UEUfe7aZFaAE1PF9X1/51afaa77-bf26-4041-b8ee-038f818330ba.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 340,
-    "genres": [
-      "عصور وسطى",
-      "كراهية",
-      "رجل نادم",
-      "زواج مرتب",
-      "تاريخي",
-      "مأساة",
-      "دراما",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "there-is-no-logging-out-for-a-fake-wizard",
     "title": "There Is No Logging Out for a Fake Wizard",
     "url": "https://azorafly.com/series/there-is-no-logging-out-for-a-fake-wizard",
@@ -5842,22 +5859,6 @@
       "كوميدي",
       "رومانسي",
       "تاريخي"
-    ]
-  },
-  {
-    "id": "daytime-star",
-    "title": "DAYTIME STAR",
-    "url": "https://azorafly.com/series/daytime-star",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/htRsdrXwe4fYrUfWP1nq1I8FAqUOYTRB/d2751005-8526-4804-856e-e149a4878de8.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.9",
-    "total_chapters": 12,
-    "genres": [
-      "شوجو",
-      "ايسيكاي",
-      "رومانسي",
-      "دراما"
     ]
   },
   {
