@@ -9,14 +9,17 @@
   "rating": "8.6",
   "genres": [
     "اكشن",
-    "خيال",
-    "شونين",
     "مميز",
-    "مغامرات",
-    "فنون قتالية"
+    "شونين",
+    "خيال",
+    "فنون قتالية",
+    "مغامرات"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-world-after-the-fall/chapter-264": {
+      "name": "264"
+    },
     "https://azorafly.com/series/the-world-after-the-fall/chapter-263": {
       "name": "263"
     },

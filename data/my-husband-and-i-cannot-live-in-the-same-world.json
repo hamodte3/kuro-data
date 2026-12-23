@@ -10,16 +10,22 @@
   "genres": [
     "قصة قصيرة",
     "أصدقاء طفولة",
-    "رومانسي",
-    "شوجو",
-    "دراما",
-    "سوء فهم",
     "مأساة",
+    "دراما",
+    "شوجو",
+    "سوء فهم",
     "إثارة",
+    "رومانسي",
     "الحب الأول"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world/chapter-56": {
+      "name": "56"
+    },
+    "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world/chapter-55": {
+      "name": "55"
+    },
     "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world/chapter-54": {
       "name": "54"
     },

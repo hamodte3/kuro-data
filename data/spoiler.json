@@ -5,17 +5,29 @@
   "description": "\"وصلت صورة جديدة.\" وجدتُ هاتفًا محمولًا يُمكنه أن يُريني المستقبل. إذا امتلكتُ هذا الجهاز فقط، فسأكون سعيدة.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-05-07",
-  "rating": "10.0",
+  "last_update": "2026-12-16",
+  "rating": "8.5",
   "genres": [
-    "حياة مدرسية",
     "خارق للطبيعة",
     "جريمة",
-    "إثارة",
-    "غموض"
+    "حياة مدرسية",
+    "غموض",
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/spoiler/chapter-26": {
+      "name": "26"
+    },
+    "https://azorafly.com/series/spoiler/chapter-25": {
+      "name": "25"
+    },
+    "https://azorafly.com/series/spoiler/chapter-24": {
+      "name": "24"
+    },
+    "https://azorafly.com/series/spoiler/chapter-23": {
+      "name": "23"
+    },
     "https://azorafly.com/series/spoiler/chapter-22": {
       "name": "22"
     },
