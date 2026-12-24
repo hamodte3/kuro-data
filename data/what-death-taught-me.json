@@ -9,11 +9,17 @@
   "rating": "7.7",
   "genres": [
     "رومانسي",
-    "انتقام",
-    "دراما"
+    "دراما",
+    "انتقام"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/what-death-taught-me/chapter-57": {
+      "name": "57"
+    },
+    "https://azorafly.com/series/what-death-taught-me/chapter-56": {
+      "name": "56"
+    },
     "https://azorafly.com/series/what-death-taught-me/chapter-55": {
       "name": "55"
     },

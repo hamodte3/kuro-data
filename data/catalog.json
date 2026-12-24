@@ -1,77 +1,5 @@
 [
   {
-    "id": "if-i-dont-graduate-im-going-to-burn-the-academy-down",
-    "title": "If I Don’t Graduate, I’m Going to Burn The Academy Down",
-    "url": "https://azorafly.com/series/if-i-dont-graduate-im-going-to-burn-the-academy-down",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/3b176480-3ff1-46c1-a6b3-695e5f9fec1d.jpg",
-    "type": "رواية",
-    "total_chapters": 20,
-    "genres": [
-      "من أعداء لأحباء",
-      "حلقة زمنية",
-      "أكاديمية",
-      "بدون تجسيد",
-      "تاريخي",
-      "رومانسي",
-      "كوميدي",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "9.7"
-  },
-  {
-    "id": "to-the-wolfs-forest",
-    "title": "To the Wolf's Forest",
-    "url": "https://azorafly.com/series/to-the-wolfs-forest",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ddd2df1c-dda9-4cd7-b7cd-97d87eb92a04.jpg",
-    "type": "مانهوا",
-    "total_chapters": 2,
-    "genres": [
-      "خيالي",
-      "شوجو",
-      "فانتازيا"
-    ],
-    "status": "مستمر",
-    "rating": "9.4"
-  },
-  {
-    "id": "to-my-dear-bluebell",
-    "title": "To My Dear Bluebell",
-    "url": "https://azorafly.com/series/to-my-dear-bluebell",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/1f111ae3-e2d0-43be-9e7a-01e31df8f833.jpg",
-    "type": "رواية",
-    "total_chapters": 20,
-    "genres": [
-      "شفاء",
-      "تاريخي",
-      "دراما",
-      "رومانسي",
-      "سوء فهم",
-      "وجهة نظر البطل",
-      "بدون تجسيد",
-      "خيال",
-      "الحب الأول"
-    ],
-    "status": "مستمر",
-    "rating": "9.5"
-  },
-  {
-    "id": "i-was-reincarnated-as-the-villainesss-sister",
-    "title": "I Was Reincarnated as the Villainess's Sister",
-    "url": "https://azorafly.com/series/i-was-reincarnated-as-the-villainesss-sister",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d8cf5112-a0b2-4e06-843d-a38e5bd5e03c.jpg",
-    "type": "مانهوا",
-    "total_chapters": 10,
-    "genres": [
-      "رومانسى",
-      "شوجو",
-      "دراما",
-      "فانتازيا"
-    ],
-    "status": "مستمر",
-    "rating": "9.1"
-  },
-  {
     "id": "a-monodrama-for-carolyn-august",
     "title": "A Monodrama for Carolyn August",
     "url": "https://azorafly.com/series/a-monodrama-for-carolyn-august",
@@ -1226,20 +1154,6 @@
     ]
   },
   {
-    "id": "a-child-who-looks-like-me",
-    "title": "A Child Who Looks Like Me",
-    "url": "https://azorafly.com/series/a-child-who-looks-like-me",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/64fe7479-b0b9-4e66-aedb-1c55238c82f1.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.3",
-    "total_chapters": 64,
-    "genres": [
-      "شوجو",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "star-coin",
     "title": "Star coin",
     "url": "https://azorafly.com/series/star-coin",
@@ -1273,27 +1187,6 @@
       "تاريخي",
       "دراما",
       "رومانسي"
-    ]
-  },
-  {
-    "id": "my-husband-and-i-cannot-live-in-the-same-world",
-    "title": "My Husband and I Cannot Live in the Same World",
-    "url": "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/79d57a90-a7cc-4edf-a40d-96cb2c033c13.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.1",
-    "total_chapters": 58,
-    "genres": [
-      "قصة قصيرة",
-      "أصدقاء طفولة",
-      "مأساة",
-      "سوء فهم",
-      "شوجو",
-      "دراما",
-      "إثارة",
-      "رومانسي",
-      "الحب الأول"
     ]
   },
   {
@@ -1534,11 +1427,11 @@
     "type": "مانهوا",
     "total_chapters": 29,
     "genres": [
+      "دراما",
       "فنتازيا",
       "رومانسى",
       "شوجو",
-      "كوميدي",
-      "دراما"
+      "كوميدي"
     ],
     "status": "مستمر",
     "rating": "8.7"
@@ -1553,10 +1446,10 @@
     "rating": "9.5",
     "total_chapters": 38,
     "genres": [
+      "دراما",
       "فنتازيا",
       "رومانسى",
-      "شوجو",
-      "دراما"
+      "شوجو"
     ]
   },
   {
@@ -1601,10 +1494,10 @@
     "rating": "9.6",
     "total_chapters": 116,
     "genres": [
-      "رومانسي",
       "خيال",
-      "شوجو",
-      "دراما"
+      "رومانسي",
+      "دراما",
+      "شوجو"
     ]
   },
   {
@@ -1621,22 +1514,6 @@
     ],
     "status": "مستمر",
     "rating": "9.4"
-  },
-  {
-    "id": "once-an-assassin-now-a-royal-nanny",
-    "title": "Once an Assassin, Now a Royal Nanny",
-    "url": "https://azorafly.com/series/once-an-assassin-now-a-royal-nanny",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/561c8fe9-085c-41d5-af3c-8165bcb20a19.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 41,
-    "genres": [
-      "تناسخ",
-      "خيال",
-      "شوجو",
-      "رومانسي"
-    ]
   },
   {
     "id": "looking-for-my-fiances-lover",
@@ -1666,24 +1543,9 @@
     "genres": [
       "اطفال",
       "خيال",
+      "دراما",
       "رومانسى",
-      "شوجو",
-      "دراما"
-    ]
-  },
-  {
-    "id": "what-death-taught-me",
-    "title": "What Death taught me",
-    "url": "https://azorafly.com/series/what-death-taught-me",
-    "cover_url": "https://storage.azorafly.com/2025/10/1759178990281.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "7.7",
-    "total_chapters": 55,
-    "genres": [
-      "رومانسي",
-      "انتقام",
-      "دراما"
+      "شوجو"
     ]
   },
   {
@@ -1697,9 +1559,9 @@
     "total_chapters": 102,
     "genres": [
       "رومانسي",
+      "دراما",
       "فنتازيا",
-      "شوجو",
-      "دراما"
+      "شوجو"
     ]
   },
   {
@@ -1731,10 +1593,10 @@
       "تسوندري",
       "كوميدي",
       "خيال",
+      "تجسيد",
       "سوء فهم",
       "شوجو",
-      "رومانسي",
-      "تجسيد"
+      "رومانسي"
     ]
   },
   {
@@ -1749,12 +1611,204 @@
     "genres": [
       "رعاية اطفال",
       "عائلي",
-      "رومانسي",
       "خيال",
+      "رومانسي",
       "سحر",
       "شوجو",
       "كوميدي"
     ]
+  },
+  {
+    "id": "once-an-assassin-now-a-royal-nanny",
+    "title": "Once an Assassin, Now a Royal Nanny",
+    "url": "https://azorafly.com/series/once-an-assassin-now-a-royal-nanny",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/561c8fe9-085c-41d5-af3c-8165bcb20a19.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 42,
+    "genres": [
+      "تناسخ",
+      "خيال",
+      "شوجو",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "the-reverse-harem-male-leads-are-so-ridiculous",
+    "title": "The Reverse Harem Male Leads Are So Ridiculous",
+    "url": "https://azorafly.com/series/the-reverse-harem-male-leads-are-so-ridiculous",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/gXgURMWDiDJ221UEUfe7aZFaAE1PF9X1/b7ad3357-3865-48e0-b9c6-59901281e163.jpg",
+    "type": "رواية",
+    "total_chapters": 1,
+    "genres": [
+      "رواية",
+      "حريم عكسي",
+      "هوس",
+      "أصدقاء طفولة",
+      "ندم",
+      "رومانسي",
+      "تجسيد",
+      "سحر",
+      "دراما",
+      "نفسي",
+      "غموض"
+    ],
+    "status": "مستمر",
+    "rating": "9.5"
+  },
+  {
+    "id": "the-princesss-rebirth",
+    "title": "The Princess's Rebirth",
+    "url": "https://azorafly.com/series/the-princesss-rebirth",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/b00a38e1-1b46-478b-80f0-5d1a7feed33f/d56433cf-b14e-4270-82b8-2cc7cfb377f9.jpeg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 94,
+    "genres": [
+      "دموي",
+      "رومانسي",
+      "فنتازيا",
+      "شوجو"
+    ]
+  },
+  {
+    "id": "foam-of-the-waves",
+    "title": "Foam of the waves",
+    "url": "https://azorafly.com/series/foam-of-the-waves",
+    "cover_url": "https://storage.azorafly.com/2023/10/IMG_20231017_001703.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.9",
+    "total_chapters": 19,
+    "genres": [
+      "رومانسي",
+      "شوجو",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "a-child-who-looks-like-me",
+    "title": "A Child Who Looks Like Me",
+    "url": "https://azorafly.com/series/a-child-who-looks-like-me",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/64fe7479-b0b9-4e66-aedb-1c55238c82f1.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 66,
+    "genres": [
+      "رومانسي",
+      "شوجو"
+    ]
+  },
+  {
+    "id": "my-husband-and-i-cannot-live-in-the-same-world",
+    "title": "My Husband and I Cannot Live in the Same World",
+    "url": "https://azorafly.com/series/my-husband-and-i-cannot-live-in-the-same-world",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/79d57a90-a7cc-4edf-a40d-96cb2c033c13.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.1",
+    "total_chapters": 61,
+    "genres": [
+      "قصة قصيرة",
+      "أصدقاء طفولة",
+      "مأساة",
+      "دراما",
+      "سوء فهم",
+      "شوجو",
+      "إثارة",
+      "رومانسي",
+      "الحب الأول"
+    ]
+  },
+  {
+    "id": "i-was-reincarnated-as-the-villainesss-sister",
+    "title": "I Was Reincarnated as the Villainess's Sister",
+    "url": "https://azorafly.com/series/i-was-reincarnated-as-the-villainesss-sister",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d8cf5112-a0b2-4e06-843d-a38e5bd5e03c.jpg",
+    "type": "مانهوا",
+    "total_chapters": 13,
+    "genres": [
+      "دراما",
+      "رومانسى",
+      "فانتازيا",
+      "شوجو"
+    ],
+    "status": "مستمر",
+    "rating": "9.1"
+  },
+  {
+    "id": "what-death-taught-me",
+    "title": "What Death taught me",
+    "url": "https://azorafly.com/series/what-death-taught-me",
+    "cover_url": "https://storage.azorafly.com/2025/10/1759178990281.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "7.7",
+    "total_chapters": 57,
+    "genres": [
+      "رومانسي",
+      "دراما",
+      "انتقام"
+    ]
+  },
+  {
+    "id": "if-i-dont-graduate-im-going-to-burn-the-academy-down",
+    "title": "If I Don’t Graduate, I’m Going to Burn The Academy Down",
+    "url": "https://azorafly.com/series/if-i-dont-graduate-im-going-to-burn-the-academy-down",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/3b176480-3ff1-46c1-a6b3-695e5f9fec1d.jpg",
+    "type": "رواية",
+    "total_chapters": 20,
+    "genres": [
+      "من أعداء لأحباء",
+      "حلقة زمنية",
+      "أكاديمية",
+      "بدون تجسيد",
+      "تاريخي",
+      "رومانسي",
+      "كوميدي",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.7"
+  },
+  {
+    "id": "to-the-wolfs-forest",
+    "title": "To the Wolf's Forest",
+    "url": "https://azorafly.com/series/to-the-wolfs-forest",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ddd2df1c-dda9-4cd7-b7cd-97d87eb92a04.jpg",
+    "type": "مانهوا",
+    "total_chapters": 2,
+    "genres": [
+      "خيالي",
+      "شوجو",
+      "فانتازيا"
+    ],
+    "status": "مستمر",
+    "rating": "9.4"
+  },
+  {
+    "id": "to-my-dear-bluebell",
+    "title": "To My Dear Bluebell",
+    "url": "https://azorafly.com/series/to-my-dear-bluebell",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/1f111ae3-e2d0-43be-9e7a-01e31df8f833.jpg",
+    "type": "رواية",
+    "total_chapters": 20,
+    "genres": [
+      "شفاء",
+      "تاريخي",
+      "دراما",
+      "رومانسي",
+      "سوء فهم",
+      "وجهة نظر البطل",
+      "بدون تجسيد",
+      "خيال",
+      "الحب الأول"
+    ],
+    "status": "مستمر",
+    "rating": "9.5"
   },
   {
     "id": "doctor-reborn",
@@ -4532,22 +4586,6 @@
       "رومانسي",
       "دراما",
       "خيال"
-    ]
-  },
-  {
-    "id": "the-princesss-rebirth",
-    "title": "The Princess's Rebirth",
-    "url": "https://azorafly.com/series/the-princesss-rebirth",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/b00a38e1-1b46-478b-80f0-5d1a7feed33f/d56433cf-b14e-4270-82b8-2cc7cfb377f9.jpeg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 93,
-    "genres": [
-      "دموي",
-      "شوجو",
-      "رومانسي",
-      "فنتازيا"
     ]
   },
   {
@@ -28167,22 +28205,6 @@
       "خيال",
       "رومانسي",
       "شوجو"
-    ]
-  },
-  {
-    "id": "foam-of-the-waves",
-    "title": "Foam of the waves",
-    "url": "https://azorafly.com/series/foam-of-the-waves",
-    "cover_url": "https://storage.azorafly.com/2023/10/IMG_20231017_001703.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 18,
-    "genres": [
-      "أكشن",
-      "رومانسي",
-      "شوجو",
-      "كوميدي"
     ]
   },
   {

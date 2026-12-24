@@ -9,12 +9,15 @@
   "rating": "9.7",
   "genres": [
     "دموي",
-    "شوجو",
     "رومانسي",
-    "فنتازيا"
+    "فنتازيا",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-princesss-rebirth/chapter-94": {
+      "name": "94"
+    },
     "https://azorafly.com/series/the-princesss-rebirth/chapter-93": {
       "name": "93"
     },
