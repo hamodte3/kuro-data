@@ -1,56 +1,5 @@
 [
   {
-    "id": "a-monodrama-for-carolyn-august",
-    "title": "A Monodrama for Carolyn August",
-    "url": "https://azorafly.com/series/a-monodrama-for-carolyn-august",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/ce5d5c38-91c4-418c-9262-b2f677cca55c.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 96,
-    "genres": [
-      "لعبة",
-      "نظام",
-      "رومانسي",
-      "دراما",
-      "خيال",
-      "بدون تجسيد",
-      "كوميدي"
-    ]
-  },
-  {
-    "id": "i-married-the-dragon-i-killed",
-    "title": "I Married the Dragon I Killed",
-    "url": "https://azorafly.com/series/i-married-the-dragon-i-killed",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/d0651972-78ff-434a-aa5a-7baefc7ed754.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 28,
-    "genres": [
-      "اكشن",
-      "تراجع",
-      "مأساة",
-      "فنتازيا",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "the-duchess's-secret-dressing-room",
-    "title": "The Duchess's Secret Dressing Room",
-    "url": "https://azorafly.com/series/the-duchess's-secret-dressing-room",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/32b5d370-9555-413e-8490-628c73e41a57.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 30,
-    "genres": [
-      "خيال",
-      "رومانسي",
-      "دراما"
-    ]
-  },
-  {
     "id": "dad-i'll-leave-it-up-to-you",
     "title": "Dad, I’ll leave it up to you!",
     "url": "https://azorafly.com/series/dad-i'll-leave-it-up-to-you",
@@ -1384,24 +1333,6 @@
     "rating": "9.0"
   },
   {
-    "id": "the-perfect-sister-disappeared",
-    "title": "The Perfect Sister Disappeared",
-    "url": "https://azorafly.com/series/the-perfect-sister-disappeared",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/55ce9f37-b7d4-42d1-b335-e2d3b87cc862.jpg",
-    "type": "رواية",
-    "total_chapters": 0,
-    "genres": [
-      "هوس",
-      "رواية",
-      "بدون تجسيد",
-      "رومانسي",
-      "كوميدي",
-      "خيال"
-    ],
-    "status": "مستمر",
-    "rating": "9.5"
-  },
-  {
     "id": "this-marriage-must-succeed",
     "title": "This Marriage Must Succeed",
     "url": "https://azorafly.com/series/this-marriage-must-succeed",
@@ -1555,7 +1486,7 @@
     "cover_url": "https://storage.azorafly.com/upload/series/featured/b00a38e1-1b46-478b-80f0-5d1a7feed33f/9a2233e0-ad44-4471-ae64-e4fb5235ba2f.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "8.9",
+    "rating": "9.0",
     "total_chapters": 102,
     "genres": [
       "رومانسي",
@@ -1746,7 +1677,7 @@
     "cover_url": "https://storage.azorafly.com/2025/10/1759178990281.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "7.7",
+    "rating": "7.5",
     "total_chapters": 57,
     "genres": [
       "رومانسي",
@@ -1755,24 +1686,132 @@
     ]
   },
   {
+    "id": "i-wasnt-planning-to-board-the-ghost-ship",
+    "title": "I Wasn’t Planning to Board the Ghost Ship!",
+    "url": "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/280ff4e4-aed6-428d-9d70-59cef28a3ed8.jpg",
+    "type": "رواية",
+    "total_chapters": 20,
+    "genres": [
+      "خارق للطبيعة",
+      "بدون تجسيد",
+      "كوميدي",
+      "خيال",
+      "رومانسي",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "10.0"
+  },
+  {
     "id": "if-i-dont-graduate-im-going-to-burn-the-academy-down",
     "title": "If I Don’t Graduate, I’m Going to Burn The Academy Down",
     "url": "https://azorafly.com/series/if-i-dont-graduate-im-going-to-burn-the-academy-down",
     "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/3b176480-3ff1-46c1-a6b3-695e5f9fec1d.jpg",
     "type": "رواية",
-    "total_chapters": 20,
+    "total_chapters": 30,
     "genres": [
       "من أعداء لأحباء",
-      "حلقة زمنية",
-      "أكاديمية",
       "بدون تجسيد",
-      "تاريخي",
+      "حلقة زمنية",
       "رومانسي",
+      "أكاديمية",
+      "دراما",
+      "تاريخي",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "9.4"
+  },
+  {
+    "id": "the-perfect-sister-disappeared",
+    "title": "The Perfect Sister Disappeared",
+    "url": "https://azorafly.com/series/the-perfect-sister-disappeared",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/55ce9f37-b7d4-42d1-b335-e2d3b87cc862.jpg",
+    "type": "رواية",
+    "total_chapters": 10,
+    "genres": [
+      "رواية",
+      "هوس",
+      "بدون تجسيد",
       "كوميدي",
-      "دراما"
+      "خيال",
+      "رومانسي"
     ],
     "status": "مستمر",
     "rating": "9.7"
+  },
+  {
+    "id": "the-male-lead-is-obsessed-with-my-health-1",
+    "title": "The Male Lead is Obsessed With my Health",
+    "url": "https://azorafly.com/series/the-male-lead-is-obsessed-with-my-health-1",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/4fcea9ae-b6d4-4cdd-8dd2-3ead92b657e7/6106507f-ff0b-4f87-99ef-78e2d8d666d8.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 163,
+    "genres": [
+      "خارق للطبيعة",
+      "من أصدقاء لأحباء",
+      "أصدقاء طفولة",
+      "كوميدي",
+      "خيال",
+      "تجسيد",
+      "سحر",
+      "دراما",
+      "رومانسي"
+    ]
+  },
+  {
+    "id": "a-monodrama-for-carolyn-august",
+    "title": "A Monodrama for Carolyn August",
+    "url": "https://azorafly.com/series/a-monodrama-for-carolyn-august",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/ce5d5c38-91c4-418c-9262-b2f677cca55c.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 96,
+    "genres": [
+      "لعبة",
+      "نظام",
+      "رومانسي",
+      "دراما",
+      "خيال",
+      "بدون تجسيد",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "i-married-the-dragon-i-killed",
+    "title": "I Married the Dragon I Killed",
+    "url": "https://azorafly.com/series/i-married-the-dragon-i-killed",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/d0651972-78ff-434a-aa5a-7baefc7ed754.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 28,
+    "genres": [
+      "اكشن",
+      "تراجع",
+      "مأساة",
+      "فنتازيا",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "the-duchess's-secret-dressing-room",
+    "title": "The Duchess's Secret Dressing Room",
+    "url": "https://azorafly.com/series/the-duchess's-secret-dressing-room",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/32b5d370-9555-413e-8490-628c73e41a57.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 30,
+    "genres": [
+      "خيال",
+      "رومانسي",
+      "دراما"
+    ]
   },
   {
     "id": "to-the-wolfs-forest",
@@ -1866,24 +1905,6 @@
       "شوجو",
       "علاقة تعاقدية"
     ]
-  },
-  {
-    "id": "i-wasnt-planning-to-board-the-ghost-ship",
-    "title": "I Wasn’t Planning to Board the Ghost Ship!",
-    "url": "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/280ff4e4-aed6-428d-9d70-59cef28a3ed8.jpg",
-    "type": "رواية",
-    "total_chapters": 15,
-    "genres": [
-      "خارق للطبيعة",
-      "خيال",
-      "رومانسي",
-      "بدون تجسيد",
-      "دراما",
-      "كوميدي"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
   },
   {
     "id": "undead-calamity",
@@ -7398,27 +7419,6 @@
     "genres": [
       "الحياة المدرسية",
       "رعب"
-    ]
-  },
-  {
-    "id": "the-male-lead-is-obsessed-with-my-health-1",
-    "title": "The Male Lead is Obsessed With my Health",
-    "url": "https://azorafly.com/series/the-male-lead-is-obsessed-with-my-health-1",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/4fcea9ae-b6d4-4cdd-8dd2-3ead92b657e7/6106507f-ff0b-4f87-99ef-78e2d8d666d8.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 161,
-    "genres": [
-      "أصدقاء طفولة",
-      "من أصدقاء لأحباء",
-      "خارق للطبيعة",
-      "دراما",
-      "تجسيد",
-      "رومانسي",
-      "كوميدي",
-      "خيال",
-      "سحر"
     ]
   },
   {

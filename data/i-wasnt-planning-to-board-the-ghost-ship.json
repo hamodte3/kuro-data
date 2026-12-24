@@ -9,14 +9,29 @@
   "rating": "10.0",
   "genres": [
     "خارق للطبيعة",
+    "بدون تجسيد",
+    "كوميدي",
     "خيال",
     "رومانسي",
-    "بدون تجسيد",
-    "دراما",
-    "كوميدي"
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship/chapter-20": {
+      "name": "20"
+    },
+    "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship/chapter-19": {
+      "name": "19"
+    },
+    "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship/chapter-18": {
+      "name": "18"
+    },
+    "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship/chapter-17": {
+      "name": "17"
+    },
+    "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship/chapter-16": {
+      "name": "16"
+    },
     "https://azorafly.com/series/i-wasnt-planning-to-board-the-ghost-ship/chapter-15": {
       "name": "15"
     },
