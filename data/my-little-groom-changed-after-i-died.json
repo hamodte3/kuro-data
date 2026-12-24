@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.4",
+  "rating": "9.3",
   "genres": [
     "خيالي",
-    "شوجو",
     "رومانسي",
+    "شوجو",
     "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-little-groom-changed-after-i-died/chapter-62": {
+      "name": "62"
+    },
     "https://azorafly.com/series/my-little-groom-changed-after-i-died/chapter-61": {
       "name": "61"
     },

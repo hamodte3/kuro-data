@@ -8,18 +8,21 @@
   "last_update": "2026-12-18",
   "rating": "9.7",
   "genres": [
-    "هوس",
     "خارق للطبيعة",
+    "هوس",
     "تجسيد",
+    "سحر",
+    "كوميدي",
     "رومانسي",
     "خيال",
-    "كوميدي",
-    "سحر",
-    "دراما",
-    "شوجو"
+    "شوجو",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/ceres-the-time-healer1/chapter-42": {
+      "name": "42"
+    },
     "https://azorafly.com/series/ceres-the-time-healer1/chapter-41": {
       "name": "41"
     },

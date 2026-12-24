@@ -8,12 +8,15 @@
   "last_update": "2026-10-31",
   "rating": "9.4",
   "genres": [
-    "فانتازيا",
     "رومانسي",
-    "دراما"
+    "دراما",
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/to-the-perfect-duke/chapter-46": {
+      "name": "46"
+    },
     "https://azorafly.com/series/to-the-perfect-duke/chapter-45": {
       "name": "45"
     },

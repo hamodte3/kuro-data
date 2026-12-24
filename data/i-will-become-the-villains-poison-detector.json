@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-11-26",
-  "rating": "9.5",
+  "rating": "9.4",
   "genres": [
+    "رومانسي",
     "خيال",
-    "كوميدي",
     "شوجو",
-    "رومانسي"
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-will-become-the-villains-poison-detector/chapter-127": {
+      "name": "127"
+    },
     "https://azorafly.com/series/i-will-become-the-villains-poison-detector/chapter-126": {
       "name": "126"
     },

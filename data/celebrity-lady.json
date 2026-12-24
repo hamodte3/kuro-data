@@ -10,14 +10,17 @@
   "genres": [
     "تجسد",
     "شريحة من الحياة",
-    "كوميدي",
-    "خيال",
     "رومانسي",
+    "خيال",
+    "شوجو",
     "دراما",
-    "شوجو"
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/celebrity-lady/chapter-99": {
+      "name": "99"
+    },
     "https://azorafly.com/series/celebrity-lady/chapter-98": {
       "name": "98"
     },

@@ -8,14 +8,17 @@
   "last_update": "2026-12-05",
   "rating": "8.9",
   "genres": [
-    "اسبوعي",
     "اكشن",
+    "اسبوعي",
     "سحر",
-    "إثارة",
-    "إعادة إحياء"
+    "إعادة إحياء",
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/sss-class-suicide-hunter/chapter-164": {
+      "name": "164"
+    },
     "https://azorafly.com/series/sss-class-suicide-hunter/chapter-163": {
       "name": "163"
     },

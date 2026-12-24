@@ -9,14 +9,17 @@
   "rating": "9.7",
   "genres": [
     "ويبتون",
-    "خيال",
-    "كوميدي",
-    "شوجو",
     "رومانسي",
-    "دراما"
+    "خيال",
+    "شوجو",
+    "دراما",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-heroine-wants-me-as-her-sister-in-law/chapter-120": {
+      "name": "120"
+    },
     "https://azorafly.com/series/the-heroine-wants-me-as-her-sister-in-law/chapter-119": {
       "name": "119"
     },

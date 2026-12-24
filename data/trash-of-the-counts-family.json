@@ -8,16 +8,19 @@
   "last_update": "2026-12-05",
   "rating": "9.3",
   "genres": [
-    "مانهوا",
     "خارق للطبيعة",
-    "اسبوعي",
+    "مانهوا",
     "اكشن",
+    "اسبوعي",
     "سحر",
-    "إثارة",
-    "مميز"
+    "مميز",
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/trash-of-the-counts-family/chapter-200": {
+      "name": "200"
+    },
     "https://azorafly.com/series/trash-of-the-counts-family/chapter-199": {
       "name": "199"
     },
