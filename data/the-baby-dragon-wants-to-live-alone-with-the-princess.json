@@ -6,17 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-07",
-  "rating": "9.6",
+  "rating": "9.5",
   "genres": [
     "رعاية اطفال",
     "خيالى",
     "عائلي",
-    "كوميدي",
     "رومانسى",
-    "شوجو"
+    "شوجو",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-baby-dragon-wants-to-live-alone-with-the-princess/chapter-26": {
+      "name": "26"
+    },
     "https://azorafly.com/series/the-baby-dragon-wants-to-live-alone-with-the-princess/chapter-25": {
       "name": "25"
     },

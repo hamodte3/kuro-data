@@ -10,11 +10,14 @@
   "genres": [
     "خيالي",
     "خارق للطبيعة",
-    "رومانسي",
-    "شوجو"
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/as-your-heart-leads-you/chapter-69": {
+      "name": "69"
+    },
     "https://azorafly.com/series/as-your-heart-leads-you/chapter-68": {
       "name": "68"
     },

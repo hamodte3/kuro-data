@@ -6,17 +6,23 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.2",
+  "rating": "9.1",
   "genres": [
     "رعاية اطفال",
-    "خيال",
-    "رومانسي",
+    "فانتازيا",
     "كوميدي",
     "شوجو",
-    "فانتازيا"
+    "رومانسي",
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-duke-needs-home-education/chapter-79": {
+      "name": "79"
+    },
+    "https://azorafly.com/series/the-duke-needs-home-education/chapter-78": {
+      "name": "78"
+    },
     "https://azorafly.com/series/the-duke-needs-home-education/chapter-77": {
       "name": "77"
     },

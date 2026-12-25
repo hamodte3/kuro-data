@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-17",
-  "rating": "7.5",
+  "rating": "9.1",
   "genres": [
-    "شوجو",
-    "رومانسي",
     "دراما",
-    "كوميدى"
+    "شوجو",
+    "كوميدى",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-villainess-protects-the-young-lady1/chapter-16": {
+      "name": "16"
+    },
     "https://azorafly.com/series/the-villainess-protects-the-young-lady1/chapter-15": {
       "name": "15"
     },
