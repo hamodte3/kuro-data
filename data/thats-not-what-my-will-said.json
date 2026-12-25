@@ -6,15 +6,27 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.9",
+  "rating": "9.0",
   "genres": [
-    "فانتازيا",
-    "خيال",
     "رومانسي",
-    "شوجو"
+    "فانتازيا",
+    "شوجو",
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/thats-not-what-my-will-said/chapter-74": {
+      "name": "74"
+    },
+    "https://azorafly.com/series/thats-not-what-my-will-said/chapter-73": {
+      "name": "73"
+    },
+    "https://azorafly.com/series/thats-not-what-my-will-said/chapter-72": {
+      "name": "72"
+    },
+    "https://azorafly.com/series/thats-not-what-my-will-said/chapter-71": {
+      "name": "71"
+    },
     "https://azorafly.com/series/thats-not-what-my-will-said/chapter-70": {
       "name": "70"
     },

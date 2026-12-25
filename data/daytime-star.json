@@ -9,12 +9,15 @@
   "rating": "9.8",
   "genres": [
     "رومانسي",
-    "شوجو",
     "ايسيكاي",
+    "شوجو",
     "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/daytime-star/chapter-16": {
+      "name": "16"
+    },
     "https://azorafly.com/series/daytime-star/chapter-15": {
       "name": "15"
     },
