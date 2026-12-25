@@ -9,12 +9,15 @@
   "rating": "9.5",
   "genres": [
     "عصري",
-    "شوجو",
     "رومانسى",
+    "شوجو",
     "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/summer-sweetness/chapter-14": {
+      "name": "14"
+    },
     "https://azorafly.com/series/summer-sweetness/chapter-13": {
       "name": "13"
     },

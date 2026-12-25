@@ -6,18 +6,21 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "10.0",
+  "rating": "9.9",
   "genres": [
     "مانهوا",
+    "شوجو",
     "سحر",
-    "إثارة",
-    "رومانسي",
-    "خيال",
     "دراما",
-    "شوجو"
+    "رومانسي",
+    "إثارة",
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/please-give-me-the-pacifier/chapter-151": {
+      "name": "151"
+    },
     "https://azorafly.com/series/please-give-me-the-pacifier/chapter-150": {
       "name": "150"
     },

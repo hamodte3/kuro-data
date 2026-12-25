@@ -1526,18 +1526,6 @@
     "status": "مستمر"
   },
   {
-    "id": "إرادة تتجاوز النسيان",
-    "title": "إرادة تتجاوز النسيان",
-    "url": "https://kolnovel.com/series/%d8%a5%d8%b1%d8%a7%d8%af%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d9%8a%d8%a7%d9%86",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/11/file_000000006ef4720c92336fae1306c20e.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": []
-  },
-  {
     "id": "ما نسيه العالم",
     "title": "ما نسيه العالم",
     "url": "https://kolnovel.com/series/%d9%85%d8%a7-%d9%86%d8%b3%d9%8a%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
@@ -1572,6 +1560,18 @@
     "total_chapters": 24,
     "genres": [],
     "status": "مستمر"
+  },
+  {
+    "id": "إرادة تتجاوز النسيان",
+    "title": "إرادة تتجاوز النسيان",
+    "url": "https://kolnovel.com/series/%d8%a5%d8%b1%d8%a7%d8%af%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d9%8a%d8%a7%d9%86",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/11/file_000000006ef4720c92336fae1306c20e.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": []
   },
   {
     "id": "مجتمع الأبراج التنافسي اللامتناهي",
