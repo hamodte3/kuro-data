@@ -1,5 +1,61 @@
 [
   {
+    "id": "الأوغاد",
+    "title": "الأوغاد",
+    "chapter": "الفصل 4",
+    "type": "رواية",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/rn_image_picker_lib_temp_5b81a5e3-c1c1-45bd-bd06-942551dadec6.png"
+  },
+  {
+    "id": "love-begins-with-parentin",
+    "title": "Love Begins with Parentin",
+    "chapter": "الفصل 49",
+    "type": "مانهوا",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/29/09fbafda-2f83-4aa3-bd0f-943d14b14d5c.webp"
+  },
+  {
+    "id": "the-mansion-awaits-spring1",
+    "title": "The Mansion Awaits Spring",
+    "chapter": "الفصل 48",
+    "type": "مانهوا",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/0de2c6d0-6cbf-4d9f-91e7-afcf3da209e2.webp"
+  },
+  {
+    "id": "about-things-that-never-happened1",
+    "title": "About Things That Never Happened",
+    "chapter": "الفصل 31",
+    "type": "مانهوا",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/92cab71c-c040-449e-99d1-1040244bfe5f.jpg"
+  },
+  {
+    "id": "the-invisible-one",
+    "title": "The Invisible One",
+    "chapter": "الفصل 57",
+    "type": "مانهوا",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/23397cbe-379a-45fd-a1ea-1b9787bdff4c.jpg"
+  },
+  {
+    "id": "the-mermaid-trapped-in-my-lake",
+    "title": "The mermaid trapped in my lake",
+    "chapter": "الفصل 46",
+    "type": "مانهوا",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/2f0d0885-cadf-4561-bf7f-fef4221bfcec/ffd1ca77-ea5f-458d-8ab3-753b3eb45200.jpg"
+  },
+  {
+    "id": "dearest-fiance-i-know-you-despise-me",
+    "title": "Dearest fiance i know you despise me",
+    "chapter": "الفصل 80",
+    "type": "مانهوا",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d98db37f-aacb-4e94-be04-c142553802f2.jpg"
+  },
+  {
+    "id": "empress's-will-love",
+    "title": "Empress's Will Love",
+    "chapter": "الفصل 25",
+    "type": "مانها",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/5026b5a2-044f-4482-a97e-b70c2c44c7e2.jpg"
+  },
+  {
     "id": "100-days-of-nahong",
     "title": "100 days of nahong",
     "chapter": "الفصل 37",
@@ -47,61 +103,5 @@
     "chapter": "الفصل 34",
     "type": "مانهوا",
     "cover_url": "https://storage.azorafly.com/upload/series/featured/fV1nXj3VF6c2hiXabBKdL8FIpRjG995q/e0173dd4-c007-42f6-88b2-c18a2720d8e3.jpg"
-  },
-  {
-    "id": "i-reincarnated-as-the-daughter-of-a-runaway-sub-heroine",
-    "title": "I Reincarnated as the Daughter of a Runaway Sub Heroine",
-    "chapter": "الفصل 24",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/14a89405-2925-4159-9877-d0dacf77d4a7.jpg"
-  },
-  {
-    "id": "my-husband-and-i-cannot-live-in-the-same-world",
-    "title": "My Husband and I Cannot Live in the Same World",
-    "chapter": "الفصل 64",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/79d57a90-a7cc-4edf-a40d-96cb2c033c13.jpg"
-  },
-  {
-    "id": "summer-sweetness",
-    "title": "Summer Sweetness",
-    "chapter": "الفصل 14",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/24d1eff0-c0dd-4312-9d8f-7383f23ad91b.jpg"
-  },
-  {
-    "id": "kengan-omega",
-    "title": "Kengan Omega",
-    "chapter": "الفصل 387",
-    "type": "مانغا",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B3%D9%851118_20261220183545-480x691.png.webp"
-  },
-  {
-    "id": "baki-rahen",
-    "title": "Baki Rahen",
-    "chapter": "الفصل 74",
-    "type": "مانغا",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/07/%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B3%D9%851117-480x691.png.webp"
-  },
-  {
-    "id": "my-husband-and-i-cannot-live-in-the-same-world",
-    "title": "My Husband and I Cannot Live in the Same World",
-    "chapter": "الفصل 62",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/79d57a90-a7cc-4edf-a40d-96cb2c033c13.jpg"
-  },
-  {
-    "id": "the-troublemaker-daughter-of-the-grand-duke-wants-to-live-alone",
-    "title": "The Troublemaker Daughter of the Grand Duke Wants To Live Alone",
-    "chapter": "الفصل 21",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/1dc958b9-dbb9-4919-9237-352f72a5a30b.jpg"
-  },
-  {
-    "id": "black-haze-remake",
-    "title": "Black haze [Remake]",
-    "chapter": "الفصل 104",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/6b6d479c-c1e7-4c75-b051-9f8fd04c895c.png"
   }
 ]
