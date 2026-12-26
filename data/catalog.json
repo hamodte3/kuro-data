@@ -1,56 +1,5 @@
 [
   {
-    "id": "the-perfect-sister-disappeared",
-    "title": "The Perfect Sister Disappeared",
-    "url": "https://azorafly.com/series/the-perfect-sister-disappeared",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/55ce9f37-b7d4-42d1-b335-e2d3b87cc862.jpg",
-    "type": "رواية",
-    "total_chapters": 10,
-    "genres": [
-      "رواية",
-      "هوس",
-      "بدون تجسيد",
-      "كوميدي",
-      "خيال",
-      "رومانسي"
-    ],
-    "status": "مستمر",
-    "rating": "9.7"
-  },
-  {
-    "id": "solo-leveling-ragnarok",
-    "title": "Solo Leveling: Ragnarok",
-    "url": "https://azorafly.com/series/solo-leveling-ragnarok",
-    "cover_url": "https://storage.azorafly.com/2024/07/0001-1.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 76,
-    "genres": [
-      "اكشن",
-      "نظام",
-      "فنتازيا",
-      "وحوش",
-      "إثارة",
-      "مغامرات"
-    ]
-  },
-  {
-    "id": "the-marriage-life-in-the-grand-duke-family-is-too-easy-though",
-    "title": "The Marriage Life in the Grand Duke Family Is Too Easy, Though",
-    "url": "https://azorafly.com/series/the-marriage-life-in-the-grand-duke-family-is-too-easy-though",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/09de6ce6-d92e-479f-bda0-bb1edf6f13c4/85ed57e6-a586-4327-bb03-3be92d3088b7.jpeg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "7.8",
-    "total_chapters": 56,
-    "genres": [
-      "شوجو",
-      "دراما",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "this-marriage-must-succeed",
     "title": "This Marriage Must Succeed",
     "url": "https://azorafly.com/series/this-marriage-must-succeed",
@@ -1598,7 +1547,7 @@
     "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/3e97fe65-b467-4035-8bca-dd8b70fffbfd.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.0",
+    "rating": "9.1",
     "total_chapters": 77,
     "genres": [
       "فانتازيا",
@@ -1776,6 +1725,110 @@
       "رومانسي",
       "إثارة",
       "خيال"
+    ]
+  },
+  {
+    "id": "the-villainess-protects-the-young-lady",
+    "title": "The Villainess Protects the Young Lady",
+    "url": "https://azorafly.com/series/the-villainess-protects-the-young-lady",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/ef450460-8cfb-4c51-8c92-b740000b52f4.jpg",
+    "type": "رواية",
+    "total_chapters": 30,
+    "genres": [
+      "عائلي",
+      "دراما",
+      "كوميدي",
+      "رعاية أطفال",
+      "تاريخي",
+      "رومانسي",
+      "خيال"
+    ],
+    "status": "مستمر",
+    "rating": "9.2"
+  },
+  {
+    "id": "my-possession-became-a-ghost-story",
+    "title": "My Possession Became A Ghost Story",
+    "url": "https://azorafly.com/series/my-possession-became-a-ghost-story",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/01/f6218459-9e56-4ba8-8eaf-5137fa9002b6.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "9.5",
+    "total_chapters": 50,
+    "genres": [
+      "أشباح",
+      "خارق للطبيعة",
+      "غموض",
+      "رعب",
+      "دراما",
+      "رومانسي",
+      "خيال"
+    ]
+  },
+  {
+    "id": "100-days-of-nahong",
+    "title": "100 days of nahong",
+    "url": "https://azorafly.com/series/100-days-of-nahong",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/84593241-2ed3-4d11-87b8-43d55a25d399.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 37,
+    "genres": [
+      "رومانسى",
+      "سحر",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "the-perfect-sister-disappeared",
+    "title": "The Perfect Sister Disappeared",
+    "url": "https://azorafly.com/series/the-perfect-sister-disappeared",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/55ce9f37-b7d4-42d1-b335-e2d3b87cc862.jpg",
+    "type": "رواية",
+    "total_chapters": 10,
+    "genres": [
+      "رواية",
+      "هوس",
+      "بدون تجسيد",
+      "كوميدي",
+      "خيال",
+      "رومانسي"
+    ],
+    "status": "مستمر",
+    "rating": "9.7"
+  },
+  {
+    "id": "solo-leveling-ragnarok",
+    "title": "Solo Leveling: Ragnarok",
+    "url": "https://azorafly.com/series/solo-leveling-ragnarok",
+    "cover_url": "https://storage.azorafly.com/2024/07/0001-1.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 76,
+    "genres": [
+      "اكشن",
+      "نظام",
+      "فنتازيا",
+      "وحوش",
+      "إثارة",
+      "مغامرات"
+    ]
+  },
+  {
+    "id": "the-marriage-life-in-the-grand-duke-family-is-too-easy-though",
+    "title": "The Marriage Life in the Grand Duke Family Is Too Easy, Though",
+    "url": "https://azorafly.com/series/the-marriage-life-in-the-grand-duke-family-is-too-easy-though",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/09de6ce6-d92e-479f-bda0-bb1edf6f13c4/85ed57e6-a586-4327-bb03-3be92d3088b7.jpeg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "7.8",
+    "total_chapters": 56,
+    "genres": [
+      "شوجو",
+      "دراما",
+      "رومانسي"
     ]
   },
   {
@@ -2984,25 +3037,6 @@
       "مغامرة",
       "سحر",
       "دراما"
-    ]
-  },
-  {
-    "id": "my-possession-became-a-ghost-story",
-    "title": "My Possession Became A Ghost Story",
-    "url": "https://azorafly.com/series/my-possession-became-a-ghost-story",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/01/f6218459-9e56-4ba8-8eaf-5137fa9002b6.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 26,
-    "genres": [
-      "خارق للطبيعة",
-      "أشباح",
-      "رعب",
-      "غموض",
-      "خيال",
-      "دراما",
-      "رومانسي"
     ]
   },
   {
@@ -4790,21 +4824,6 @@
     ],
     "status": "مستمر",
     "rating": "9.0"
-  },
-  {
-    "id": "100-days-of-nahong",
-    "title": "100 days of nahong",
-    "url": "https://azorafly.com/series/100-days-of-nahong",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/84593241-2ed3-4d11-87b8-43d55a25d399.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 35,
-    "genres": [
-      "سحر",
-      "كوميدي",
-      "رومانسى"
-    ]
   },
   {
     "id": "ovcharka",
@@ -10256,25 +10275,6 @@
     ],
     "status": "مستمر",
     "rating": "10.0"
-  },
-  {
-    "id": "the-villainess-protects-the-young-lady",
-    "title": "The Villainess Protects the Young Lady",
-    "url": "https://azorafly.com/series/the-villainess-protects-the-young-lady",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/ef450460-8cfb-4c51-8c92-b740000b52f4.jpg",
-    "type": "رواية",
-    "total_chapters": 5,
-    "genres": [
-      "عائلي",
-      "خيال",
-      "رومانسي",
-      "كوميدي",
-      "دراما",
-      "تاريخي",
-      "رعاية أطفال"
-    ],
-    "status": "مستمر",
-    "rating": "9.0"
   },
   {
     "id": "im-being-obsessed-over-by-the-villain",
