@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.8",
+  "rating": "8.5",
   "genres": [
     "تجسيد",
     "خيال",
-    "رومانسي",
-    "شوجو"
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-sister-must-raise-her-younger-sister-properly/chapter-175": {
+      "name": "175"
+    },
     "https://azorafly.com/series/a-sister-must-raise-her-younger-sister-properly/chapter-174": {
       "name": "174"
     },

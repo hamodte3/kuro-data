@@ -1,19 +1,5 @@
 [
   {
-    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
-    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
-    "type": "مانغا",
-    "rating": "4.7",
-    "total_chapters": 25,
-    "genres": [
-      "100%",
-      "3asq"
-    ],
-    "status": "مكتمل"
-  },
-  {
     "id": "gintama",
     "title": "Gintama",
     "url": "https://3asq.online/manga/gintama",
@@ -1512,7 +1498,7 @@
     "id": "yuusha-avan-to-gokuen-no-maou",
     "title": "YUUSHA AVAN TO GOKUEN NO MAOU",
     "url": "https://3asq.online/manga/yuusha-avan-to-gokuen-no-maou",
-    "cover_url": "https://3asq.online/wp-content/uploads/2024/05/001-480x691.jpg.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/05/001-525x714.jpg.webp",
     "type": "مانغا",
     "rating": "4.5",
     "total_chapters": 53,
@@ -1880,6 +1866,35 @@
       "مدرسة"
     ],
     "status": "مستمر"
+  },
+  {
+    "id": "billy-bat",
+    "title": "Billy Bat",
+    "url": "https://3asq.online/manga/billy-bat",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/cover_out-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "5.0",
+    "total_chapters": 0,
+    "genres": [
+      "خيال علمي",
+      "سينين",
+      "غموض"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "title": "Umineko No Naku Koro ni Chiru Episode 8: Twilight of the Golden Witch",
+    "url": "https://3asq.online/manga/umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
+    "cover_url": "https://3asq.online/wp-content/uploads/2024/07/episode-8-copy-asq-grid-525-v2.webp",
+    "type": "مانغا",
+    "rating": "4.7",
+    "total_chapters": 25,
+    "genres": [
+      "100%",
+      "3asq"
+    ],
+    "status": "مكتمل"
   },
   {
     "id": "the-marshal-king",
