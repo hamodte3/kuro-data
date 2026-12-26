@@ -9,13 +9,16 @@
   "rating": "8.5",
   "genres": [
     "رعاية اطفال",
-    "شوجو",
-    "رومانسي",
     "خيال",
-    "كوميدي"
+    "كوميدي",
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/am-i-the-only-one-who-didn't-know-the-villainess-was-a-man/chapter-47": {
+      "name": "47"
+    },
     "https://azorafly.com/series/am-i-the-only-one-who-didn't-know-the-villainess-was-a-man/chapter-46": {
       "name": "46"
     },

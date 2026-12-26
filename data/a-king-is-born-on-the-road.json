@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.5",
+  "rating": "8.6",
   "genres": [
     "خيالى",
-    "شوجو",
     "رومانسي",
     "مغامره",
+    "شوجو",
     "كوميدى"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-king-is-born-on-the-road/chapter-25": {
+      "name": "25"
+    },
     "https://azorafly.com/series/a-king-is-born-on-the-road/chapter-24": {
       "name": "24"
     },

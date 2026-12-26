@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.5",
+  "rating": "8.3",
   "genres": [
     "عائلي",
-    "شوجو",
     "دراما",
+    "شوجو",
     "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i'm-trying-to-become-part-of-the-dark-duke's-family/chapter-46": {
+      "name": "46"
+    },
     "https://azorafly.com/series/i'm-trying-to-become-part-of-the-dark-duke's-family/chapter-45": {
       "name": "45"
     },

@@ -8,15 +8,21 @@
   "last_update": "2026-12-05",
   "rating": "9.7",
   "genres": [
-    "عودة بالزمن",
-    "شوجو",
     "انتقام",
     "خيال",
-    "رومانسي",
-    "دراما"
+    "عودة بالزمن",
+    "دراما",
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-runaway-countess-has-returned/chapter-66": {
+      "name": "66"
+    },
+    "https://azorafly.com/series/the-runaway-countess-has-returned/chapter-65": {
+      "name": "65"
+    },
     "https://azorafly.com/series/the-runaway-countess-has-returned/chapter-64": {
       "name": "64"
     },

@@ -6,28 +6,31 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.3",
+  "rating": "9.2",
   "genres": [
-    "اسبوعي",
     "مانهوا",
+    "اسبوعي",
     "خيال علمي",
     "زمنكاني",
-    "عصور وسطى",
     "جوسي",
+    "عصور وسطى",
     "تراجيدي",
     "طبي",
-    "تاريخي",
-    "فنتازيا",
-    "غموض",
-    "شوجو",
-    "دراما",
     "انتقام",
-    "رومانسي",
     "كوميدي",
-    "عالم اخر"
+    "غموض",
+    "دراما",
+    "فنتازيا",
+    "عالم اخر",
+    "تاريخي",
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-body-has-been-possessed-by-someone/chapter-107": {
+      "name": "107"
+    },
     "https://azorafly.com/series/my-body-has-been-possessed-by-someone/chapter-106": {
       "name": "106"
     },
