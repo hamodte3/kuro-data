@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "7.0",
+  "rating": "6.9",
   "genres": [
     "عائلي",
-    "كوميدي",
     "رومانسي",
-    "شوجو"
+    "شوجو",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/raised-by-villains/chapter-171": {
+      "name": "171"
+    },
     "https://azorafly.com/series/raised-by-villains/chapter-170": {
       "name": "170"
     },

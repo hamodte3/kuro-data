@@ -1,20 +1,30 @@
 {
   "id": "that-trash-was-me",
   "title": "That Trash Was Me",
-  "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/2f1ffec2-643a-4c73-b6c8-539030612b7d.jpg",
+  "cover_url": "https://storage.azorafly.com/upload/series/featured/3756896d-0197-40a3-99a5-2043c71add77/38553232-3925-4078-89ea-895f4a595c97.jpg",
   "description": "قصة رومانسية فانتازية تدور حول شخص تستيقظ داخل لعبة لتجد نفسها \"قمامة\" القصة. وللبقاء على قيد الحياة، عليها أن تواجه تجارب لا تُحصى، وأن يتغلب على أحداث اللعبة المميتة، وأن تغير مستقبلا مظلمًا.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-10-02",
+  "last_update": "2026-12-18",
   "rating": "9.1",
   "genres": [
-    "رومانسي",
-    "كوميدي",
     "خيال",
-    "نظام"
+    "نظام",
+    "رومانسي",
+    "شوجو",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/that-trash-was-me/chapter-53": {
+      "name": "53"
+    },
+    "https://azorafly.com/series/that-trash-was-me/chapter-52": {
+      "name": "52"
+    },
+    "https://azorafly.com/series/that-trash-was-me/chapter-51": {
+      "name": "51"
+    },
     "https://azorafly.com/series/that-trash-was-me/chapter-50": {
       "name": "50"
     },

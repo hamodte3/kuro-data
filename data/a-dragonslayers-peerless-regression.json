@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.8",
+  "rating": "9.7",
   "genres": [
     "اكشن",
-    "إعادة إحياء",
     "فانتازيا",
-    "فنون قتالية"
+    "فنون قتالية",
+    "إعادة إحياء"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-dragonslayers-peerless-regression/chapter-117": {
+      "name": "117"
+    },
     "https://azorafly.com/series/a-dragonslayers-peerless-regression/chapter-116": {
       "name": "116"
     },

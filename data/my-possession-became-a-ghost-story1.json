@@ -9,15 +9,18 @@
   "rating": "8.8",
   "genres": [
     "خارق للطبيعة",
-    "رعب",
-    "رومانسي",
     "فانتازيا",
+    "رعب",
     "نفسي",
+    "شوجو",
     "كوميدي",
-    "شوجو"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-possession-became-a-ghost-story1/chapter-48": {
+      "name": "48"
+    },
     "https://azorafly.com/series/my-possession-became-a-ghost-story1/chapter-47": {
       "name": "47"
     },

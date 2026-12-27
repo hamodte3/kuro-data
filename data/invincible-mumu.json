@@ -8,17 +8,20 @@
   "last_update": "2026-12-05",
   "rating": "10.0",
   "genres": [
-    "اكشن",
     "موريم",
-    "مغامرات",
-    "كوميدي",
-    "خيال",
-    "دراما",
+    "اكشن",
     "شونين",
-    "فنون قتالية"
+    "مغامرات",
+    "خيال",
+    "فنون قتالية",
+    "دراما",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/invincible-mumu/chapter-12": {
+      "name": "12"
+    },
     "https://azorafly.com/series/invincible-mumu/chapter-11": {
       "name": "11"
     },

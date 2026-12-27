@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.4",
+  "rating": "9.5",
   "genres": [
     "غموض",
-    "شوجو",
-    "رومانسي"
+    "رومانسي",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-ghost-duchess/chapter-47": {
+      "name": "47"
+    },
     "https://azorafly.com/series/the-ghost-duchess/chapter-46": {
       "name": "46"
     },
