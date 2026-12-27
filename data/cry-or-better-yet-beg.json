@@ -6,17 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "6.2",
+  "rating": "6.1",
   "genres": [
-    "شوجو",
-    "تاريخي",
     "مأساة",
     "خيال",
+    "تاريخي",
     "رومانسي",
-    "دراما"
+    "دراما",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/cry-or-better-yet-beg/chapter-95": {
+      "name": "95"
+    },
     "https://azorafly.com/series/cry-or-better-yet-beg/chapter-94": {
       "name": "94"
     },

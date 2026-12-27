@@ -6,13 +6,16 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-21",
-  "rating": "10.0",
+  "rating": "9.5",
   "genres": [
     "اكشن",
     "شونين"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/ceo/chapter-2": {
+      "name": "2"
+    },
     "https://azorafly.com/series/ceo/chapter-1": {
       "name": "1"
     }

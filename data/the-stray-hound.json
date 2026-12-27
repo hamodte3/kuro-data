@@ -9,11 +9,14 @@
   "rating": "9.6",
   "genres": [
     "اكشن",
-    "انتقام",
-    "شونين"
+    "شونين",
+    "انتقام"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-stray-hound/chapter-11": {
+      "name": "11"
+    },
     "https://azorafly.com/series/the-stray-hound/chapter-10": {
       "name": "10"
     },
