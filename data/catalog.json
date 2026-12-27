@@ -1,57 +1,5 @@
 [
   {
-    "id": "sss-class-suicide-hunter",
-    "title": "SSS-Class Suicide Hunter",
-    "url": "https://azorafly.com/series/sss-class-suicide-hunter",
-    "cover_url": "https://storage.azorafly.com/2020/03/cover.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.9",
-    "total_chapters": 162,
-    "genres": [
-      "اكشن",
-      "اسبوعي",
-      "سحر",
-      "إعادة إحياء",
-      "إثارة"
-    ]
-  },
-  {
-    "id": "an-extra-who-wants-to-escape-the-obsessive-male-lead",
-    "title": "An Extra Who Wants To Escape The Obsessive Male Lead",
-    "url": "https://azorafly.com/series/an-extra-who-wants-to-escape-the-obsessive-male-lead",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/5c403432-75b2-443e-99ca-1c382246b1bb.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "6.6",
-    "total_chapters": 59,
-    "genres": [
-      "سحر",
-      "رومانسي",
-      "خيال",
-      "تاريخي",
-      "شوجو",
-      "دراما",
-      "كوميدي"
-    ]
-  },
-  {
-    "id": "youngest-on-top",
-    "title": "Youngest on Top",
-    "url": "https://azorafly.com/series/youngest-on-top",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/4e0a8905-ec27-49f2-ac6d-e94203fba96a.jpg",
-    "type": "مانهوا",
-    "total_chapters": 1,
-    "genres": [
-      "رومانسي",
-      "خيال",
-      "شوجو",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "9.6"
-  },
-  {
     "id": "starting-the-villainess-life-with-0-gold",
     "title": "Starting The Villainess Life With 0 Gold",
     "url": "https://azorafly.com/series/starting-the-villainess-life-with-0-gold",
@@ -1564,8 +1512,8 @@
     "genres": [
       "خيال",
       "شوجو",
-      "رومانسي",
-      "كوميدي"
+      "كوميدي",
+      "رومانسي"
     ]
   },
   {
@@ -1593,7 +1541,7 @@
       "دراما"
     ],
     "status": "مستمر",
-    "rating": "9.7"
+    "rating": "9.8"
   },
   {
     "id": "i-will-try-to-raise-the-villain-properly",
@@ -1608,8 +1556,8 @@
       "عائلى",
       "رعاية اطفال",
       "خيال",
-      "رومانسي",
-      "كوميدي"
+      "كوميدي",
+      "رومانسي"
     ]
   },
   {
@@ -1635,7 +1583,7 @@
     "cover_url": "https://storage.azorafly.com/2025/08/resource-4.webp",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.5",
+    "rating": "9.4",
     "total_chapters": 91,
     "genres": [
       "تناسخ",
@@ -1664,9 +1612,9 @@
       "غموض",
       "تاريخي",
       "شوجو",
+      "كوميدي",
       "رومانسي",
       "دراما",
-      "كوميدي",
       "إثارة"
     ]
   },
@@ -1682,8 +1630,8 @@
       "اطفال",
       "كوميدي",
       "شوجو",
-      "دراما",
-      "رومانسي"
+      "رومانسي",
+      "دراما"
     ],
     "status": "مستمر",
     "rating": "9.8"
@@ -1720,8 +1668,8 @@
       "بدون تجسيد",
       "خيال",
       "شوجو",
-      "دراما",
-      "رومانسي"
+      "رومانسي",
+      "دراما"
     ]
   },
   {
@@ -1758,7 +1706,7 @@
     "type": "مانهوا",
     "status": "مستمر",
     "rating": "9.0",
-    "total_chapters": 37,
+    "total_chapters": 39,
     "genres": [
       "فانتازيا",
       "غموض",
@@ -1766,6 +1714,107 @@
       "رومانسي",
       "كوميدي"
     ]
+  },
+  {
+    "id": "a-ghostly-song",
+    "title": "A Ghostly Song",
+    "url": "https://azorafly.com/series/a-ghostly-song",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/795a4dcb-d26d-4359-94cf-ec3ed28285d6.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.7",
+    "total_chapters": 80,
+    "genres": [
+      "خيال اكشن",
+      "رعب",
+      "نفسي",
+      "تشويق",
+      "شوجو"
+    ]
+  },
+  {
+    "id": "the-baddest-villainess-is-back1",
+    "title": "The Baddest Villainess Is Back",
+    "url": "https://azorafly.com/series/the-baddest-villainess-is-back1",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/9bb08439-6f20-419b-a5cd-ad5c317590f9.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.1",
+    "total_chapters": 37,
+    "genres": [
+      "رومانسى",
+      "شوجو",
+      "دراما"
+    ]
+  },
+  {
+    "id": "how-to-survive-the-horror-novel-i-wrote",
+    "title": "How to Survive the Horror Novel I Wrote",
+    "url": "https://azorafly.com/series/how-to-survive-the-horror-novel-i-wrote",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/7c15149a-b437-4aaa-b6dd-47d76ad93994.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.9",
+    "total_chapters": 20,
+    "genres": [
+      "خيالي",
+      "رومانسى",
+      "رعب",
+      "شوجو",
+      "درما"
+    ]
+  },
+  {
+    "id": "sss-class-suicide-hunter",
+    "title": "SSS-Class Suicide Hunter",
+    "url": "https://azorafly.com/series/sss-class-suicide-hunter",
+    "cover_url": "https://storage.azorafly.com/2020/03/cover.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.9",
+    "total_chapters": 162,
+    "genres": [
+      "اكشن",
+      "اسبوعي",
+      "سحر",
+      "إعادة إحياء",
+      "إثارة"
+    ]
+  },
+  {
+    "id": "an-extra-who-wants-to-escape-the-obsessive-male-lead",
+    "title": "An Extra Who Wants To Escape The Obsessive Male Lead",
+    "url": "https://azorafly.com/series/an-extra-who-wants-to-escape-the-obsessive-male-lead",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/5c403432-75b2-443e-99ca-1c382246b1bb.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "6.6",
+    "total_chapters": 59,
+    "genres": [
+      "سحر",
+      "رومانسي",
+      "خيال",
+      "تاريخي",
+      "شوجو",
+      "دراما",
+      "كوميدي"
+    ]
+  },
+  {
+    "id": "youngest-on-top",
+    "title": "Youngest on Top",
+    "url": "https://azorafly.com/series/youngest-on-top",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/4e0a8905-ec27-49f2-ac6d-e94203fba96a.jpg",
+    "type": "مانهوا",
+    "total_chapters": 1,
+    "genres": [
+      "رومانسي",
+      "خيال",
+      "شوجو",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.6"
   },
   {
     "id": "star-coin",
@@ -2584,23 +2633,6 @@
     ]
   },
   {
-    "id": "a-ghostly-song",
-    "title": "A Ghostly Song",
-    "url": "https://azorafly.com/series/a-ghostly-song",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/795a4dcb-d26d-4359-94cf-ec3ed28285d6.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.7",
-    "total_chapters": 79,
-    "genres": [
-      "اكشن",
-      "رعب",
-      "نفسي",
-      "شوجو",
-      "تشويق"
-    ]
-  },
-  {
     "id": "now-it's-your-turn-to-regret",
     "title": "Now It’s Your Turn To Regret",
     "url": "https://azorafly.com/series/now-it's-your-turn-to-regret",
@@ -3232,23 +3264,6 @@
       "خيالي",
       "انتقام",
       "رومانسى"
-    ]
-  },
-  {
-    "id": "how-to-survive-the-horror-novel-i-wrote",
-    "title": "How to Survive the Horror Novel I Wrote",
-    "url": "https://azorafly.com/series/how-to-survive-the-horror-novel-i-wrote",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/7c15149a-b437-4aaa-b6dd-47d76ad93994.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "8.7",
-    "total_chapters": 19,
-    "genres": [
-      "خيالي",
-      "رعب",
-      "رومانسى",
-      "شوجو",
-      "درما"
     ]
   },
   {
@@ -4589,21 +4604,6 @@
     "genres": [
       "خيالي",
       "رومانسي",
-      "شوجو",
-      "دراما"
-    ]
-  },
-  {
-    "id": "the-baddest-villainess-is-back1",
-    "title": "The Baddest Villainess Is Back",
-    "url": "https://azorafly.com/series/the-baddest-villainess-is-back1",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/oGmL0DQZ16QInTPaeDKwFEK9ryegoy88/9bb08439-6f20-419b-a5cd-ad5c317590f9.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.1",
-    "total_chapters": 36,
-    "genres": [
-      "رومانسى",
       "شوجو",
       "دراما"
     ]
