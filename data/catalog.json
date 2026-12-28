@@ -1,37 +1,5 @@
 [
   {
-    "id": "the-dawn-that-twists-your-neck",
-    "title": "The Dawn That Twists Your Neck",
-    "url": "https://azorafly.com/series/the-dawn-that-twists-your-neck",
-    "cover_url": "https://storage.azorafly.com/2025/11/resource-1.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.6",
-    "total_chapters": 78,
-    "genres": [
-      "خيالي",
-      "تاريخي",
-      "انتقام",
-      "شوجو",
-      "دراما"
-    ]
-  },
-  {
-    "id": "the-villains-match-is-too-perfect",
-    "title": "The Villain's Match Is Too Perfect",
-    "url": "https://azorafly.com/series/the-villains-match-is-too-perfect",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/ae851737-6e66-47b9-8f9d-061c4ad9d147.jpg",
-    "type": "مانهوا",
-    "status": "مكتمل",
-    "rating": "9.1",
-    "total_chapters": 155,
-    "genres": [
-      "شوجو",
-      "سحر",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "the-baby-dragon-wants-to-live-alone-with-the-princess",
     "title": "The Baby Dragon Wants to Live Alone with the Princess",
     "url": "https://azorafly.com/series/the-baby-dragon-wants-to-live-alone-with-the-princess",
@@ -1528,7 +1496,7 @@
     "cover_url": "https://storage.azorafly.com/2024/04/DM_20250410223923_001.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "4.7",
+    "rating": "4.6",
     "total_chapters": 112,
     "genres": [
       "خيال",
@@ -1647,7 +1615,7 @@
     "cover_url": "https://storage.azorafly.com/2022/08/SmartSelect_20251124_171823-scaled.jpg",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "8.9",
+    "rating": "9.0",
     "total_chapters": 139,
     "genres": [
       "مانهوا",
@@ -1720,6 +1688,81 @@
       "رومانسي",
       "دراما",
       "شوجو"
+    ]
+  },
+  {
+    "id": "i-will-become-the-ex-wife-of-the-beast1",
+    "title": "I Will Become the Ex-Wife of the Beast",
+    "url": "https://azorafly.com/series/i-will-become-the-ex-wife-of-the-beast1",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/7b5f3d0d-6c72-4163-a526-65afd4c500cb.jpg",
+    "type": "رواية",
+    "total_chapters": 13,
+    "genres": [
+      "عائلي",
+      "هوس",
+      "رعاية أطفال",
+      "سوء فهم",
+      "تجسيد",
+      "خيال",
+      "تاريخي",
+      "رومانسي",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "9.5"
+  },
+  {
+    "id": "the-little-daughter-in-law-is-doing-everything",
+    "title": "The Little Daughter-In-Law Is Doing Everything!",
+    "url": "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/25b68e4b-f274-4495-8497-9133c4427504.jpg",
+    "type": "رواية",
+    "total_chapters": 19,
+    "genres": [
+      "عائلي",
+      "مغامرات",
+      "رعاية أطفال",
+      "بدون تجسيد",
+      "عودة بالزمن",
+      "سحر",
+      "تاريخي",
+      "رومانسي",
+      "دراما",
+      "كوميدي"
+    ],
+    "status": "مستمر",
+    "rating": "10.0"
+  },
+  {
+    "id": "the-dawn-that-twists-your-neck",
+    "title": "The Dawn That Twists Your Neck",
+    "url": "https://azorafly.com/series/the-dawn-that-twists-your-neck",
+    "cover_url": "https://storage.azorafly.com/2025/11/resource-1.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.6",
+    "total_chapters": 78,
+    "genres": [
+      "خيالي",
+      "تاريخي",
+      "انتقام",
+      "شوجو",
+      "دراما"
+    ]
+  },
+  {
+    "id": "the-villains-match-is-too-perfect",
+    "title": "The Villain's Match Is Too Perfect",
+    "url": "https://azorafly.com/series/the-villains-match-is-too-perfect",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/ae851737-6e66-47b9-8f9d-061c4ad9d147.jpg",
+    "type": "مانهوا",
+    "status": "مكتمل",
+    "rating": "9.1",
+    "total_chapters": 155,
+    "genres": [
+      "شوجو",
+      "سحر",
+      "رومانسي"
     ]
   },
   {
@@ -6292,27 +6335,6 @@
     ]
   },
   {
-    "id": "i-will-become-the-ex-wife-of-the-beast1",
-    "title": "I Will Become the Ex-Wife of the Beast",
-    "url": "https://azorafly.com/series/i-will-become-the-ex-wife-of-the-beast1",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/7b5f3d0d-6c72-4163-a526-65afd4c500cb.jpg",
-    "type": "رواية",
-    "total_chapters": 10,
-    "genres": [
-      "هوس",
-      "عائلي",
-      "سوء فهم",
-      "تاريخي",
-      "رعاية أطفال",
-      "كوميدي",
-      "خيال",
-      "رومانسي",
-      "تجسيد"
-    ],
-    "status": "مستمر",
-    "rating": "9.5"
-  },
-  {
     "id": "the-snow-leopard-baby-of-the-black-leopard-family",
     "title": "The Snow Leopard Baby of the Black Leopard Family",
     "url": "https://azorafly.com/series/the-snow-leopard-baby-of-the-black-leopard-family",
@@ -9237,28 +9259,6 @@
       "رومانسى",
       "دراما"
     ]
-  },
-  {
-    "id": "the-little-daughter-in-law-is-doing-everything",
-    "title": "The Little Daughter-In-Law Is Doing Everything!",
-    "url": "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/25b68e4b-f274-4495-8497-9133c4427504.jpg",
-    "type": "رواية",
-    "total_chapters": 0,
-    "genres": [
-      "عائلي",
-      "رومانسي",
-      "تاريخي",
-      "دراما",
-      "كوميدي",
-      "رعاية أطفال",
-      "سحر",
-      "عودة بالزمن",
-      "مغامرات",
-      "بدون تجسيد"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
   },
   {
     "id": "the-villainess-directs-a-rofan",
