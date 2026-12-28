@@ -6,23 +6,35 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-12-24",
-  "rating": "8.7",
+  "rating": "8.8",
   "genres": [
     "حيوانات",
     "قوى خارقه",
-    "أصدقاء طفولة",
-    "من أصدقاء لأحباء",
-    "رواية",
     "عائلي",
+    "أصدقاء طفولة",
+    "رواية",
     "هوس",
-    "رومانسي",
-    "كوميدي",
+    "من أصدقاء لأحباء",
+    "رعاية أطفال",
     "بدون تجسيد",
     "خيال",
-    "رعاية أطفال"
+    "رومانسي",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-thought-you-were-only-a-cat/chapter-10": {
+      "name": "10"
+    },
+    "https://azorafly.com/series/i-thought-you-were-only-a-cat/chapter-9": {
+      "name": "9"
+    },
+    "https://azorafly.com/series/i-thought-you-were-only-a-cat/chapter-8": {
+      "name": "8"
+    },
+    "https://azorafly.com/series/i-thought-you-were-only-a-cat/chapter-7": {
+      "name": "7"
+    },
     "https://azorafly.com/series/i-thought-you-were-only-a-cat/chapter-6": {
       "name": "6"
     },

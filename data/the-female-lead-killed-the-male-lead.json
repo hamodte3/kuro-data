@@ -9,14 +9,36 @@
   "rating": "9.0",
   "genres": [
     "رواية",
-    "رومانسي",
+    "علاقة تعاقدية",
     "خيال",
-    "تجسيد",
-    "كوميدي",
-    "دراما",
     "عودة بالزمن",
-    "علاقة تعاقدية"
+    "رومانسي",
+    "دراما",
+    "كوميدي",
+    "تجسيد"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-7": {
+      "name": "7"
+    },
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-6": {
+      "name": "6"
+    },
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/the-female-lead-killed-the-male-lead/chapter-1": {
+      "name": "1"
+    }
+  }
 }

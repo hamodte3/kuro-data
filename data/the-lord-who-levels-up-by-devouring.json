@@ -9,11 +9,14 @@
   "rating": "9.0",
   "genres": [
     "اكشن",
-    "فنتازيا",
-    "مغامرات"
+    "مغامرات",
+    "فنتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-lord-who-levels-up-by-devouring/chapter-38": {
+      "name": "38"
+    },
     "https://azorafly.com/series/the-lord-who-levels-up-by-devouring/chapter-37": {
       "name": "37"
     },

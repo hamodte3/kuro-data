@@ -6,13 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.2",
+  "rating": "9.0",
   "genres": [
     "اكشن",
     "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/goblin-corporation/chapter-27": {
+      "name": "27"
+    },
+    "https://azorafly.com/series/goblin-corporation/chapter-26": {
+      "name": "26"
+    },
     "https://azorafly.com/series/goblin-corporation/chapter-25": {
       "name": "25"
     },
