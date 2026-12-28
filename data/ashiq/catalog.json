@@ -1393,17 +1393,6 @@
     "status": "مستمر"
   },
   {
-    "id": "detective-conan",
-    "title": "Detective Conan",
-    "url": "https://3asq.online/manga/detective-conan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/71Yjir9Xf4L._AC_UF10001000_QL80_-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.3",
-    "total_chapters": 4,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "anne-shirley",
     "title": "Anne Shirley",
     "url": "https://3asq.online/manga/anne-shirley",
@@ -1517,7 +1506,7 @@
     "id": "orb-on-the-movements-of-the-earth",
     "title": "Orb: On the Movements of the Earth",
     "url": "https://3asq.online/manga/orb-on-the-movements-of-the-earth",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/orb-cover-arabic-scaled.jpg",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/02/orb-cover-arabic-175x238.jpg",
     "type": "مانغا",
     "rating": "4.5",
     "total_chapters": 13,
@@ -1881,6 +1870,17 @@
       "غموض"
     ],
     "status": "مكتمل"
+  },
+  {
+    "id": "detective-conan",
+    "title": "Detective Conan",
+    "url": "https://3asq.online/manga/detective-conan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/08/09853633-480x691.jpeg.webp",
+    "type": "مانغا",
+    "rating": "4.3",
+    "total_chapters": 12,
+    "genres": [],
+    "status": "مستمر"
   },
   {
     "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",
