@@ -10,18 +10,21 @@
   "genres": [
     "ايسكاي",
     "الحياة اليومية",
-    "غموض",
-    "سحر",
-    "رومانسي",
+    "دراما",
     "شوجو",
     "مغامرات",
+    "غموض",
+    "سحر",
     "تاريخي",
+    "إثارة",
     "خيال",
-    "دراما",
-    "إثارة"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-baby-raising-a-devil/chapter-68": {
+      "name": "68"
+    },
     "https://azorafly.com/series/the-baby-raising-a-devil/chapter-67": {
       "name": "67"
     },
