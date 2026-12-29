@@ -6,7 +6,7 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-22",
-  "rating": "9.5",
+  "rating": "9.4",
   "genres": [
     "اكشن",
     "بطل مجنون",
@@ -16,6 +16,9 @@
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/myst-might-mayhem/chapter-131": {
+      "name": "131"
+    },
     "https://azorafly.com/series/myst-might-mayhem/chapter-130": {
       "name": "130"
     },

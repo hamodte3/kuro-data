@@ -9,16 +9,19 @@
   "rating": "10.0",
   "genres": [
     "رواية",
-    "خيال",
     "عودة بالزمن",
     "كائنات غير بشرية",
-    "رومانسي",
-    "دراما",
     "كوميدي",
-    "تجسيد"
+    "تجسيد",
+    "خيال",
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-imperial-maiden1/chapter-9": {
+      "name": "9"
+    },
     "https://azorafly.com/series/the-imperial-maiden1/chapter-8": {
       "name": "8"
     },

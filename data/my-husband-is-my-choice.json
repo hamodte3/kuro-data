@@ -9,11 +9,14 @@
   "rating": "9.0",
   "genres": [
     "فنتازيا",
-    "دراما",
-    "رومانسي"
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-husband-is-my-choice/chapter-51": {
+      "name": "51"
+    },
     "https://azorafly.com/series/my-husband-is-my-choice/chapter-50": {
       "name": "50"
     },

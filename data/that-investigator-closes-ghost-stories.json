@@ -9,14 +9,20 @@
   "rating": "10.0",
   "genres": [
     "خارق للطبيعة",
-    "دراما",
     "غموض",
     "رعب",
     "أكشن",
-    "خيال"
+    "خيال",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/that-investigator-closes-ghost-stories/chapter-7": {
+      "name": "7"
+    },
+    "https://azorafly.com/series/that-investigator-closes-ghost-stories/chapter-6": {
+      "name": "6"
+    },
     "https://azorafly.com/series/that-investigator-closes-ghost-stories/chapter-5": {
       "name": "5"
     },

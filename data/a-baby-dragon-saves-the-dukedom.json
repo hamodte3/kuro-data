@@ -9,12 +9,15 @@
   "rating": "9.8",
   "genres": [
     "خيال",
-    "دراما",
     "شوجو",
-    "رومانسي"
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-baby-dragon-saves-the-dukedom/chapter-47": {
+      "name": "47"
+    },
     "https://azorafly.com/series/a-baby-dragon-saves-the-dukedom/chapter-46": {
       "name": "46"
     },
