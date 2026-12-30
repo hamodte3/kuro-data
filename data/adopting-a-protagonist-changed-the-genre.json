@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.8",
+  "rating": "9.9",
   "genres": [
     "خيالي",
     "رعاية اطفال",
-    "رومانسي",
-    "شوجو"
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/adopting-a-protagonist-changed-the-genre/chapter-44": {
+      "name": "44"
+    },
     "https://azorafly.com/series/adopting-a-protagonist-changed-the-genre/chapter-43": {
       "name": "43"
     },

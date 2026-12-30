@@ -5,13 +5,42 @@
   "description": "«لماذا لا أساوي سوى 200 قطعة ذهبية فقط؟! أيها الشحاذون المفلسون!»بعد أن عاشت وفق سمعتها سيئة الصيت كشريرة، تجد «فيلاكسينا» نفسها واقفة في سوقٍ للعبيد بين ليلة وضحاها.ويُعلن سيد الشمال الذي اشتراها أن غايتها الوحيدة هي الزواج منه.وإذ تظن أن حياتها قد انتهت بالفعل، تقرر أن تُشعل الجحيم وتُثير الفوضى كما يحلو لها، إلّا أن...«أنتِ السيدة التي كنا نتوق لخدمتها تمامًا، يا مولاتي!»هناك خطبٌ غريب للغاية في ردة فعل سكان الشمال هؤلاء!",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-12-12",
-  "rating": "9.5",
+  "last_update": "2026-12-19",
+  "rating": "9.0",
   "genres": [
-    "دراما",
+    "رومانسى",
+    "شوجو",
     "فنتازيا",
-    "رومانسى"
+    "دراما"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-9": {
+      "name": "9"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-8": {
+      "name": "8"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-7": {
+      "name": "7"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-6": {
+      "name": "6"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/thank-you-for-purchasing-the-villainess/chapter-1": {
+      "name": "1"
+    }
+  }
 }

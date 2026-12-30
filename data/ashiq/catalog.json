@@ -1,27 +1,5 @@
 [
   {
-    "id": "gintama",
-    "title": "Gintama",
-    "url": "https://3asq.online/manga/gintama",
-    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/cover76-175x238.png",
-    "type": "مانغا",
-    "rating": "4.0",
-    "total_chapters": 3,
-    "genres": [
-      "أكشن",
-      "جوائز",
-      "خيال علمي",
-      "دراما",
-      "ساموراي",
-      "شونين",
-      "فضائيِّين",
-      "قوى خارقة",
-      "كوميديا",
-      "مغامرة"
-    ],
-    "status": "مكتمل"
-  },
-  {
     "id": "asura-verdict",
     "title": "Asura Verdict",
     "url": "https://3asq.online/manga/asura-verdict",
@@ -1537,7 +1515,7 @@
     "id": "nippon-sangoku-2",
     "title": "Nippon Sangoku",
     "url": "https://3asq.online/manga/nippon-sangoku-2",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/1-480x691.jpg.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/1-525x714.jpg.webp",
     "type": "مانغا",
     "rating": "5.0",
     "total_chapters": 51,
@@ -1812,7 +1790,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2025/07/%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%B3%D9%851118_20261220183545-480x691.png.webp",
     "type": "مانغا",
     "rating": "4.3",
-    "total_chapters": 387,
+    "total_chapters": 388,
     "genres": [
       "أكشن",
       "دراما",
@@ -1879,6 +1857,42 @@
       "سينين",
       "غموض",
       "مأساة"
+    ],
+    "status": "مكتمل"
+  },
+  {
+    "id": "almark",
+    "title": "Almark",
+    "url": "https://3asq.online/manga/almark",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/12/5-480x691.jpg.webp",
+    "type": "مانغا",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": [
+      "خيال",
+      "سحر"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "gintama",
+    "title": "Gintama",
+    "url": "https://3asq.online/manga/gintama",
+    "cover_url": "https://3asq.online/wp-content/uploads/2025/09/cover76-175x238.png",
+    "type": "مانغا",
+    "rating": "4.0",
+    "total_chapters": 3,
+    "genres": [
+      "أكشن",
+      "جوائز",
+      "خيال علمي",
+      "دراما",
+      "ساموراي",
+      "شونين",
+      "فضائيِّين",
+      "قوى خارقة",
+      "كوميديا",
+      "مغامرة"
     ],
     "status": "مكتمل"
   },

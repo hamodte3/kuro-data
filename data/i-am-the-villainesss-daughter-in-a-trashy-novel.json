@@ -10,12 +10,15 @@
   "genres": [
     "خيالي",
     "عائلي",
-    "كوميدي",
     "رومانسى",
-    "شوجو"
+    "شوجو",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-am-the-villainesss-daughter-in-a-trashy-novel/chapter-27": {
+      "name": "27"
+    },
     "https://azorafly.com/series/i-am-the-villainesss-daughter-in-a-trashy-novel/chapter-26": {
       "name": "26"
     },

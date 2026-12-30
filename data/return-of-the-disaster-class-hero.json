@@ -11,13 +11,22 @@
     "اسبوعي",
     "اكشن",
     "شونين",
-    "خيال",
     "مميز",
     "مغامرات",
-    "فنون قتالية"
+    "فنون قتالية",
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/return-of-the-disaster-class-hero/chapter-203": {
+      "name": "203"
+    },
+    "https://azorafly.com/series/return-of-the-disaster-class-hero/chapter-202": {
+      "name": "202"
+    },
+    "https://azorafly.com/series/return-of-the-disaster-class-hero/chapter-201": {
+      "name": "201"
+    },
     "https://azorafly.com/series/return-of-the-disaster-class-hero/chapter-200": {
       "name": "200"
     },
