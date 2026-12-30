@@ -9,12 +9,15 @@
   "rating": "9.1",
   "genres": [
     "خيالي",
-    "شوجو",
     "دراما",
+    "شوجو",
     "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-terminally-ill-miss-goes-undercover-in-the-villains-household/chapter-63": {
+      "name": "63"
+    },
     "https://azorafly.com/series/the-terminally-ill-miss-goes-undercover-in-the-villains-household/chapter-62": {
       "name": "62"
     },

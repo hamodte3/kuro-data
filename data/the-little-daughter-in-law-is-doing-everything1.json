@@ -9,13 +9,19 @@
   "rating": "9.6",
   "genres": [
     "دراما",
-    "كوميديا",
-    "فانتازيا",
     "شوجو",
-    "مغامرة"
+    "فانتازيا",
+    "مغامرة",
+    "كوميديا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1/chapter-24": {
+      "name": "24"
+    },
+    "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1/chapter-23": {
+      "name": "23"
+    },
     "https://azorafly.com/series/the-little-daughter-in-law-is-doing-everything1/chapter-22": {
       "name": "22"
     },

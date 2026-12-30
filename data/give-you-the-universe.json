@@ -6,11 +6,24 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-29",
-  "rating": "10.0",
+  "rating": "8.8",
   "genres": [
     "دراما",
     "شوجو"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/give-you-the-universe/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/give-you-the-universe/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/give-you-the-universe/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/give-you-the-universe/chapter-1": {
+      "name": "1"
+    }
+  }
 }
