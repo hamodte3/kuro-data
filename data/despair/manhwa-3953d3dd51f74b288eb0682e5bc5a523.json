@@ -1,0 +1,843 @@
+{
+  "id": "manhwa-3953d3dd51f74b288eb0682e5bc5a523",
+  "title": "هذه المرة، سأتجنب هذا الزواج: كيف أنفصل عنك يا من لا تعرف الحب؟",
+  "cover_url": "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/business/teams/2509988d-0e18-4e7f-9630-8717cbb1165c/work-proposal-1797985791831.jpg?v=mxzebgh8",
+  "description": "تزوجت ليلي من الملك أمبر بارد القلب، لكنها قتلت على يد امرأة تدعي أنها عشيقته. ومع ذلك، أدركت فجأة أن الوقت قد عاد إلى ما قبل لقائهما. وفوق كل ذلك، فهي تتمتع بقوة غريبة لإيقاف الزمن لمدة ثلاث ثوانٍ. تكافح ليلي لاستخدام قدرتها لتجنب الزواج من أمبر. ولكن عندما التقيا مرة أخرى، ابتسم لها بلطف. هل تستطيع ليلي فعلاً القيام بشيء جديد في هذه الفرصة الثانية في الحياة ؟",
+  "type": "مانهوا",
+  "status": "مستمر",
+  "last_update": "2026-12-27",
+  "rating": "10.0",
+  "favorites": "",
+  "genres": [
+    "دراما",
+    "رومانسي",
+    "خيال"
+  ],
+  "is_novel": false,
+  "chapters": {
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-1-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "1",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 1",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch1/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-2-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "2",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 2",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch2/page15.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-3-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "3",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 3",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch3/page12.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-4-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "4",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 4",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch4/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-5-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "5",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 5",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch5/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-6-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "6",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 6",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch6/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-7-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "7",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 7",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch7/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-8-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "8",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 8",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch8/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-9-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "9",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 9",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch9/page8.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-10-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "10",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 10",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch10/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-11-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "11",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 11",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch11/page8.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-12-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "12",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 12",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch12/page8.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-13-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "13",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 13",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch13/page8.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-14-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "14",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 14",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch14/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-15-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "15",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 15",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch15/page8.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-16-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "16",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 16",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch16/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-17-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "17",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 17",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch17/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-18-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "18",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 18",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch18/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-19-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "19",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 19",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch19/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-20-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "20",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 20",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch20/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-21-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "21",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 21",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch21/page9.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-22-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "22",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 22",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch22/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-23-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "23",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 23",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch23/page17.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-24-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "24",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 24",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch24/page16.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-25-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "25",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 25",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch25/page18.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-26-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "26",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 26",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch26/page10.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-27-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "27",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 27",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch27/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-28-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "28",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 28",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch28/page11.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-29-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "29",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 29",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch29/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-30-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "30",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 30",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch30/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-31-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "31",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 31",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch31/page18.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-32-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "32",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 32",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch32/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-33-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "33",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 33",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page18.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch33/page19.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-34-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "34",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 34",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch34/page18.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-35-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "35",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 35",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page18.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page19.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page20.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page21.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page22.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page23.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page24.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page25.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page26.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page27.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch35/page28.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-36-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "36",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 36",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page18.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page19.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page20.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page21.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page22.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page23.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page24.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch36/page25.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-37-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "37",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 37",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch37/page10.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-38-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "38",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 38",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch38/page15.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-39-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "39",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 39",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch39/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-40-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "40",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 40",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch40/page14.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-41-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "41",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 41",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch41/page16.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-42-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "42",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 42",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch42/page13.webp"
+      ]
+    },
+    "manhwa-3953d3dd51f74b288eb0682e5bc5a523-ch-43-t-2509988d-0e18-4e7f-9630-8717cbb1165c": {
+      "name": "43",
+      "title": "This Time, I Will Avoid This Marriage - A Method to Part Ways With You, Who Lacks Love - 43",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/manhwa-3953d3dd51f74b288eb0682e5bc5a523/team-2509988d-0e18-4e7f-9630-8717cbb1165c/ch43/page13.webp"
+      ]
+    }
+  }
+}

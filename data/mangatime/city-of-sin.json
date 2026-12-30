@@ -1,135 +1,231 @@
 {
   "id": "city-of-sin",
   "title": "City Of Sin",
-  "cover_url": "https://mangatime.org/uploads/series/697df8370c5d340ac154ce38/cover.jpg",
-  "description": "📖 مانجا تايم – City of Sin وُلد من دمّ شيطانٍ وإلف، فتى يطارد قمّةً لا يرى لها نهاية. ⚔️ بهوسٍ لا ينكسر يشقّ طريقه عبر حممٍ ملتهبة، يحطّم عوالم الجليد، ويعبر صحارى قاحلة… كل ذلك ليهزم الظلّ الشاهق الذي يسبقه. 🌋❄️🏜️ وفي يومٍ يغرس سيفه في الأرض وينصت للصمت، يدرك شيئًا واحدًا: لم يبقَ خصم آخر—القمة التي طاردها أصبحت تحت قدميه. 🔥✨",
-  "type": "مانهوا",
+  "cover_url": "https://mangatime.org/uploads/series/697df8370c5d340ac154ce38-392d2c4922a9be05.webp",
+  "description": "«مدينة الخطيئة» (City Of Sin) مانها فانتازيا مظلمة وأكشن ملحمي مقتبسة من إحدى أشهر روايات الفانتازيا الصينية الغربية. بطل القصة ريتشارد آرتشر (Richard Archer) وُلد من دماء مختلطة تجمع بين نبالة البشر وسلالة إلف الظلام الشيطانية، ليجد نفسه منذ نعومة أظفاره في قلب صراعات دموية تحكمها الأطماع العائلية والقوة العسكرية الغاشمة في عالم متعدد الأبعاد.\n\nيمتلك ريتشارد موهبة فذة في رسم ونقش الرونات السحرية النادرة، وهي تقنية قادرة على مضاعفة قوى المحاربين وعتادهم الحربي. يغادر إلى عوالم الجليد والصحاري القاحلة وساحات حروب الأبعاد الشاسعة، مشيدًا فيلقه العسكري الخاص من لا شيء، ومصممًا على قهر كل الإمبراطوريات العظمى وتجاوز الظل الأسطوري لوالده ليصل إلى ذروة السيادة التي لا يجرؤ أحد على منافستها.\n\nالعمل من تأليف الكاتب البارز Misty S (烟雨江南) ورسوم استوديو A-Dian Manhua، وصدرت نسختها المصورة سنة 2019 لتنال شهرة واسعة بفضل عمق نظامها السحري وحروبها التكتيكية المعقدة. تابع فصول «مدينة الخطيئة» (City Of Sin) مترجمة بالكامل بأعلى جودة عبر منصة مانجا تايم (MangaTime).",
+  "type": "مانها",
   "status": "مستمر",
-  "last_update": "2026-09-21",
+  "last_update": "2026-12-15",
   "rating": "2.0",
-  "favorites": "1",
+  "favorites": "4",
   "genres": [
-    "أكشن"
+    "أكشن",
+    "فانتازيا",
+    "سحر",
+    "مغامرة",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
-    "https://mangatime.org/manhwa/city-of-sin/chapter/30": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/53": {
+      "name": "53",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/52": {
+      "name": "52",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/51": {
+      "name": "51",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/50": {
+      "name": "50",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/49": {
+      "name": "49",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/48": {
+      "name": "48",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/47": {
+      "name": "47",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/46": {
+      "name": "46",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/45": {
+      "name": "45",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/44": {
+      "name": "44",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/43": {
+      "name": "43",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/42": {
+      "name": "42",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/41": {
+      "name": "41",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/40": {
+      "name": "40",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/39": {
+      "name": "39",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/38": {
+      "name": "38",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/37": {
+      "name": "37",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/36": {
+      "name": "36",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/35": {
+      "name": "35",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/34": {
+      "name": "34",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/33": {
+      "name": "33",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/32": {
+      "name": "32",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/31": {
+      "name": "31",
+      "images": []
+    },
+    "https://mangatime.org/manhua/city-of-sin/chapter/30": {
       "name": "30",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/29": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/29": {
       "name": "29",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/28": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/28": {
       "name": "28",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/27": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/27": {
       "name": "27",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/26": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/26": {
       "name": "26",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/25": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/25": {
       "name": "25",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/24": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/24": {
       "name": "24",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/23": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/23": {
       "name": "23",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/22": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/22": {
       "name": "22",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/21": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/21": {
       "name": "21",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/20": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/20": {
       "name": "20",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/19": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/19": {
       "name": "19",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/18": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/18": {
       "name": "18",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/17": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/17": {
       "name": "17",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/16": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/16": {
       "name": "16",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/15": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/15": {
       "name": "15",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/14": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/14": {
       "name": "14",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/13": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/13": {
       "name": "13",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/12": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/12": {
       "name": "12",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/11": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/11": {
       "name": "11",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/10": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/10": {
       "name": "10",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/9": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/9": {
       "name": "9",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/8": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/8": {
       "name": "8",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/7": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/7": {
       "name": "7",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/6": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/6": {
       "name": "6",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/5": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/5": {
       "name": "5",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/4": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/4": {
       "name": "4",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/3": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/3": {
       "name": "3",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/2": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/2": {
       "name": "2",
       "images": []
     },
-    "https://mangatime.org/manhwa/city-of-sin/chapter/1": {
+    "https://mangatime.org/manhua/city-of-sin/chapter/1": {
       "name": "1",
       "images": []
     }

@@ -1,12 +1,12 @@
 {
   "id": "wp_38517",
   "title": "Tonikaku Kawaii",
-  "cover_url": "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/cover.jpg",
+  "cover_url": "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/cover.jpg",
   "description": "يوزاكي ناسا يتضمن اسمه الحرف الياباني الذي يعني “ليلة مرصعة بالنجوم” ويرمز إلى “ناسا”. تحاول دائمًا مطابقة اسم شخص غريب ، كأنها تصوب إلى الأعلى ، لكنها تلاحق الفتاة في ليلة ثلجية وتصطدم بسيارة .. الفتاة “تسوكاسا” تنقذه وتنتهز ناسا الفرصة. أعترف لهذه الفتاة الغامضة والحلوة! يوافق تسوكساسا على الخروج معها .. لكن بشرط أن يكونوا متزوجين! بعد سنوات ، فتحت ناسا باب المنزل و …",
   "type": "مانغا",
   "status": "مستمر",
-  "last_update": "2026-09-25",
-  "rating": "0.0",
+  "last_update": "2026-12-29",
+  "rating": "9.3",
   "favorites": "",
   "genres": [
     "شونين",
@@ -6337,6 +6337,81 @@
         "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/wp_ch_38780/018.webp",
         "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/wp_ch_38780/019.webp",
         "https://test.despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/wp_ch_38780/020.webp"
+      ]
+    },
+    "wp_38517-ch-253-t-05481f10-978b-4574-86ac-575371227f06": {
+      "name": "253",
+      "title": "Tonikaku Kawaii - 1",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page18.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch253/page19.webp"
+      ]
+    },
+    "wp_38517-ch-254-t-05481f10-978b-4574-86ac-575371227f06": {
+      "name": "254",
+      "title": "Tonikaku Kawaii - 254",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page18.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch254/page19.webp"
+      ]
+    },
+    "wp_38517-ch-255-t-05481f10-978b-4574-86ac-575371227f06": {
+      "name": "255",
+      "title": "Tonikaku Kawaii - 255",
+      "pages": [
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page1.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page2.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page3.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page4.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page5.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page6.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page7.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page8.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page9.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page10.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page11.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page12.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page13.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page14.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page15.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page16.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page17.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page18.webp",
+        "https://despair-world.com/supabase-api/storage/v1/object/public/manga-content/manga/wp_38517/team-05481f10-978b-4574-86ac-575371227f06/ch255/page19.webp"
       ]
     }
   }
