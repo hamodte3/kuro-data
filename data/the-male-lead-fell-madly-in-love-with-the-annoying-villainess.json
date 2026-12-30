@@ -6,15 +6,31 @@
   "type": "رواية",
   "status": "مستمر",
   "last_update": "2026-10-13",
-  "rating": "10.0",
+  "rating": "9.5",
   "genres": [
     "هوس",
-    "تجسيد",
-    "تاريخي",
-    "خيال",
     "دراما",
-    "رومانسي"
+    "خيال",
+    "تاريخي",
+    "رومانسي",
+    "تجسيد"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/the-male-lead-fell-madly-in-love-with-the-annoying-villainess/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/the-male-lead-fell-madly-in-love-with-the-annoying-villainess/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/the-male-lead-fell-madly-in-love-with-the-annoying-villainess/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/the-male-lead-fell-madly-in-love-with-the-annoying-villainess/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/the-male-lead-fell-madly-in-love-with-the-annoying-villainess/chapter-1": {
+      "name": "1"
+    }
+  }
 }

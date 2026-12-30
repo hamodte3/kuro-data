@@ -5,20 +5,35 @@
   "description": "تلميذ فقير من أكاديمية السحر وعار عائلة بلاك يختار أن يموت على أن يعيش حياة تعيسة. لكن روح جديدة تستولي على جسده فجأة......",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-07-12",
+  "last_update": "2026-12-05",
   "rating": "8.4",
   "genres": [
-    "اسبوعي",
     "ويبتون",
+    "اسبوعي",
+    "اكشن",
     "قوة خارقة",
     "مميز",
     "مغامرات",
-    "إثارة",
-    "أكشن",
-    "وحوش"
+    "وحوش",
+    "إثارة"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-289": {
+      "name": "289"
+    },
+    "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-288": {
+      "name": "288"
+    },
+    "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-287": {
+      "name": "287"
+    },
+    "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-286": {
+      "name": "286"
+    },
+    "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-285": {
+      "name": "285"
+    },
     "https://azorafly.com/series/the-great-mage-returns-after-4000-year-s/chapter-284": {
       "name": "284"
     },

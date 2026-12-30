@@ -9,15 +9,39 @@
   "rating": "10.0",
   "genres": [
     "لعبة",
-    "كوميدي",
-    "بدون تجسيد",
     "نظام",
     "رومانسي",
     "دراما",
-    "خيال"
+    "خيال",
+    "بدون تجسيد",
+    "كوميدي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-96": {
+      "name": "96"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-95": {
+      "name": "95"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-94": {
+      "name": "94"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-93": {
+      "name": "93"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-92": {
+      "name": "92"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-91": {
+      "name": "91"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-90": {
+      "name": "90"
+    },
+    "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-89": {
+      "name": "89"
+    },
     "https://azorafly.com/series/a-monodrama-for-carolyn-august/chapter-88": {
       "name": "88"
     },

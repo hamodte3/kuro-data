@@ -1,11 +1,11 @@
 {
   "id": "a-strange-phenomenon",
   "title": "A strange phenomenon",
-  "cover_url": "https://storage.azorafly.com/public/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/ad0ef1a4-0bd4-4735-8fc1-9054ef22674b.jpg",
+  "cover_url": "https://storage.azorafly.com/upload/series/featured/55ecc86a-e082-44c7-bea8-675703397a95/a47494e2-db22-4b43-b548-c48afcc7fdab.jpg",
   "description": "لكي تنجوا في هذا العالم عليك إتباع القواعد الخاصة بالظواهر الغريبة: الأولى لا تنسَ!؟ الثانية ابحث عن المركز..... القاعدة الثالثة ...",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-05-07",
+  "last_update": "2026-12-01",
   "rating": "10.0",
   "genres": [
     "الحياة المدرسية",
@@ -13,6 +13,15 @@
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/a-strange-phenomenon/chapter-30": {
+      "name": "30"
+    },
+    "https://azorafly.com/series/a-strange-phenomenon/chapter-29": {
+      "name": "29"
+    },
+    "https://azorafly.com/series/a-strange-phenomenon/chapter-28": {
+      "name": "28"
+    },
     "https://azorafly.com/series/a-strange-phenomenon/chapter-27": {
       "name": "27"
     },

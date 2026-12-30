@@ -5,14 +5,30 @@
   "description": "ظننتُ أن علاقتي الأولى ستكون مليئة بالسعادة. لكن اتضح أن حبيبي يكنّ مشاعر لصديقته... شعرتُ بالإحباط، فجربتُ تطبيقًا للمواعدة يعتمد على الذكاء الاصطناعي يُدعى \"المتدخل\". لكنه وصفني بالساذجة؟ هل هذا ذكاء اصطناعي حقًا؟!",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-09-14",
+  "last_update": "2026-12-27",
   "rating": "9.7",
   "genres": [
     "رومانسى",
-    "دراما"
+    "دراما",
+    "شوجو"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-love-advisor/chapter-32": {
+      "name": "32"
+    },
+    "https://azorafly.com/series/my-love-advisor/chapter-31": {
+      "name": "31"
+    },
+    "https://azorafly.com/series/my-love-advisor/chapter-30": {
+      "name": "30"
+    },
+    "https://azorafly.com/series/my-love-advisor/chapter-29": {
+      "name": "29"
+    },
+    "https://azorafly.com/series/my-love-advisor/chapter-28": {
+      "name": "28"
+    },
     "https://azorafly.com/series/my-love-advisor/chapter-27": {
       "name": "27"
     },
