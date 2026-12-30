@@ -6,7 +6,7 @@ import urllib.parse
 from curl_cffi import requests
 
 BASE_URL = "https://mangatime.org"
-API_URL = f"{BASE_URL}/api/trpc"  # ✅ المسار الجديد الصحيح
+API_URL = f"{BASE_URL}/api/trpc"
 DATA_DIR = os.path.join("data", "mangatime")
 CATALOG_FILE = os.path.join(DATA_DIR, "catalog.json")
 GLOBAL_NEW_FILE = os.path.join("data", "new.json")
@@ -96,7 +96,7 @@ def extract_items_list(json_node) -> list:
     if isinstance(json_node, list):
         return json_node
     if isinstance(json_node, dict):
-        for k in ["results", "items", "works", "series", "data", "releases"]:
+        for k in ["chapters", "results", "items", "works", "series", "data", "releases"]:
             if k in json_node and isinstance(json_node[k], list):
                 return json_node[k]
     return []
@@ -180,19 +180,20 @@ def scrape_manga_details_mangatime(session, target):
     chapters_map = {}
     number_regex = re.compile(r"\d+(\.\d+)?")
 
+    series_id = series_data.get("id") or series_data.get("_id") or ""
     direct_chapters = series_data.get("chapters")
     chapters_array = direct_chapters if isinstance(direct_chapters, list) else []
 
-    if not chapters_array:
+    if not chapters_array and series_id:
         page = 1
-        while True:
+        seen_batch_keys = set()
+        while page <= 50:
             chapters_input = {
                 "0": {
                     "json": {
-                        "seriesSlug": slug,
+                        "seriesId": str(series_id),
                         "limit": 100,
-                        "page": page,
-                        "sortBy": "number-desc"
+                        "page": page
                     }
                 }
             }
@@ -200,8 +201,18 @@ def scrape_manga_details_mangatime(session, target):
             batch = extract_items_list(ch_data)
             if not batch:
                 break
-            chapters_array.extend(batch)
-            if len(batch) < 100:
+
+            added_new = 0
+            for ch in batch:
+                if not isinstance(ch, dict):
+                    continue
+                ch_key = ch.get("id") or ch.get("_id") or ch.get("number")
+                if ch_key not in seen_batch_keys:
+                    seen_batch_keys.add(ch_key)
+                    chapters_array.append(ch)
+                    added_new += 1
+
+            if len(batch) < 100 or added_new == 0:
                 break
             page += 1
 
@@ -261,12 +272,10 @@ def sync_mangatime_fast():
     ordered_recent_slugs = []
 
     for page in range(1, MAX_DELTA_PAGES + 1):
-        # 1. أحدث الفصول (مطابق لـ limit=24 في الموقع الجديد)
         input_data = {"0": {"json": {"page": page, "limit": 24}}}
         json_node = fetch_trpc(session, "homepage.getLatestReleases", input_data)
         items = extract_items_list(json_node)
 
-        # 2. احتياطي 1: إجراء search.searchWorks الجديد في الواجهة الرئيسية
         if not items and page == 1:
             works_input = {
                 "0": {
@@ -282,7 +291,6 @@ def sync_mangatime_fast():
             json_node = fetch_trpc(session, "search.searchWorks", works_input)
             items = extract_items_list(json_node)
 
-        # 3. احتياطي 2: search.searchSeries
         if not items:
             input_data_backup = {
                 "0": {
