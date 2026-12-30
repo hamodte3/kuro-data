@@ -11,8 +11,8 @@ DATA_DIR = os.path.join("data", "mangatime")
 CATALOG_FILE = os.path.join(DATA_DIR, "catalog.json")
 GLOBAL_NEW_FILE = os.path.join("data", "new.json")
 
-DETAILS_SYNC_LIMIT = 20
-MAX_DELTA_PAGES = 5
+DETAILS_SYNC_LIMIT = 1000
+MAX_DELTA_PAGES = 1000
 
 os.makedirs(DATA_DIR, exist_ok=True)
 os.makedirs("data", exist_ok=True)
