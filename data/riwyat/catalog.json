@@ -1,9 +1,666 @@
 [
   {
+    "id": "kingm-bline",
+    "title": "سلالة المملكة",
+    "url": "https://cenele.com/cont/kingm-bline",
+    "cover_url": "https://cenele.com/wp-content/uploads/2022/05/Negar__-1-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.5",
+    "total_chapters": 804,
+    "genres": [
+      "أكشن",
+      "استراتجي",
+      "خيال",
+      "دراما",
+      "سنين",
+      "عسكري",
+      "غموض",
+      "فانتازيا",
+      "قوى خارقة",
+      "مأساة",
+      "مصاصي دماء",
+      "مغامرة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "sword-youngest-son",
+    "title": "رواية الإبن الأصغر لسيد السيف",
+    "url": "https://cenele.com/cont/sword-youngest-son",
+    "cover_url": "https://cenele.com/wp-content/uploads/2022/06/IMG_٢٠٢٦١٢١٥_٢٢٢٤١٧-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.0",
+    "genres": [
+      "أكشن",
+      "شونين",
+      "فانتازيا",
+      "فنون قتالية",
+      "كوميديا",
+      "مانهوا",
+      "مظلمة",
+      "مغامرة",
+      "مكتملة",
+      "واب تون"
+    ],
+    "total_chapters": 958
+  },
+  {
+    "id": "genius-martial-artist",
+    "title": "العبقري القتالي الذي يتذكر كل شيء",
+    "url": "https://cenele.com/cont/genius-martial-artist",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/1cb2e815-73c6-44e3-8142-803c30930450-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.5",
+    "total_chapters": 118,
+    "genres": [
+      "أكشن",
+      "تاريخي",
+      "خيال",
+      "دراما",
+      "فنون قتالية",
+      "مانهوا"
+    ]
+  },
+  {
+    "id": "how-to-live-as-a-genius",
+    "title": "كيف تعيش كموسيقي عبقري",
+    "url": "https://cenele.com/cont/how-to-live-as-a-genius",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/93f3044f-5ac6-4bb0-af4e-d3996f47d747-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "6.4",
+    "total_chapters": 118,
+    "genres": [
+      "العصر الحديث",
+      "حياة يومية",
+      "دراما",
+      "شونين",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "my-disciples-have-become-ruffians",
+    "title": "لقد أصبح تلاميذي أوغادا",
+    "url": "https://cenele.com/cont/my-disciples-have-become-ruffians",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/5804a9c4-efaa-4029-8027-bef097010e8b-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "6.8",
+    "total_chapters": 164,
+    "genres": [
+      "أكشن",
+      "حياة يومية",
+      "فانتازيا",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "the-story-of-a-former-idol",
+    "title": "أروي قصة آيدول فاشل سابق أصبح نجما من الصف الأول",
+    "url": "https://cenele.com/cont/the-story-of-a-former-idol",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/4ad3901d-b9ad-4a12-a920-f15107dd7d3c-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "5.4",
+    "total_chapters": 64,
+    "genres": [
+      "العصر الحديث",
+      "دراما",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "youngest-son-of-a-necromancer-family",
+    "title": "أصبحت الابن الأصغر لعائلة مستحضري الأرواح",
+    "url": "https://cenele.com/cont/youngest-son-of-a-necromancer-family",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/c29b448d-a724-44c9-aec0-5c9cb045538e-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "6.7",
+    "total_chapters": 60,
+    "genres": [
+      "أكشن",
+      "سحر",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "the-return-of-the-crazy-demon",
+    "title": "عودة الشيطان المجنون",
+    "url": "https://cenele.com/cont/the-return-of-the-crazy-demon",
+    "cover_url": "https://cenele.com/wp-content/uploads/2022/06/1796170363343-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.8",
+    "total_chapters": 423,
+    "genres": [
+      "أكشن",
+      "بالغ",
+      "دراما",
+      "سنين",
+      "فانتازيا",
+      "فنون قتالية",
+      "قوى خارقة",
+      "كوميديا",
+      "مانهوا",
+      "مكتملة",
+      "نفسي",
+      "واب تون"
+    ]
+  },
+  {
+    "id": "warlock-of-the-magus",
+    "title": "وارلوك عالم الماجوس",
+    "url": "https://cenele.com/cont/warlock-of-the-magus",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/5b2a1b0a-bb58-479d-b852-7acc3b0eccf7-1-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.7",
+    "total_chapters": 178,
+    "genres": [
+      "أكشن",
+      "بالغ",
+      "بطل شرير",
+      "خيال علمي",
+      "سحر",
+      "غموض",
+      "فانتازيا",
+      "مظلمة",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "young-master",
+    "title": "وجهة نظر السيد الشاب",
+    "url": "https://cenele.com/cont/young-master",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/1000035743-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.4",
+    "total_chapters": 72,
+    "genres": [
+      "أكشن",
+      "استراتجي",
+      "بطل شرير",
+      "دراما",
+      "فانتازيا",
+      "مظلمة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "awill-beyond-oblivion",
+    "title": "إرادة تتجاوز النسيان",
+    "url": "https://cenele.com/cont/awill-beyond-oblivion",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/05/b5559f62-5334-4c91-bc45-98458b54ad51-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.9",
+    "total_chapters": 424,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "فانتازيا",
+      "فنون قتالية",
+      "قوى خارقة"
+    ]
+  },
+  {
+    "id": "shadow-novel",
+    "title": "عبد الظل",
+    "url": "https://cenele.com/cont/shadow-novel",
+    "cover_url": "https://cenele.com/wp-content/uploads/2022/06/Picsart_24-03-15_13-42-05-820-scaled-1-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.6",
+    "total_chapters": 3353,
+    "genres": [
+      "أكشن",
+      "رعب",
+      "رومانسية",
+      "غموض",
+      "فانتازيا",
+      "قوى خارقة",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "a-will-eternal",
+    "title": "إرادة أبدية",
+    "url": "https://cenele.com/cont/a-will-eternal",
+    "cover_url": "https://cenele.com/wp-content/uploads/2021/12/file_0000000000188212a92db87e6b4ff29f-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.8",
+    "total_chapters": 159,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "فنون قتالية",
+      "كوميديا",
+      "مانها",
+      "مغامرة",
+      "مكتملة",
+      "واب تون"
+    ]
+  },
+  {
+    "id": "beginning-after-the-end",
+    "title": "البداية بعد النهاية",
+    "url": "https://cenele.com/cont/beginning-after-the-end",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/1797107311298-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.1",
+    "total_chapters": 306,
+    "genres": [
+      "أكشن",
+      "بناء مملكة",
+      "حروب",
+      "خيال",
+      "دراما",
+      "رومانسية",
+      "سحر",
+      "فانتازيا",
+      "قوى خارقة",
+      "مانهوا",
+      "مغامرة",
+      "مكتملة"
+    ]
+  },
+  {
+    "id": "hero-rebuilt-the-kingdo",
+    "title": "كيف أعاد بطل واقعي بناء المملكة",
+    "url": "https://cenele.com/cont/hero-rebuilt-the-kingdo",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/bb8b515f-23ce-4d27-aafa-57fd149b410f-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "6.7",
+    "total_chapters": 119,
+    "genres": [
+      "استراتجي",
+      "بناء مملكة",
+      "حروب",
+      "حريم",
+      "خيال",
+      "دراما",
+      "رومانسية",
+      "سحر",
+      "سنين",
+      "عسكري",
+      "فانتازيا",
+      "كوميديا"
+    ]
+  },
+  {
+    "id": "how-to-survive-as-mage-family",
+    "title": "كيفية البقاء على قيد الحياة كابن ثاني في عائلة السحرة",
+    "url": "https://cenele.com/cont/how-to-survive-as-mage-family",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/5115ca97-b32a-44d1-886a-d1260c6526ef-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.5",
+    "total_chapters": 648,
+    "genres": [
+      "أكشن",
+      "دراما",
+      "سحر",
+      "فانتازيا",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "the-forgo-field",
+    "title": "رواية الحقل المنسي",
+    "url": "https://cenele.com/cont/the-forgo-field",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/05/001-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.7",
+    "total_chapters": 352,
+    "genres": [
+      "انتقام",
+      "بالغ",
+      "جوسي",
+      "دراما",
+      "رومانسية",
+      "مأساة"
+    ]
+  },
+  {
+    "id": "circle-of-inevi",
+    "title": "حلقة الحتمية",
+    "url": "https://cenele.com/cont/circle-of-inevi",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/kiuyan-ran-krusier-x1-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.1",
+    "total_chapters": 584,
+    "genres": [
+      "أكشن",
+      "رعب",
+      "شوانهوان",
+      "غموض",
+      "فانتازيا",
+      "قوى خارقة",
+      "للكبار",
+      "مغامرة",
+      "نفسي",
+      "نهاية العالم"
+    ]
+  },
+  {
+    "id": "douluo-part-1",
+    "title": "أرض الروح : الجزء الاول",
+    "url": "https://cenele.com/cont/douluo-part-1",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/07/58d6e1c1-5337-4577-9cc5-520b0a447108-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.0",
+    "total_chapters": 55,
+    "genres": [
+      "أكشن",
+      "رومانسية",
+      "شوانهوان",
+      "شونين",
+      "فنون قتالية",
+      "مدرسي"
+    ]
+  },
+  {
+    "id": "weird-house",
+    "title": "البيت الغريب",
+    "url": "https://cenele.com/cont/weird-house",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/file_00000000be2c921087aba97355e81e6a-1-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.8",
+    "total_chapters": 750,
+    "genres": [
+      "أكشن",
+      "رعب",
+      "غموض",
+      "كوميديا"
+    ]
+  },
+  {
+    "id": "sky-pride",
+    "title": "فخر السماء",
+    "url": "https://cenele.com/cont/sky-pride",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/رواية-فخر-السماء-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.6",
+    "genres": [
+      "أكشن",
+      "فانتازيا",
+      "فنون قتالية",
+      "قوى خارقة",
+      "مغامرة"
+    ],
+    "total_chapters": 438
+  },
+  {
+    "id": "the-pral-hunter",
+    "title": "الصياد البدائي",
+    "url": "https://cenele.com/cont/the-pral-hunter",
+    "cover_url": "https://cenele.com/wp-content/uploads/2024/08/img_1724688035594-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.5",
+    "total_chapters": 3,
+    "genres": [
+      "أكشن",
+      "بطل شرير",
+      "سنين",
+      "غموض",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "record-jrney-to",
+    "title": "سجل رحلة بشري إلى الخلود",
+    "url": "https://cenele.com/cont/record-jrney-to",
+    "cover_url": "https://cenele.com/wp-content/uploads/2021/01/7982d7c8-06f0-43d2-ada7-1ad2ada9a4f9-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.4",
+    "total_chapters": 370,
+    "genres": [
+      "أكشن",
+      "بالغ",
+      "خيال",
+      "زيانشيا",
+      "فنون قتالية",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "ead-wizard",
+    "title": "مذكرات ساحر ميت",
+    "url": "https://cenele.com/cont/ead-wizard",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/2c772a11-7812-46d8-b68e-f43c18227109-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": []
+  },
+  {
+    "id": "dao-bizarre-immortal",
+    "title": "داو الخالد العجيب",
+    "url": "https://cenele.com/cont/dao-bizarre-immortal",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/06/4d4788dc-da94-4033-a442-1bb85146a4dd-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.2",
+    "total_chapters": 250,
+    "genres": [
+      "رعب",
+      "شيانشيا",
+      "غموض",
+      "فانتازيا",
+      "قوى خارقة",
+      "للكبار",
+      "مأساة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "i-really-villain",
+    "title": "أنا شرير حقا",
+    "url": "https://cenele.com/cont/i-really-villain",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/03/final_evil_black_only-175x238.gif",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.7",
+    "total_chapters": 1193,
+    "genres": [
+      "أكشن",
+      "انتقام",
+      "بطل شرير",
+      "بناء مملكة",
+      "سنين",
+      "عسكري",
+      "غموض",
+      "فانتازيا",
+      "فنون قتالية",
+      "قوى خارقة"
+    ]
+  },
+  {
+    "id": "the-hundred-re",
+    "title": "رواية المئة عهد",
+    "url": "https://cenele.com/cont/the-hundred-re",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/07/607d0046-e9b5-49e5-96a4-663b26f6f72b-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.4",
+    "total_chapters": 100,
+    "genres": [
+      "أكشن",
+      "استراتجي",
+      "سحر",
+      "فانتازيا"
+    ]
+  },
+  {
+    "id": "my-mh-mam",
+    "title": "الغموض القوة الفوضى",
+    "url": "https://cenele.com/cont/my-mh-mam",
+    "cover_url": "https://cenele.com/wp-content/uploads/2024/03/8920cc4d-e524-40f5-afc8-7ca35df92aa2-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.3",
+    "total_chapters": 432,
+    "genres": [
+      "أكشن",
+      "استراتجي",
+      "بطل شرير",
+      "سنين",
+      "عسكري",
+      "فانتازيا",
+      "فنون قتالية"
+    ]
+  },
+  {
+    "id": "ampire-system-riwya",
+    "title": "نظام مصاص الدماء الخاص بي",
+    "url": "https://cenele.com/cont/ampire-system-riwya",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/08/643061fe-6add-47cf-9ee3-2591a936e90f-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.8",
+    "total_chapters": 1300,
+    "genres": [
+      "أكشن",
+      "خيال علمي",
+      "دراما",
+      "قوى خارقة",
+      "مصاصي دماء",
+      "مغامرة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "absolute-regre",
+    "title": "الإنحدار المطلق",
+    "url": "https://cenele.com/cont/absolute-regre",
+    "cover_url": "https://cenele.com/wp-content/uploads/2025/12/1794990721338-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.2",
+    "total_chapters": 441,
+    "genres": [
+      "أكشن",
+      "انتقام",
+      "بالغ",
+      "حياة يومية",
+      "دراما",
+      "سنين",
+      "فنون قتالية",
+      "كوميديا",
+      "مانهوا",
+      "مكتملة",
+      "نفسي",
+      "واب تون"
+    ]
+  },
+  {
+    "id": "knight-eternally-regresses",
+    "title": "الفارس الذي يتراجع إلى الأبد",
+    "url": "https://cenele.com/cont/knight-eternally-regresses",
+    "cover_url": "https://cenele.com/wp-content/uploads/2025/08/2b7f052a-574d-47f4-959d-e2667df83ee2-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.2",
+    "total_chapters": 709,
+    "genres": [
+      "أكشن",
+      "استراتجي",
+      "بالغ",
+      "دراما",
+      "سنين",
+      "عسكري",
+      "غموض",
+      "فانتازيا",
+      "فنون قتالية",
+      "قوى خارقة"
+    ]
+  },
+  {
+    "id": "cultivation-online",
+    "title": "الزراعة اونلاين",
+    "url": "https://cenele.com/cont/cultivation-online",
+    "cover_url": "https://cenele.com/wp-content/uploads/2021/04/4e0b85ad-4f18-4f3e-8904-6cfeedcd38d1-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.1",
+    "total_chapters": 1630,
+    "genres": [
+      "أكشن",
+      "حريم",
+      "خيال علمي",
+      "رومانسية",
+      "شوانهوان",
+      "فانتازيا",
+      "فنون قتالية",
+      "كوميديا",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "and-so-the-gods-fell",
+    "title": "هذه الليلة بلا ساميين",
+    "url": "https://cenele.com/cont/and-so-the-gods-fell",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/a6d944bc-fcde-4f31-8a60-9854a1e88b1f-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.1",
+    "total_chapters": 73,
+    "genres": [
+      "أكشن",
+      "غموض",
+      "فانتازيا",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "llowed-star",
+    "title": "النجم المبتلع",
+    "url": "https://cenele.com/cont/llowed-star",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/7413622b-54ac-475f-bc27-95b6569f2ba4-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": []
+  },
+  {
+    "id": "pursuit",
+    "title": "السعي وراء الحقيقة",
+    "url": "https://cenele.com/cont/pursuit",
+    "cover_url": "https://cenele.com/wp-content/uploads/2021/12/Screenshot_٢٠٢٦١١٢١_١٩٥٤٢٧_Gallery-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "9.6",
+    "total_chapters": 1071,
+    "genres": [
+      "بالغ",
+      "غموض",
+      "مأساة",
+      "مظلمة",
+      "نفسي"
+    ]
+  },
+  {
     "id": "abyss-tree-evolution",
-    "title": "صعود شجرة الهاوية",
+    "title": "المتعالي فوق الهاوية",
     "url": "https://cenele.com/cont/abyss-tree-evolution",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/Crimson-World-Tree-Showdown-175x238.png",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/37af236a03cce703-175x238.webp",
     "type": "رواية",
     "status": "مستمر",
     "rating": "7.6",
@@ -42,149 +699,52 @@
     ]
   },
   {
-    "id": "ampire-system-riwya",
-    "title": "نظام مصاص الدماء الخاص بي",
-    "url": "https://cenele.com/cont/ampire-system-riwya",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/08/643061fe-6add-47cf-9ee3-2591a936e90f-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.8",
-    "total_chapters": 1300,
-    "genres": [
-      "أكشن",
-      "خيال علمي",
-      "دراما",
-      "قوى خارقة",
-      "مصاصي دماء",
-      "مغامرة",
-      "نفسي"
-    ]
-  },
-  {
-    "id": "knight-eternally-regresses",
-    "title": "الفارس الذي يتراجع إلى الأبد",
-    "url": "https://cenele.com/cont/knight-eternally-regresses",
-    "cover_url": "https://cenele.com/wp-content/uploads/2025/08/2b7f052a-574d-47f4-959d-e2667df83ee2-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.2",
-    "total_chapters": 709,
-    "genres": [
-      "أكشن",
-      "استراتجي",
-      "بالغ",
-      "دراما",
-      "سنين",
-      "عسكري",
-      "غموض",
-      "فانتازيا",
-      "فنون قتالية",
-      "قوى خارقة"
-    ]
-  },
-  {
-    "id": "awill-beyond-oblivion",
-    "title": "إرادة تتجاوز النسيان",
-    "url": "https://cenele.com/cont/awill-beyond-oblivion",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/05/file_000000006ef4720c92336fae1306c20e-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.9",
-    "total_chapters": 417,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "فانتازيا",
-      "فنون قتالية",
-      "قوى خارقة"
-    ]
-  },
-  {
-    "id": "cultivation-online",
-    "title": "الزراعة اونلاين",
-    "url": "https://cenele.com/cont/cultivation-online",
-    "cover_url": "https://cenele.com/wp-content/uploads/2021/04/4e0b85ad-4f18-4f3e-8904-6cfeedcd38d1-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.1",
-    "total_chapters": 1630,
-    "genres": [
-      "أكشن",
-      "حريم",
-      "خيال علمي",
-      "رومانسية",
-      "شوانهوان",
-      "فانتازيا",
-      "فنون قتالية",
-      "كوميديا",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "beginning-after-the-end",
-    "title": "البداية بعد النهاية",
-    "url": "https://cenele.com/cont/beginning-after-the-end",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/B3927284-3577-45BC-A8E4-84CD15BAFE2F-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.0",
-    "total_chapters": 268,
-    "genres": [
-      "أكشن",
-      "بناء مملكة",
-      "حروب",
-      "خيال",
-      "دراما",
-      "رومانسية",
-      "سحر",
-      "فانتازيا",
-      "قوى خارقة",
-      "مانهوا",
-      "مغامرة",
-      "مكتملة"
-    ]
-  },
-  {
-    "id": "i-can-take-people-ninja-world",
-    "title": "ناروتو : أسيطر على عوالم النينجا",
-    "url": "https://cenele.com/cont/i-can-take-people-ninja-world",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/04/76983970-904a-43b5-a4b4-73e41cc628dc-1-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "5.6",
-    "total_chapters": 737,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "فنون قتالية",
-      "قوى خارقة",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "kingm-bline",
-    "title": "سلالة المملكة",
-    "url": "https://cenele.com/cont/kingm-bline",
-    "cover_url": "https://cenele.com/wp-content/uploads/2022/05/Negar__-1-175x238.png",
+    "id": "regrers-ltivation",
+    "title": "حكايات زراعة العائد",
+    "url": "https://cenele.com/cont/regrers-ltivation",
+    "cover_url": "https://cenele.com/wp-content/uploads/2024/02/49dcba56-63c6-4958-96f0-1087650b6453-175x238.webp",
     "type": "رواية",
     "status": "مستمر",
     "rating": "8.6",
-    "total_chapters": 758,
+    "total_chapters": 401,
     "genres": [
       "أكشن",
-      "استراتجي",
       "خيال",
       "دراما",
-      "سنين",
-      "عسكري",
+      "رومانسية",
+      "زيانشيا",
       "غموض",
       "فانتازيا",
-      "قوى خارقة",
-      "مأساة",
-      "مصاصي دماء",
-      "مغامرة",
-      "نفسي"
+      "فنون قتالية",
+      "مأساة"
     ]
+  },
+  {
+    "id": "pale-lights",
+    "title": "أضواء باهتة",
+    "url": "https://cenele.com/cont/pale-lights",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/IMG-20261202-WA0006-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.9",
+    "total_chapters": 17,
+    "genres": [
+      "رعب",
+      "غموض",
+      "فانتازيا",
+      "مغامرة"
+    ]
+  },
+  {
+    "id": "can-see-the-culprit",
+    "title": "أنا وحدي من يرى الجاني",
+    "url": "https://cenele.com/cont/can-see-the-culprit",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/39da76fe-c3b0-45ae-8e7d-eb46b99b72ef-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": []
   },
   {
     "id": "the-last-melody",
@@ -209,6 +769,27 @@
     ]
   },
   {
+    "id": "building-my-own-empire",
+    "title": "تاجر الكوارث",
+    "url": "https://cenele.com/cont/building-my-own-empire",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/08/file_00000000f1c08210a09f4196ae050ac0-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.3",
+    "total_chapters": 256,
+    "genres": [
+      "أكشن",
+      "بناء مملكة",
+      "خيال",
+      "سحر",
+      "غموض",
+      "فانتازيا",
+      "قوى خارقة",
+      "كوميديا",
+      "مغامرة"
+    ]
+  },
+  {
     "id": "the-sword-the-wilderness",
     "title": "رواية نصل البرية المشع",
     "url": "https://cenele.com/cont/the-sword-the-wilderness",
@@ -228,21 +809,136 @@
     "total_chapters": 330
   },
   {
-    "id": "the-return-of-the-crazy-demon",
-    "title": "عودة الشيطان المجنون",
-    "url": "https://cenele.com/cont/the-return-of-the-crazy-demon",
-    "cover_url": "https://cenele.com/wp-content/uploads/2022/06/file_00000000ba2c81f4bfcab50673e83976-175x238.webp",
+    "id": "deep-sea-embers-riwya",
+    "title": "رواية جمر أعماق البحار",
+    "url": "https://cenele.com/cont/deep-sea-embers-riwya",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/07/7cdbe624-e3ff-47b3-91ad-c33769ef59ed-175x238.png",
     "type": "رواية",
     "status": "مستمر",
-    "rating": "7.6",
-    "total_chapters": 347,
+    "rating": "8.4",
+    "total_chapters": 100,
     "genres": [
       "أكشن",
-      "بالغ",
-      "سنين",
+      "تاريخي",
+      "حروب",
+      "خيال",
+      "خيال علمي",
+      "رعب",
+      "غموض",
       "فانتازيا",
+      "قوى خارقة",
+      "مغامرة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "another-monster",
+    "title": "الوحش الآخر",
+    "url": "https://cenele.com/cont/another-monster",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/1000007158-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": []
+  },
+  {
+    "id": "our-journey-to-the-end",
+    "title": "رحلتنا إلى نهاية العالم المتلاشي",
+    "url": "https://cenele.com/cont/our-journey-to-the-end",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/45318-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": []
+  },
+  {
+    "id": "thriller-paradise",
+    "title": "جنة الإثارة",
+    "url": "https://cenele.com/cont/thriller-paradise",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/1000046713-175x238.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.4",
+    "total_chapters": 20,
+    "genres": [
+      "العصر الحديث",
+      "بالغ",
+      "خيال",
+      "رعب",
+      "غموض",
       "فنون قتالية",
-      "قوى خارقة"
+      "مغامرة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "nine-hemon-body",
+    "title": "رواية فن النجوم التسعة المهيمن للجسد",
+    "url": "https://cenele.com/cont/nine-hemon-body",
+    "cover_url": "https://cenele.com/wp-content/uploads/2020/12/image_2022-12-17_120603829-175x238.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "8.2",
+    "genres": [
+      "أكشن",
+      "حريم",
+      "رومانسية",
+      "شوانهوان",
+      "فنون قتالية"
+    ],
+    "total_chapters": 7399
+  },
+  {
+    "id": "pick-me-riwyat",
+    "title": "رواية التقطني",
+    "url": "https://cenele.com/cont/pick-me-riwyat",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/06/d7b52900-06b2-46dc-9319-a5e0491b103b-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "7.9",
+    "total_chapters": 113,
+    "genres": [
+      "أكشن",
+      "استراتجي",
+      "العصر الحديث",
+      "دراما",
+      "غموض",
+      "فنون قتالية",
+      "قوى خارقة",
+      "كوميديا",
+      "مانهوا",
+      "مغامرة",
+      "نفسي"
+    ]
+  },
+  {
+    "id": "shattered",
+    "title": "العقل المحطم",
+    "url": "https://cenele.com/cont/shattered",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/12/72bdbfaf-017c-4615-9abf-a0a1971eab05-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "",
+    "total_chapters": 0,
+    "genres": []
+  },
+  {
+    "id": "i-can-take-people-ninja-world",
+    "title": "ناروتو : أسيطر على عوالم النينجا",
+    "url": "https://cenele.com/cont/i-can-take-people-ninja-world",
+    "cover_url": "https://cenele.com/wp-content/uploads/2026/04/76983970-904a-43b5-a4b4-73e41cc628dc-1-175x238.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "5.6",
+    "total_chapters": 737,
+    "genres": [
+      "أكشن",
+      "خيال",
+      "فنون قتالية",
+      "قوى خارقة",
+      "مغامرة"
     ]
   },
   {
@@ -264,86 +960,6 @@
     ]
   },
   {
-    "id": "my-disciples-have-become-ruffians",
-    "title": "لقد أصبح تلاميذي أوغادا",
-    "url": "https://cenele.com/cont/my-disciples-have-become-ruffians",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/5804a9c4-efaa-4029-8027-bef097010e8b-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "6.0",
-    "total_chapters": 133,
-    "genres": [
-      "أكشن",
-      "حياة يومية",
-      "فانتازيا",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "the-story-of-a-former-idol",
-    "title": "أروي قصة آيدول فاشل سابق أصبح نجما من الصف الأول",
-    "url": "https://cenele.com/cont/the-story-of-a-former-idol",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/4ad3901d-b9ad-4a12-a920-f15107dd7d3c-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "5.4",
-    "total_chapters": 33,
-    "genres": [
-      "العصر الحديث",
-      "دراما",
-      "فانتازيا"
-    ]
-  },
-  {
-    "id": "youngest-son-of-a-necromancer-family",
-    "title": "أصبحت الابن الأصغر لعائلة مستحضري الأرواح",
-    "url": "https://cenele.com/cont/youngest-son-of-a-necromancer-family",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/c29b448d-a724-44c9-aec0-5c9cb045538e-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "6.7",
-    "total_chapters": 29,
-    "genres": [
-      "أكشن",
-      "سحر",
-      "فانتازيا"
-    ]
-  },
-  {
-    "id": "how-to-live-as-a-genius",
-    "title": "كيف تعيش كموسيقي عبقري",
-    "url": "https://cenele.com/cont/how-to-live-as-a-genius",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/93f3044f-5ac6-4bb0-af4e-d3996f47d747-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "6.3",
-    "total_chapters": 87,
-    "genres": [
-      "العصر الحديث",
-      "حياة يومية",
-      "دراما",
-      "شونين",
-      "فانتازيا"
-    ]
-  },
-  {
-    "id": "sword-youngest-son",
-    "title": "رواية الإبن الأصغر لسيد السيف",
-    "url": "https://cenele.com/cont/sword-youngest-son",
-    "cover_url": "https://cenele.com/wp-content/uploads/2022/06/Picsart_23-01-09_21-50-29-958-1-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.1",
-    "genres": [
-      "أكشن",
-      "شونين",
-      "فانتازيا",
-      "فنون قتالية",
-      "مغامرة"
-    ],
-    "total_chapters": 865
-  },
-  {
     "id": "return-hua",
     "title": "رواية عودة طائفة جبل هوا",
     "url": "https://cenele.com/cont/return-hua",
@@ -358,47 +974,6 @@
       "فنون قتالية",
       "قوى خارقة",
       "كوميديا"
-    ]
-  },
-  {
-    "id": "how-to-survive-as-mage-family",
-    "title": "كيفية البقاء على قيد الحياة كابن ثاني في عائلة السحرة",
-    "url": "https://cenele.com/cont/how-to-survive-as-mage-family",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/5115ca97-b32a-44d1-886a-d1260c6526ef-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.1",
-    "total_chapters": 273,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "سحر",
-      "فانتازيا",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "absolute-regre",
-    "title": "رواية الإنحدار المطلق",
-    "url": "https://cenele.com/cont/absolute-regre",
-    "cover_url": "https://cenele.com/wp-content/uploads/2025/12/1794990721338-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.2",
-    "total_chapters": 441,
-    "genres": [
-      "أكشن",
-      "انتقام",
-      "بالغ",
-      "حياة يومية",
-      "دراما",
-      "سنين",
-      "فنون قتالية",
-      "كوميديا",
-      "مانهوا",
-      "مكتملة",
-      "نفسي",
-      "واب تون"
     ]
   },
   {
@@ -423,73 +998,6 @@
     "total_chapters": 595
   },
   {
-    "id": "pursuit",
-    "title": "السعي وراء الحقيقة",
-    "url": "https://cenele.com/cont/pursuit",
-    "cover_url": "https://cenele.com/wp-content/uploads/2021/12/Screenshot_٢٠٢٦١١٢١_١٩٥٤٢٧_Gallery-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.6",
-    "total_chapters": 1071,
-    "genres": [
-      "بالغ",
-      "غموض",
-      "مأساة",
-      "مظلمة",
-      "نفسي"
-    ]
-  },
-  {
-    "id": "weird-house",
-    "title": "البيت الغريب",
-    "url": "https://cenele.com/cont/weird-house",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/file_00000000fd708210a513ee0bd8ad4fee-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.8",
-    "total_chapters": 514,
-    "genres": [
-      "أكشن",
-      "رعب",
-      "غموض",
-      "كوميديا"
-    ]
-  },
-  {
-    "id": "record-jrney-to",
-    "title": "سجل رحلة بشري إلى الخلود",
-    "url": "https://cenele.com/cont/record-jrney-to",
-    "cover_url": "https://cenele.com/wp-content/uploads/2021/01/7982d7c8-06f0-43d2-ada7-1ad2ada9a4f9-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.4",
-    "total_chapters": 370,
-    "genres": [
-      "أكشن",
-      "بالغ",
-      "خيال",
-      "زيانشيا",
-      "فنون قتالية",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "pale-lights",
-    "title": "أضواء باهتة",
-    "url": "https://cenele.com/cont/pale-lights",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/11/IMG-20261124-WA00301-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.9",
-    "total_chapters": 17,
-    "genres": [
-      "رعب",
-      "غموض",
-      "فانتازيا",
-      "مغامرة"
-    ]
-  },
-  {
     "id": "i-am-villain",
     "title": "أنا الشرير المقدر",
     "url": "https://cenele.com/cont/i-am-villain",
@@ -505,27 +1013,6 @@
       "غموض",
       "فانتازيا",
       "فنون قتالية"
-    ]
-  },
-  {
-    "id": "warlock-of-the-magus",
-    "title": "وارلوك عالم الماجوس",
-    "url": "https://cenele.com/cont/warlock-of-the-magus",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/5b2a1b0a-bb58-479d-b852-7acc3b0eccf7-1-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.6",
-    "total_chapters": 133,
-    "genres": [
-      "أكشن",
-      "بالغ",
-      "بطل شرير",
-      "خيال علمي",
-      "سحر",
-      "غموض",
-      "فانتازيا",
-      "مظلمة",
-      "مغامرة"
     ]
   },
   {
@@ -569,28 +1056,6 @@
     ]
   },
   {
-    "id": "circle-of-inevi",
-    "title": "حلقة الحتمية",
-    "url": "https://cenele.com/cont/circle-of-inevi",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/kiuyan-ran-krusier-sumingzhihuan6-f-175x238.png",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.2",
-    "total_chapters": 458,
-    "genres": [
-      "أكشن",
-      "رعب",
-      "شوانهوان",
-      "غموض",
-      "فانتازيا",
-      "قوى خارقة",
-      "للكبار",
-      "مغامرة",
-      "نفسي",
-      "نهاية العالم"
-    ]
-  },
-  {
     "id": "a-practical-guide-to-evil",
     "title": "دليل عملي للشر",
     "url": "https://cenele.com/cont/a-practical-guide-to-evil",
@@ -611,48 +1076,6 @@
       "مظلمة",
       "مكتملة",
       "نفسي"
-    ]
-  },
-  {
-    "id": "a-will-eternal",
-    "title": "إرادة أبدية",
-    "url": "https://cenele.com/cont/a-will-eternal",
-    "cover_url": "https://cenele.com/wp-content/uploads/2021/12/df8bdcda-ea8a-42d1-8f39-0ac3d8220816-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "6.7",
-    "total_chapters": 29,
-    "genres": [
-      "أكشن",
-      "دراما",
-      "فنون قتالية",
-      "كوميديا",
-      "مانها",
-      "مغامرة",
-      "مكتملة",
-      "واب تون"
-    ]
-  },
-  {
-    "id": "i-really-villain",
-    "title": "أنا شرير حقا",
-    "url": "https://cenele.com/cont/i-really-villain",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/03/final_evil_black_only-175x238.gif",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.7",
-    "total_chapters": 1193,
-    "genres": [
-      "أكشن",
-      "انتقام",
-      "بطل شرير",
-      "بناء مملكة",
-      "سنين",
-      "عسكري",
-      "غموض",
-      "فانتازيا",
-      "فنون قتالية",
-      "قوى خارقة"
     ]
   },
   {
@@ -709,27 +1132,6 @@
     ]
   },
   {
-    "id": "regrers-ltivation",
-    "title": "حكايات زراعة العائد",
-    "url": "https://cenele.com/cont/regrers-ltivation",
-    "cover_url": "https://cenele.com/wp-content/uploads/2024/02/6dbf3c31-bd62-4b68-85cc-110041df09e3-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 401,
-    "genres": [
-      "أكشن",
-      "خيال",
-      "دراما",
-      "رومانسية",
-      "زيانشيا",
-      "غموض",
-      "فانتازيا",
-      "فنون قتالية",
-      "مأساة"
-    ]
-  },
-  {
     "id": "cultivators-path-to",
     "title": "مسار المزارع نحو العار",
     "url": "https://cenele.com/cont/cultivators-path-to",
@@ -762,64 +1164,6 @@
     ]
   },
   {
-    "id": "hero-rebuilt-the-kingdo",
-    "title": "كيف أعاد بطل واقعي بناء المملكة",
-    "url": "https://cenele.com/cont/hero-rebuilt-the-kingdo",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/bb8b515f-23ce-4d27-aafa-57fd149b410f-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.0",
-    "total_chapters": 101,
-    "genres": [
-      "استراتجي",
-      "بناء مملكة",
-      "حروب",
-      "حريم",
-      "خيال",
-      "دراما",
-      "رومانسية",
-      "سحر",
-      "سنين",
-      "عسكري",
-      "فانتازيا",
-      "كوميديا"
-    ]
-  },
-  {
-    "id": "nine-hemon-body",
-    "title": "رواية فن النجوم التسعة المهيمن للجسد",
-    "url": "https://cenele.com/cont/nine-hemon-body",
-    "cover_url": "https://cenele.com/wp-content/uploads/2020/12/image_2022-12-17_120603829-175x238.png",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.2",
-    "genres": [
-      "أكشن",
-      "حريم",
-      "رومانسية",
-      "شوانهوان",
-      "فنون قتالية"
-    ],
-    "total_chapters": 7399
-  },
-  {
-    "id": "sky-pride",
-    "title": "فخر السماء",
-    "url": "https://cenele.com/cont/sky-pride",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/09/رواية-فخر-السماء-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.6",
-    "genres": [
-      "أكشن",
-      "فانتازيا",
-      "فنون قتالية",
-      "قوى خارقة",
-      "مغامرة"
-    ],
-    "total_chapters": 438
-  },
-  {
     "id": "inf-core",
     "title": "نواة الدم اللانهائية",
     "url": "https://cenele.com/cont/inf-core",
@@ -835,27 +1179,6 @@
       "غموض",
       "فانتازيا",
       "للكبار",
-      "مغامرة"
-    ]
-  },
-  {
-    "id": "building-my-own-empire",
-    "title": "تاجر الكوارث",
-    "url": "https://cenele.com/cont/building-my-own-empire",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/08/1000092274-1-175x238.png",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.3",
-    "total_chapters": 256,
-    "genres": [
-      "أكشن",
-      "بناء مملكة",
-      "خيال",
-      "سحر",
-      "غموض",
-      "فانتازيا",
-      "قوى خارقة",
-      "كوميديا",
       "مغامرة"
     ]
   },
@@ -884,41 +1207,6 @@
     ]
   },
   {
-    "id": "and-so-the-gods-fell",
-    "title": "هذه الليلة بلا ساميين",
-    "url": "https://cenele.com/cont/and-so-the-gods-fell",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/a6d944bc-fcde-4f31-8a60-9854a1e88b1f-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.1",
-    "total_chapters": 73,
-    "genres": [
-      "أكشن",
-      "غموض",
-      "فانتازيا",
-      "نفسي"
-    ]
-  },
-  {
-    "id": "shadow-novel",
-    "title": "عبد الظل",
-    "url": "https://cenele.com/cont/shadow-novel",
-    "cover_url": "https://cenele.com/wp-content/uploads/2022/06/Picsart_24-03-15_13-42-05-820-scaled-1-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.6",
-    "total_chapters": 3319,
-    "genres": [
-      "أكشن",
-      "رعب",
-      "رومانسية",
-      "غموض",
-      "فانتازيا",
-      "قوى خارقة",
-      "مغامرة"
-    ]
-  },
-  {
     "id": "shadow-sl-manhwa",
     "title": "مانهوا عبد الظل",
     "url": "https://cenele.com/cont/shadow-sl-manhwa",
@@ -933,47 +1221,6 @@
       "غموض",
       "فانتازيا",
       "قوى خارقة"
-    ]
-  },
-  {
-    "id": "the-forgo-field",
-    "title": "رواية الحقل المنسي",
-    "url": "https://cenele.com/cont/the-forgo-field",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/05/001-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.7",
-    "total_chapters": 330,
-    "genres": [
-      "انتقام",
-      "بالغ",
-      "جوسي",
-      "دراما",
-      "رومانسية",
-      "مأساة"
-    ]
-  },
-  {
-    "id": "pick-me-riwyat",
-    "title": "رواية التقطني",
-    "url": "https://cenele.com/cont/pick-me-riwyat",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/06/d7b52900-06b2-46dc-9319-a5e0491b103b-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.9",
-    "total_chapters": 113,
-    "genres": [
-      "أكشن",
-      "استراتجي",
-      "العصر الحديث",
-      "دراما",
-      "غموض",
-      "فنون قتالية",
-      "قوى خارقة",
-      "كوميديا",
-      "مانهوا",
-      "مغامرة",
-      "نفسي"
     ]
   },
   {
@@ -1095,29 +1342,6 @@
       "فنون قتالية",
       "قوى خارقة",
       "كوميديا"
-    ]
-  },
-  {
-    "id": "deep-sea-embers-riwya",
-    "title": "رواية جمر أعماق البحار",
-    "url": "https://cenele.com/cont/deep-sea-embers-riwya",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/07/7cdbe624-e3ff-47b3-91ad-c33769ef59ed-175x238.png",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.4",
-    "total_chapters": 100,
-    "genres": [
-      "أكشن",
-      "تاريخي",
-      "حروب",
-      "خيال",
-      "خيال علمي",
-      "رعب",
-      "غموض",
-      "فانتازيا",
-      "قوى خارقة",
-      "مغامرة",
-      "نفسي"
     ]
   },
   {
@@ -1493,25 +1717,6 @@
     ]
   },
   {
-    "id": "my-mh-mam",
-    "title": "الغموض القوة الفوضى",
-    "url": "https://cenele.com/cont/my-mh-mam",
-    "cover_url": "https://cenele.com/wp-content/uploads/2024/03/8920cc4d-e524-40f5-afc8-7ca35df92aa2-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.3",
-    "total_chapters": 432,
-    "genres": [
-      "أكشن",
-      "استراتجي",
-      "بطل شرير",
-      "سنين",
-      "عسكري",
-      "فانتازيا",
-      "فنون قتالية"
-    ]
-  },
-  {
     "id": "the-forgotten-curse-knight",
     "title": "فارس اللعنة المنسي",
     "url": "https://cenele.com/cont/the-forgotten-curse-knight",
@@ -1784,22 +1989,6 @@
     ]
   },
   {
-    "id": "the-hundred-re",
-    "title": "رواية المئة عهد",
-    "url": "https://cenele.com/cont/the-hundred-re",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/07/607d0046-e9b5-49e5-96a4-663b26f6f72b-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.4",
-    "total_chapters": 100,
-    "genres": [
-      "أكشن",
-      "استراتجي",
-      "سحر",
-      "فانتازيا"
-    ]
-  },
-  {
     "id": "tales-of-herding-riwyat",
     "title": "سجل الراعي السماوي",
     "url": "https://cenele.com/cont/tales-of-herding-riwyat",
@@ -2058,26 +2247,6 @@
       "مكتملة",
       "نفسي",
       "واب تون"
-    ]
-  },
-  {
-    "id": "dao-bizarre-immortal",
-    "title": "داو الخالد العجيب",
-    "url": "https://cenele.com/cont/dao-bizarre-immortal",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/06/4d4788dc-da94-4033-a442-1bb85146a4dd-175x238.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.2",
-    "total_chapters": 250,
-    "genres": [
-      "رعب",
-      "شيانشيا",
-      "غموض",
-      "فانتازيا",
-      "قوى خارقة",
-      "للكبار",
-      "مأساة",
-      "نفسي"
     ]
   },
   {
@@ -2445,23 +2614,6 @@
       "حياة يومية",
       "غموض",
       "مكتملة"
-    ]
-  },
-  {
-    "id": "the-pral-hunter",
-    "title": "الصياد البدائي",
-    "url": "https://cenele.com/cont/the-pral-hunter",
-    "cover_url": "https://cenele.com/wp-content/uploads/2024/08/img_1724688035594-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "7.5",
-    "total_chapters": 3,
-    "genres": [
-      "أكشن",
-      "بطل شرير",
-      "سنين",
-      "غموض",
-      "فانتازيا"
     ]
   },
   {
@@ -4379,26 +4531,6 @@
       "قوى خارقة",
       "مدرسي",
       "مغامرة"
-    ]
-  },
-  {
-    "id": "thriller-paradise",
-    "title": "جنة الإثارة",
-    "url": "https://cenele.com/cont/thriller-paradise",
-    "cover_url": "https://cenele.com/wp-content/uploads/2026/10/1000046713-175x238.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "8.4",
-    "total_chapters": 20,
-    "genres": [
-      "العصر الحديث",
-      "بالغ",
-      "خيال",
-      "رعب",
-      "غموض",
-      "فنون قتالية",
-      "مغامرة",
-      "نفسي"
     ]
   },
   {
