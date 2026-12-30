@@ -6,33 +6,36 @@ import urllib.parse
 from curl_cffi import requests
 
 BASE_URL = "https://mangatime.org"
-API_URL = f"{BASE_URL}/trpc"
+API_URL = f"{BASE_URL}/api/trpc"  # ✅ المسار الجديد الصحيح
 DATA_DIR = os.path.join("data", "mangatime")
 CATALOG_FILE = os.path.join(DATA_DIR, "catalog.json")
 GLOBAL_NEW_FILE = os.path.join("data", "new.json")
 
-DETAILS_SYNC_LIMIT = 20    # فحص وتجهيز فصول أحدث 20 عملاً تم تحديثها
-MAX_DELTA_PAGES = 5        # فحص أول 3 صفحات فقط كل ساعة (تغطي حتى 144 عملاً محدثاً)
+DETAILS_SYNC_LIMIT = 20
+MAX_DELTA_PAGES = 5
 
 os.makedirs(DATA_DIR, exist_ok=True)
 os.makedirs("data", exist_ok=True)
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 14; Mobile; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36",
-    "Accept": "application/json",
-    "Accept-Encoding": "gzip, deflate",
-    "X-MT-Platform": "app",
-    "Origin": "https://localhost",
-    "Referer": "https://localhost/",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "ar,en-US;q=0.9,en;q=0.8",
+    "X-MT-Platform": "web",
+    "Origin": BASE_URL,
+    "Referer": f"{BASE_URL}/",
+    "Cookie": "mt_rp=1",
+    "Sec-Fetch-Dest": "empty",
     "Sec-Fetch-Mode": "cors",
-    "Sec-Fetch-Site": "cross-site"
+    "Sec-Fetch-Site": "same-origin",
 }
 
 def get_session():
-    return requests.Session(impersonate="chrome120", headers=HEADERS)
+    session = requests.Session(impersonate="chrome124", headers=HEADERS)
+    session.cookies.set("mt_rp", "1", domain="mangatime.org", path="/")
+    return session
 
 def load_existing_catalog() -> dict:
-    """تحميل الأرشيف التراكمي لمنع مسح أي عمل سابق عند تقليل الصفحات"""
     if not os.path.exists(CATALOG_FILE):
         return {}
     try:
@@ -44,7 +47,6 @@ def load_existing_catalog() -> dict:
         return {}
 
 def update_global_new_releases(new_releases: list):
-    """دمج الإشعارات الجديدة في data/new.json دون مسح تحديثات المصادر الأخرى"""
     if not new_releases:
         return
 
@@ -70,16 +72,22 @@ def update_global_new_releases(new_releases: list):
     print(f"🔔 تم تسجيل {len(new_releases)} تحديث جديد لمانغاتايم في {GLOBAL_NEW_FILE}")
 
 def fetch_trpc(session, procedure: str, input_data: dict):
-    """إرسال استعلام tRPC رسمي واستخراج البيانات النظيفة"""
-    input_encoded = urllib.parse.quote(json.dumps(input_data))
+    """إرسال استعلام tRPC رسمي عبر /api/trpc واستخراج البيانات النظيفة"""
+    input_encoded = urllib.parse.quote(json.dumps(input_data, separators=(",", ":")))
     url = f"{API_URL}/{procedure}?batch=1&input={input_encoded}"
     try:
         res = session.get(url, timeout=20)
+        if res.status_code != 200:
+            print(f"⚠️ HTTP {res.status_code} من {procedure}: {res.text[:160]}")
+            return None
         data = res.json()
         if isinstance(data, list) and len(data) > 0:
             data = data[0]
+        if "error" in data:
+            print(f"⚠️ خطأ tRPC في {procedure}: {data['error']}")
+            return None
         result = data.get("result", {}).get("data", {})
-        return result.get("json", result)
+        return result.get("json", result) if isinstance(result, dict) else result
     except Exception as e:
         print(f"❌ خطأ أثناء طلب {procedure}: {e}")
         return None
@@ -88,7 +96,7 @@ def extract_items_list(json_node) -> list:
     if isinstance(json_node, list):
         return json_node
     if isinstance(json_node, dict):
-        for k in ["results", "items", "works", "series", "data"]:
+        for k in ["results", "items", "works", "series", "data", "releases"]:
             if k in json_node and isinstance(json_node[k], list):
                 return json_node[k]
     return []
@@ -98,6 +106,8 @@ def get_type_url_path(raw_type: str) -> str:
     if "manhwa" in t: return "manhwa"
     if "novel" in t or "رواية" in t: return "novel"
     if "manhua" in t: return "manhua"
+    if "webtoon" in t: return "webtoon"
+    if "comic" in t: return "comic"
     return "manga"
 
 def format_type(raw_type: str) -> str:
@@ -115,6 +125,7 @@ def format_status(raw_status: str) -> str:
     if s in ["ongoing", "on-going"]: return "مستمر"
     if s == "completed": return "مكتمل"
     if s == "hiatus": return "متوقف مؤقتاً"
+    if s == "cancelled": return "ملغى"
     return raw_status if raw_status else "مستمر"
 
 def format_rating(raw_rating) -> str:
@@ -140,7 +151,6 @@ def scrape_manga_details_mangatime(session, target):
         slug = str(target)
         catalog_title = catalog_cover = catalog_type = catalog_status = catalog_rating = ""
 
-    # 1. طلب تفاصيل العمل
     info_input = {"0": {"json": {"slug": slug}}}
     series_data = fetch_trpc(session, "content.getSeriesBySlug", info_input) or {}
 
@@ -160,7 +170,6 @@ def scrape_manga_details_mangatime(session, target):
     favorites = str(stats.get("favorites") or series_data.get("favorites") or "")
     last_update = format_last_update(series_data.get("updatedAt", ""))
 
-    # استخراج التصنيفات الحقيقية بمرونة
     genres = []
     for g in series_data.get("genres", []):
         if isinstance(g, dict) and g.get("name"):
@@ -168,7 +177,6 @@ def scrape_manga_details_mangatime(session, target):
         elif isinstance(g, str) and g.strip():
             genres.append(g.strip())
 
-    # 2. جلب قائمة الفصول
     chapters_map = {}
     number_regex = re.compile(r"\d+(\.\d+)?")
 
@@ -217,7 +225,6 @@ def scrape_manga_details_mangatime(session, target):
                 "images": []
             }
 
-    # 3. خطة طوارئ: توليد تسلسلي إن لم تتوفر مصفوفة الفصول
     if not chapters_map:
         total = stats.get("chapterCount") or series_data.get("chapterCount") or 0
         try:
@@ -248,30 +255,45 @@ def scrape_manga_details_mangatime(session, target):
 
 def sync_mangatime_fast():
     session = get_session()
-    print(f"🚀 بدء المزامنة الخاطفة لمانغاتايم (فحص أحدث التحديثات عبر tRPC)...")
+    print("🚀 بدء المزامنة الخاطفة لمانغاتايم (عبر /api/trpc الجديد)...")
 
     catalog_dict = load_existing_catalog()
     ordered_recent_slugs = []
 
-    # 1. فحص أحدث التحديثات باستخدام الإجراء الرسمي
     for page in range(1, MAX_DELTA_PAGES + 1):
-        input_data = {
-            "0": {
-                "json": {
-                    "page": page,
-                    "limit": 48
-                }
-            }
-        }
+        # 1. أحدث الفصول (مطابق لـ limit=24 في الموقع الجديد)
+        input_data = {"0": {"json": {"page": page, "limit": 24}}}
         json_node = fetch_trpc(session, "homepage.getLatestReleases", input_data)
         items = extract_items_list(json_node)
 
-        # احتياطي: إذا لم يستجب، نطلب البحث بفرز تاريخ التحديث
+        # 2. احتياطي 1: إجراء search.searchWorks الجديد في الواجهة الرئيسية
+        if not items and page == 1:
+            works_input = {
+                "0": {
+                    "json": {
+                        "feed": "mixed",
+                        "genres": [],
+                        "completionStatus": [],
+                        "sort": "latest",
+                        "limit": 24
+                    }
+                }
+            }
+            json_node = fetch_trpc(session, "search.searchWorks", works_input)
+            items = extract_items_list(json_node)
+
+        # 3. احتياطي 2: search.searchSeries
         if not items:
             input_data_backup = {
                 "0": {
                     "json": {
-                        "filters": {"genres": [], "sortBy": "updatedAt-desc", "rating": {}, "yearRange": {}, "chapterCount": {}},
+                        "filters": {
+                            "genres": [],
+                            "sortBy": "updatedAt-desc",
+                            "rating": {},
+                            "yearRange": {},
+                            "chapterCount": {}
+                        },
                         "limit": 48,
                         "page": page,
                         "sortBy": "updatedAt",
@@ -296,14 +318,13 @@ def sync_mangatime_fast():
             if cover.startswith("/"):
                 cover = f"{BASE_URL}{cover}"
 
-            raw_type = item.get("type", "")
+            raw_type = item.get("type") or item.get("kind") or ""
             is_novel = "رواية" in raw_type or "novel" in raw_type.lower() or "رواية" in title
             type_path = get_type_url_path(raw_type)
 
             stats = item.get("stats") or {}
             raw_rating = stats.get("rating") or item.get("rating") or ""
 
-            # استخراج التصنيفات السريعة المتاحة في كائن الفهرس مباشرة
             quick_genres = []
             for g in item.get("genres", []):
                 if isinstance(g, dict) and g.get("name"):
@@ -311,7 +332,6 @@ def sync_mangatime_fast():
                 elif isinstance(g, str) and g.strip():
                     quick_genres.append(g.strip())
 
-            # التحديث الآمن مع الحفاظ على الأرشيف القديم
             if slug in catalog_dict:
                 catalog_dict[slug]["title"] = title
                 catalog_dict[slug]["url"] = f"{BASE_URL}/{type_path}/{slug}"
@@ -345,7 +365,6 @@ def sync_mangatime_fast():
 
         time.sleep(0.15)
 
-    # 2. تحديث تفاصيل وفصول أحدث 20 عملاً
     targets_slugs = ordered_recent_slugs[:DETAILS_SYNC_LIMIT]
     new_releases = []
 
@@ -364,13 +383,10 @@ def sync_mangatime_fast():
             item["rating"] = details["rating"]
             item["type"] = details["type"]
             item["total_chapters"] = current_chaps
-            
-            # حفظ التصنيفات الحقيقية في الكاتلوج
             item["genres"] = details.get("genres", [])
 
-            print(f"✓ [{index}/{len(targets_slugs)}] تم تحديث مانغاتايم: {details['title']} ({current_chaps} فصل) - تصنيفات: {item['genres']}")
+            print(f"✓ [{index}/{len(targets_slugs)}] تم تحديث مانغاتايم: {details['title']} ({current_chaps} فصل)")
 
-            # إشعار دقيق لجديد الفصول
             if current_chaps > prev_chaps and current_chaps > 0:
                 new_releases.append({
                     "id": slug,
@@ -384,7 +400,6 @@ def sync_mangatime_fast():
         except Exception as e:
             print(f"❌ خطأ أثناء معالجة {slug}: {e}")
 
-    # 3. حفظ الفهرس الشامل (الأحدث في المقدمة ثم بقية الأرشيف)
     seen_slugs = set(ordered_recent_slugs)
     final_merged_catalog = [catalog_dict[s] for s in ordered_recent_slugs] + [
         item for s, item in catalog_dict.items() if s not in seen_slugs
@@ -393,7 +408,6 @@ def sync_mangatime_fast():
     with open(CATALOG_FILE, "w", encoding="utf-8") as f:
         json.dump(final_merged_catalog, f, ensure_ascii=False, indent=2)
 
-    # 4. تحديث الإشعارات العامة
     if new_releases:
         update_global_new_releases(new_releases)
 
