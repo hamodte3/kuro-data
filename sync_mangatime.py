@@ -78,7 +78,7 @@ def fetch_trpc(session, procedure: str, input_data: dict):
     try:
         res = session.get(url, timeout=20)
         if res.status_code != 200:
-            print(f"⚠️ HTTP {res.status_code} من {procedure}: {res.text[:160]}")
+            print(f"⚠️ HTTP {res.status_code} من {procedure}: {res.text[:600]}")
             return None
         data = res.json()
         if isinstance(data, list) and len(data) > 0:
