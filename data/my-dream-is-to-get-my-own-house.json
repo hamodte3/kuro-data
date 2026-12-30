@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-22",
-  "rating": "8.5",
+  "rating": "8.6",
   "genres": [
     "خيالي",
-    "دراما",
     "شوجو",
-    "رومانسي"
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-dream-is-to-get-my-own-house/chapter-81": {
+      "name": "81"
+    },
     "https://azorafly.com/series/my-dream-is-to-get-my-own-house/chapter-80": {
       "name": "80"
     },

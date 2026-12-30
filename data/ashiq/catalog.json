@@ -880,25 +880,6 @@
     "status": "مستمر"
   },
   {
-    "id": "dr-hound",
-    "title": "Dr. Hound",
-    "url": "https://3asq.online/manga/dr-hound",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/07/0020-175x238.jpeg",
-    "type": "مانهوا",
-    "rating": "4.5",
-    "total_chapters": 22,
-    "genres": [
-      "أكشن",
-      "جريمة",
-      "دراما",
-      "رعب",
-      "سينين",
-      "غموض",
-      "مأساة"
-    ],
-    "status": "مكتمل"
-  },
-  {
     "id": "dark-gathering",
     "title": "Dark gathering",
     "url": "https://3asq.online/manga/dark-gathering",
@@ -1532,7 +1513,7 @@
     "id": "tenkaichi-nihon-saikyou-bugeisha-ketteisen",
     "title": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
     "url": "https://3asq.online/manga/tenkaichi-nihon-saikyou-bugeisha-ketteisen",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/02/Picsart_26-08-15_16-14-08-619-scaled.jpg",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/02/Picsart_26-08-15_16-14-08-619-175x238.jpg",
     "type": "مانغا",
     "rating": "4.5",
     "total_chapters": 70,
@@ -1863,7 +1844,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2026/12/cover_out-480x691.jpg.webp",
     "type": "مانغا",
     "rating": "5.0",
-    "total_chapters": 0,
+    "total_chapters": 9,
     "genres": [
       "خيال علمي",
       "سينين",
@@ -1881,6 +1862,25 @@
     "total_chapters": 12,
     "genres": [],
     "status": "مستمر"
+  },
+  {
+    "id": "dr-hound",
+    "title": "Dr. Hound",
+    "url": "https://3asq.online/manga/dr-hound",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/07/0020-scaled.jpeg",
+    "type": "مانهوا",
+    "rating": "4.5",
+    "total_chapters": 22,
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "دراما",
+      "رعب",
+      "سينين",
+      "غموض",
+      "مأساة"
+    ],
+    "status": "مكتمل"
   },
   {
     "id": "umineko-no-naku-koro-ni-chiru-episode-8-twilight-of-the-golden-witch",

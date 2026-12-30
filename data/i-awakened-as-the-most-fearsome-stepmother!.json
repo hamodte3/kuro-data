@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "7.9",
+  "rating": "8.1",
   "genres": [
-    "فانتازيا",
     "شوجو",
-    "كوميدي",
+    "فانتازيا",
     "دراما",
+    "كوميدي",
     "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-awakened-as-the-most-fearsome-stepmother!/chapter-47": {
+      "name": "47"
+    },
     "https://azorafly.com/series/i-awakened-as-the-most-fearsome-stepmother!/chapter-46": {
       "name": "46"
     },

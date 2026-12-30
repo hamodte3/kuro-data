@@ -6,12 +6,40 @@
   "type": "مانغا",
   "status": "مكتمل",
   "rating": "5.0",
-  "favorites": "",
+  "favorites": "1",
   "genres": [
     "خيال علمي",
     "سينين",
     "غموض"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://3asq.online/manga/billy-bat/09": {
+      "name": "9"
+    },
+    "https://3asq.online/manga/billy-bat/08": {
+      "name": "8"
+    },
+    "https://3asq.online/manga/billy-bat/07": {
+      "name": "7"
+    },
+    "https://3asq.online/manga/billy-bat/06": {
+      "name": "6"
+    },
+    "https://3asq.online/manga/billy-bat/05": {
+      "name": "5"
+    },
+    "https://3asq.online/manga/billy-bat/04": {
+      "name": "4"
+    },
+    "https://3asq.online/manga/billy-bat/03": {
+      "name": "3"
+    },
+    "https://3asq.online/manga/billy-bat/02": {
+      "name": "2"
+    },
+    "https://3asq.online/manga/billy-bat/01": {
+      "name": "1"
+    }
+  }
 }

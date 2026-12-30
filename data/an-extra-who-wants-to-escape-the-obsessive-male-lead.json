@@ -8,16 +8,19 @@
   "last_update": "2026-12-05",
   "rating": "6.6",
   "genres": [
-    "سحر",
-    "رومانسي",
-    "خيال",
-    "تاريخي",
     "شوجو",
+    "خيال",
+    "رومانسي",
     "دراما",
-    "كوميدي"
+    "كوميدي",
+    "سحر",
+    "تاريخي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/an-extra-who-wants-to-escape-the-obsessive-male-lead/chapter-60": {
+      "name": "60"
+    },
     "https://azorafly.com/series/an-extra-who-wants-to-escape-the-obsessive-male-lead/chapter-59": {
       "name": "59"
     },

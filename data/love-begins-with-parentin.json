@@ -5,15 +5,18 @@
   "description": "لا يوجد وصف.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-12-12",
+  "last_update": "2026-12-27",
   "rating": "9.8",
   "genres": [
     "رعاية اطفال",
-    "رومانسي",
-    "كوميدي"
+    "كوميدي",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/love-begins-with-parentin/chapter-50": {
+      "name": "50"
+    },
     "https://azorafly.com/series/love-begins-with-parentin/chapter-49": {
       "name": "49"
     },
