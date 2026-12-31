@@ -9,13 +9,16 @@
   "rating": "9.4",
   "genres": [
     "رومانسى",
-    "فنتازيا",
     "شوجو",
-    "دراما",
-    "كوميدي"
+    "فنتازيا",
+    "كوميدي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/starting-the-villainess-life-with-0-gold/chapter-29": {
+      "name": "29"
+    },
     "https://azorafly.com/series/starting-the-villainess-life-with-0-gold/chapter-28": {
       "name": "28"
     },

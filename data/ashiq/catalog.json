@@ -874,21 +874,6 @@
     "status": "مستمر"
   },
   {
-    "id": "bungou-stray-dogs-dazai-wo-hirotta-hi",
-    "title": "Bungou Stray Dogs: Dazai wo Hirotta Hi",
-    "url": "https://3asq.online/manga/bungou-stray-dogs-dazai-wo-hirotta-hi",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/07/001-175x238.jpg",
-    "type": "مانغا",
-    "rating": "4.8",
-    "total_chapters": 3,
-    "genres": [
-      "أكشن",
-      "جريمة",
-      "غموض"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "tower-of-god-s2",
     "title": "Tower Of God s2",
     "url": "https://3asq.online/manga/tower-of-god-s2",
@@ -1530,7 +1515,7 @@
     "id": "the-backwards-house",
     "title": "The Backwards House",
     "url": "https://3asq.online/manga/the-backwards-house",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/the-backwards-house-cover-arabic-480x691.jpg.webp",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/11/the-backwards-house-cover-arabic-525x714.jpg.webp",
     "type": "ويب-تون",
     "rating": "5.0",
     "total_chapters": 1,
@@ -1867,10 +1852,25 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2026/12/5-480x691.jpg.webp",
     "type": "مانغا",
     "rating": "",
-    "total_chapters": 1,
+    "total_chapters": 2,
     "genres": [
       "خيال",
       "سحر"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "bungou-stray-dogs-dazai-wo-hirotta-hi",
+    "title": "Bungou Stray Dogs: Dazai wo Hirotta Hi",
+    "url": "https://3asq.online/manga/bungou-stray-dogs-dazai-wo-hirotta-hi",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/07/V1-480x691.png.webp",
+    "type": "مانغا",
+    "rating": "4.8",
+    "total_chapters": 4,
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "غموض"
     ],
     "status": "مستمر"
   },

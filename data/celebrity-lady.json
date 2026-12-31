@@ -6,18 +6,21 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.3",
+  "rating": "9.2",
   "genres": [
-    "تجسد",
     "شريحة من الحياة",
-    "رومانسي",
-    "خيال",
+    "تجسد",
     "شوجو",
+    "كوميدي",
+    "خيال",
     "دراما",
-    "كوميدي"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/celebrity-lady/chapter-100": {
+      "name": "100"
+    },
     "https://azorafly.com/series/celebrity-lady/chapter-99": {
       "name": "99"
     },

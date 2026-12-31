@@ -6,17 +6,23 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "8.8",
+  "rating": "8.1",
   "genres": [
-    "جنون",
     "موريم",
+    "جنون",
     "اكشن",
     "انتقام",
-    "فنون قتالية",
-    "مغامرة"
+    "مغامرة",
+    "فنون قتالية"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-ruler-of-darkness/chapter-46": {
+      "name": "46"
+    },
+    "https://azorafly.com/series/the-ruler-of-darkness/chapter-45": {
+      "name": "45"
+    },
     "https://azorafly.com/series/the-ruler-of-darkness/chapter-44": {
       "name": "44"
     },

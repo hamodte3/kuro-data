@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-03",
-  "rating": "9.2",
+  "rating": "9.0",
   "genres": [
     "خيالي",
     "عائلى",
-    "رومانسي",
+    "كوميدى",
     "شوجو",
-    "كوميدى"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-golden-handed-baby-fixes-everything/chapter-26": {
+      "name": "26"
+    },
     "https://azorafly.com/series/the-golden-handed-baby-fixes-everything/chapter-25": {
       "name": "25"
     },
