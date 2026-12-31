@@ -6,16 +6,19 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-19",
-  "rating": "9.2",
+  "rating": "9.3",
   "genres": [
-    "رومانسي",
-    "خيال",
     "شوجو",
+    "رومانسي",
+    "كوميدي",
     "دراما",
-    "كوميدي"
+    "خيال"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/i-got-engaged-to-the-blind-duke/chapter-58": {
+      "name": "58"
+    },
     "https://azorafly.com/series/i-got-engaged-to-the-blind-duke/chapter-57": {
       "name": "57"
     },

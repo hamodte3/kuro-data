@@ -1,38 +1,5 @@
 [
   {
-    "id": "that-investigator-closes-ghost-stories",
-    "title": "That Investigator Closes Ghost Stories",
-    "url": "https://azorafly.com/series/that-investigator-closes-ghost-stories",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/179a6306-2140-4d10-979b-26e04717920d.jpg",
-    "type": "رواية",
-    "total_chapters": 7,
-    "genres": [
-      "خارق للطبيعة",
-      "غموض",
-      "رعب",
-      "أكشن",
-      "خيال",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "10.0"
-  },
-  {
-    "id": "dare-i-hope",
-    "title": "Dare I Hope",
-    "url": "https://azorafly.com/series/dare-i-hope",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/14/ef20e4f7-99d2-4e33-85b6-8dd9ec1e0e69.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 65,
-    "genres": [
-      "تاريخي",
-      "رومانسي",
-      "دراما"
-    ]
-  },
-  {
     "id": "myst-might-mayhem",
     "title": "Myst, Might, Mayhem",
     "url": "https://azorafly.com/series/myst-might-mayhem",
@@ -1377,58 +1344,6 @@
     ]
   },
   {
-    "id": "i-got-engaged-to-the-blind-duke",
-    "title": "I Got Engaged to the Blind Duke",
-    "url": "https://azorafly.com/series/i-got-engaged-to-the-blind-duke",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/b0ebd3bf-fae2-429e-a457-1a147da26652.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 57,
-    "genres": [
-      "رومانسي",
-      "خيال",
-      "شوجو",
-      "دراما",
-      "كوميدي"
-    ]
-  },
-  {
-    "id": "undead-calamity",
-    "title": "Undead Calamity",
-    "url": "https://azorafly.com/series/undead-calamity",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d67a0533-a5b8-4193-ab58-07aff300de24.webp",
-    "type": "مانهوا",
-    "total_chapters": 3,
-    "genres": [
-      "مستحضر ارواح",
-      "اكشن",
-      "مغامرات",
-      "فانتازيا",
-      "نظام",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "9.4"
-  },
-  {
-    "id": "baby-lynx-of-the-tiger-family",
-    "title": "Baby Lynx of the Tiger Family",
-    "url": "https://azorafly.com/series/baby-lynx-of-the-tiger-family",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/3d9a6c91-e04f-4cd3-8651-4264a4c9213f.webp",
-    "type": "مانهوا",
-    "total_chapters": 30,
-    "genres": [
-      "رومانسى",
-      "شوجو",
-      "فنتازيا",
-      "كوميدي",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "8.7"
-  },
-  {
     "id": "lord-blackwood-is-responsible-for-the-maids-death",
     "title": "Lord Blackwood Is Responsible For The Maid's Death",
     "url": "https://azorafly.com/series/lord-blackwood-is-responsible-for-the-maids-death",
@@ -1541,11 +1456,11 @@
       "شوجو",
       "فانتازيا",
       "رومانسي",
-      "دراما",
-      "كوميدي"
+      "كوميدي",
+      "دراما"
     ],
     "status": "مستمر",
-    "rating": "9.8"
+    "rating": "9.7"
   },
   {
     "id": "adopting-a-protagonist-changed-the-genre",
@@ -1612,6 +1527,41 @@
     ]
   },
   {
+    "id": "i-got-engaged-to-the-blind-duke",
+    "title": "I Got Engaged to the Blind Duke",
+    "url": "https://azorafly.com/series/i-got-engaged-to-the-blind-duke",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/b0ebd3bf-fae2-429e-a457-1a147da26652.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.3",
+    "total_chapters": 58,
+    "genres": [
+      "شوجو",
+      "رومانسي",
+      "كوميدي",
+      "دراما",
+      "خيال"
+    ]
+  },
+  {
+    "id": "undead-calamity",
+    "title": "Undead Calamity",
+    "url": "https://azorafly.com/series/undead-calamity",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d67a0533-a5b8-4193-ab58-07aff300de24.webp",
+    "type": "مانهوا",
+    "total_chapters": 3,
+    "genres": [
+      "مستحضر ارواح",
+      "اكشن",
+      "مغامرات",
+      "فانتازيا",
+      "نظام",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.2"
+  },
+  {
     "id": "1the-villainous-family-is-against-independence",
     "title": "The Villainous Family Is Against Independence",
     "url": "https://azorafly.com/series/1the-villainous-family-is-against-independence",
@@ -1663,38 +1613,21 @@
     ]
   },
   {
-    "id": "the-reason-to-hide-the-owner-of-the-letter1",
-    "title": "The reason to hide the owner of the letter",
-    "url": "https://azorafly.com/series/the-reason-to-hide-the-owner-of-the-letter1",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/15/52445038-2615-41c6-ba0f-4d515cbc7b4d.webp",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "9.3",
-    "total_chapters": 117,
-    "genres": [
-      "رومانسي",
-      "سوء فهم",
-      "بدون تجسيد",
-      "كوميدي",
-      "تاريخي",
-      "دراما",
-      "خيال"
-    ]
-  },
-  {
-    "id": "foam-of-the-waves",
-    "title": "Foam of the waves",
-    "url": "https://azorafly.com/series/foam-of-the-waves",
-    "cover_url": "https://storage.azorafly.com/2023/10/IMG_20231017_001703.jpg",
+    "id": "baby-lynx-of-the-tiger-family",
+    "title": "Baby Lynx of the Tiger Family",
+    "url": "https://azorafly.com/series/baby-lynx-of-the-tiger-family",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/3d9a6c91-e04f-4cd3-8651-4264a4c9213f.webp",
     "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.8",
-    "total_chapters": 19,
+    "total_chapters": 30,
     "genres": [
+      "رومانسى",
       "شوجو",
-      "رومانسي",
-      "كوميدي"
-    ]
+      "فنتازيا",
+      "كوميدي",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "8.7"
   },
   {
     "id": "i-was-reincarnated-as-the-villainesss-sister",
@@ -1706,8 +1639,8 @@
     "genres": [
       "رومانسى",
       "شوجو",
-      "دراما",
-      "فانتازيا"
+      "فانتازيا",
+      "دراما"
     ],
     "status": "مستمر",
     "rating": "9.1"
@@ -1726,11 +1659,113 @@
       "خارق للطبيعة",
       "من أصدقاء لأحباء",
       "رومانسي",
-      "دراما",
       "سحر",
       "تجسيد",
-      "خيال",
+      "كوميدي",
+      "دراما",
+      "خيال"
+    ]
+  },
+  {
+    "id": "the-reason-to-hide-the-owner-of-the-letter1",
+    "title": "The reason to hide the owner of the letter",
+    "url": "https://azorafly.com/series/the-reason-to-hide-the-owner-of-the-letter1",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/15/52445038-2615-41c6-ba0f-4d515cbc7b4d.webp",
+    "type": "رواية",
+    "status": "مكتمل",
+    "rating": "9.2",
+    "total_chapters": 134,
+    "genres": [
+      "رومانسي",
+      "سوء فهم",
+      "بدون تجسيد",
+      "كوميدي",
+      "تاريخي",
+      "دراما",
+      "خيال"
+    ]
+  },
+  {
+    "id": "the-villain-and-laura",
+    "title": "The Villain and Laura",
+    "url": "https://azorafly.com/series/the-villain-and-laura",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/88a96c8a-8f61-4395-b50e-c139f5ba3911.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 29,
+    "genres": [
+      "شريحة من الحياة",
+      "من أصدقاء لأحباء",
+      "غموض",
+      "سحر",
+      "رومانسي",
+      "بدون تجسيد",
+      "كوميدي",
+      "تاريخي",
+      "دراما",
+      "خيال"
+    ]
+  },
+  {
+    "id": "foam-of-the-waves",
+    "title": "Foam of the waves",
+    "url": "https://azorafly.com/series/foam-of-the-waves",
+    "cover_url": "https://storage.azorafly.com/2023/10/IMG_20231017_001703.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 20,
+    "genres": [
+      "شوجو",
+      "رومانسي",
       "كوميدي"
+    ]
+  },
+  {
+    "id": "i-became-the-despised-granddaughter-of-powerful-martial-arts-family",
+    "title": "I became the despised granddaughter of powerful martial arts Family",
+    "url": "https://azorafly.com/series/i-became-the-despised-granddaughter-of-powerful-martial-arts-family",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/55ecc86a-e082-44c7-bea8-675703397a95/709ff630-8f90-4afd-aad1-5d63c2992b39.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 46,
+    "genres": [
+      "اكشن"
+    ]
+  },
+  {
+    "id": "that-investigator-closes-ghost-stories",
+    "title": "That Investigator Closes Ghost Stories",
+    "url": "https://azorafly.com/series/that-investigator-closes-ghost-stories",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/179a6306-2140-4d10-979b-26e04717920d.jpg",
+    "type": "رواية",
+    "total_chapters": 7,
+    "genres": [
+      "خارق للطبيعة",
+      "غموض",
+      "رعب",
+      "أكشن",
+      "خيال",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "10.0"
+  },
+  {
+    "id": "dare-i-hope",
+    "title": "Dare I Hope",
+    "url": "https://azorafly.com/series/dare-i-hope",
+    "cover_url": "https://storage.azorafly.com/public/upload/2026/03/14/ef20e4f7-99d2-4e33-85b6-8dd9ec1e0e69.webp",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.8",
+    "total_chapters": 65,
+    "genres": [
+      "تاريخي",
+      "رومانسي",
+      "دراما"
     ]
   },
   {
@@ -6885,28 +6920,6 @@
     ]
   },
   {
-    "id": "the-villain-and-laura",
-    "title": "The Villain and Laura",
-    "url": "https://azorafly.com/series/the-villain-and-laura",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/88a96c8a-8f61-4395-b50e-c139f5ba3911.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 23,
-    "genres": [
-      "من أصدقاء لأحباء",
-      "شريحة من الحياة",
-      "دراما",
-      "خيال",
-      "كوميدي",
-      "رومانسي",
-      "غموض",
-      "تاريخي",
-      "سحر",
-      "بدون تجسيد"
-    ]
-  },
-  {
     "id": "a-test-taker's-survival-method-in-urban-legends",
     "title": "A Test-Taker’s Survival Method in Urban Legends",
     "url": "https://azorafly.com/series/a-test-taker's-survival-method-in-urban-legends",
@@ -8522,20 +8535,6 @@
     "genres": [
       "دراما",
       "رومانسي"
-    ]
-  },
-  {
-    "id": "i-became-the-despised-granddaughter-of-powerful-martial-arts-family",
-    "title": "I became the despised granddaughter of powerful martial arts Family",
-    "url": "https://azorafly.com/series/i-became-the-despised-granddaughter-of-powerful-martial-arts-family",
-    "cover_url": "https://storage.azorafly.com/public/upload/2026/02/02/2b572566-2ac6-41bd-af06-eb0b29b45098.webp",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.5",
-    "total_chapters": 32,
-    "genres": [
-      "أكشن",
-      "اكشن"
     ]
   },
   {
