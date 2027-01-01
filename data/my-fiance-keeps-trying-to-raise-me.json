@@ -6,16 +6,25 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-29",
-  "rating": "8.8",
+  "rating": "8.9",
   "genres": [
-    "فانتازيا",
     "كوميدى",
     "دراما",
-    "رومانسى",
-    "شوجو"
+    "شوجو",
+    "فانتازيا",
+    "رومانسى"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-fiance-keeps-trying-to-raise-me/chapter-11": {
+      "name": "11"
+    },
+    "https://azorafly.com/series/my-fiance-keeps-trying-to-raise-me/chapter-10": {
+      "name": "10"
+    },
+    "https://azorafly.com/series/my-fiance-keeps-trying-to-raise-me/chapter-9": {
+      "name": "9"
+    },
     "https://azorafly.com/series/my-fiance-keeps-trying-to-raise-me/chapter-8": {
       "name": "8"
     },

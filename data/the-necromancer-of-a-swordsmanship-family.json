@@ -8,17 +8,20 @@
   "last_update": "2026-12-05",
   "rating": "8.4",
   "genres": [
+    "اكشن",
     "نبلاء",
     "تناسخ الارواح",
-    "اكشن",
     "منافسين",
     "ملوك",
-    "شونين",
     "فنتازيا",
-    "خيال"
+    "خيال",
+    "شونين"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-necromancer-of-a-swordsmanship-family/chapter-41": {
+      "name": "41"
+    },
     "https://azorafly.com/series/the-necromancer-of-a-swordsmanship-family/chapter-40": {
       "name": "40"
     },

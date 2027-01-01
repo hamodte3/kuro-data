@@ -5,14 +5,17 @@
   "description": "بعد تحويل الأرض إلى بيئة صالحة للسكن، اختفت البحار وتحول العالم إلى رمال لا نهاية لها. في هذه الأرض المدمرة، يقف زيون كساحر الرمال الوحيد المتبقي. يخشاه الآخرون باسم شبح الرمال، ويستخدم الصحراء بأكملها كسلاح في عالم وحشي شكلته الخراب والبقاء.",
   "type": "مانهوا",
   "status": "مستمر",
-  "last_update": "2026-09-14",
-  "rating": "8.0",
+  "last_update": "2026-12-05",
+  "rating": "8.3",
   "genres": [
     "اكشن",
     "مانهوا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-scorched-desert's-sand-mage/chapter-33.5": {
+      "name": "33.5"
+    },
     "https://azorafly.com/series/the-scorched-desert's-sand-mage/chapter-33": {
       "name": "33"
     },

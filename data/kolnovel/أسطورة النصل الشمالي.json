@@ -1,26 +1,87 @@
 {
   "id": "أسطورة النصل الشمالي",
   "title": "أسطورة النصل الشمالي",
-  "cover_url": "https://kolnovel.com/wp-content/uploads/2022/05/242_20220511191410-103x150.png",
-  "description": "لعقود من الزمان ، قاتل المحاربون الشجعان من جيش الشمال للحفاظ على العالم في مأمن من الليل الصامت الشرير. ولكن عندما اُتهم زعيم الجيل الرابع ، جين كوان-هو بالتواطؤ مع العدو ، أُجبر على حل الطائفة والانتحار لحماية ابنه جين مو-وون. مع عدم وجود عائلة وحلفاء متبقيين ، يعيش مو-وون حياة كئيبة تحت المراقبة الدقيقة … حتى هجوم مفاجئ من الليل الصامت يمنحه فرصة للهروب إلى الجبال.\n\nهناك ، يتدرب المحارب الشاب لإتقان تقنيات القتال لأسلافه ، قبل أن يعيده الاختفاء الغامض لأحد الأحباء إلى البر الرئيسي. اتبع جين مو-وون وهو يشرع في رحلة للانتقام من وفاة والده وهزيمة الأشرار الذين يهددون بإغراق العالم في الظلام!",
+  "cover_url": "",
+  "description": "لا يوجد وصف.",
   "type": "رواية",
-  "status": "متوقف مؤقتاً",
+  "status": "مستمر",
   "last_update": "",
   "rating": "",
   "favorites": "",
-  "genres": [
-    "أكشن",
-    "شريحة من الحياة",
-    "فنون القتال",
-    "مغامرة"
-  ],
+  "genres": [],
   "is_novel": true,
   "chapters": {
-    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-178768": {
-      "name": "ابدأ القراءة ←"
-    },
     "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-229010": {
-      "name": "الفصل 168: آخر فصلالمجلد السابع · الفصل 168 · المصير البائس (3)"
+      "name": "الفصل 168: المصير البائس (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-229008": {
+      "name": "الفصل 167: ٦"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-229006": {
+      "name": "الفصل 166: المصير البائس (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-229004": {
+      "name": "الفصل 165: شظية في إصبعي تؤلمني أكثر (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-229002": {
+      "name": "الفصل 164: شظية في إصبعي تؤلمني أكثر (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-229000": {
+      "name": "الفصل 163: شظية في إصبعي تؤلمني أكثر (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228998": {
+      "name": "الفصل 162: لقاءات غير سارة (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228996": {
+      "name": "الفصل 161: لقاءات غير سارة (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228994": {
+      "name": "الفصل 160: لقاءات غير سارة (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228928": {
+      "name": "الفصل 159: بعض الناس حقيرون للغاية (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228926": {
+      "name": "الفصل 158: بعض الناس حقيرون للغاية (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228924": {
+      "name": "الفصل 157: بعض الناس حقيرون للغاية (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228922": {
+      "name": "الفصل 156: الريح تستدعي السحب (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228920": {
+      "name": "الفصل 155: الريح تستدعي السحب (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228918": {
+      "name": "الفصل 154: الريح تستدعي السحب (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228916": {
+      "name": "الفصل 153: في عرين النمر (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228914": {
+      "name": "الفصل 152: في عرين النمر (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228912": {
+      "name": "الفصل 151: في عرين النمر (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228745": {
+      "name": "الفصل 150: فجر الفوضى (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228743": {
+      "name": "الفصل 149: فجر الفوضى (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228741": {
+      "name": "الفصل 148: الموت ليس عادلًا أبدًا (3)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228739": {
+      "name": "الفصل 147: الموت ليس عادلًا أبدًا (2)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228737": {
+      "name": "الفصل 146: الموت ليس عادلًا أبدًا (1)"
+    },
+    "https://kolnovel.com/shaag24the-legend-of-the-northern-bladez435ggye-228735": {
+      "name": "الفصل 145: الكوابيس المتكررة (3)"
     }
   }
 }

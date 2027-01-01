@@ -8,14 +8,30 @@
   "last_update": "2026-12-23",
   "rating": "8.0",
   "genres": [
-    "رواية",
     "عائلي",
+    "رواية",
     "رومانسي",
-    "خيال",
+    "دراما",
     "رعاية أطفال",
-    "كوميدي",
-    "دراما"
+    "خيال",
+    "كوميدي"
   ],
   "is_novel": false,
-  "chapters": {}
+  "chapters": {
+    "https://azorafly.com/series/i-am-a-fake-bride-who-will-run-away-someday/chapter-5": {
+      "name": "5"
+    },
+    "https://azorafly.com/series/i-am-a-fake-bride-who-will-run-away-someday/chapter-4": {
+      "name": "4"
+    },
+    "https://azorafly.com/series/i-am-a-fake-bride-who-will-run-away-someday/chapter-3": {
+      "name": "3"
+    },
+    "https://azorafly.com/series/i-am-a-fake-bride-who-will-run-away-someday/chapter-2": {
+      "name": "2"
+    },
+    "https://azorafly.com/series/i-am-a-fake-bride-who-will-run-away-someday/chapter-1": {
+      "name": "1"
+    }
+  }
 }
