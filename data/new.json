@@ -1,5 +1,19 @@
 [
   {
+    "id": "أقتل البطل",
+    "title": "أقتل البطل",
+    "chapter": "الفصل 21",
+    "type": "رواية",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2021/06/KH-1.jpg"
+  },
+  {
+    "id": "bungou-stray-dogs-dazai-wo-hirotta-hi",
+    "title": "Bungou Stray Dogs: Dazai wo Hirotta Hi",
+    "chapter": "الفصل 5",
+    "type": "مانغا",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/07/V1-480x691.png.webp"
+  },
+  {
     "id": "bungou-stray-dogs-dazai-wo-hirotta-hi",
     "title": "Bungou Stray Dogs: Dazai wo Hirotta Hi",
     "chapter": "الفصل 4",
@@ -89,19 +103,5 @@
     "chapter": "الفصل 33",
     "type": "مانهوا",
     "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/c881c061-0df4-4318-b3f9-94450939b6d5.png"
-  },
-  {
-    "id": "the-first-sequence",
-    "title": "First Order",
-    "chapter": "الفصل 19",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/f0ab0ebe-962d-44d2-b794-3c5c11834c56.png"
-  },
-  {
-    "id": "i-accidentally-brought-my-dead-husband-back-to-life",
-    "title": "I Accidentally Brought My Dead Husband Back to Life",
-    "chapter": "الفصل 35",
-    "type": "مانهوا",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/c498a930-2b89-4c83-856c-a0a1f6661def.jpg"
   }
 ]
