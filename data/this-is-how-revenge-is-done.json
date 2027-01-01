@@ -6,15 +6,18 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-18",
-  "rating": "9.8",
+  "rating": "9.7",
   "genres": [
     "شوجو",
+    "انتقام",
     "دراما",
-    "رومانسي",
-    "انتقام"
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/this-is-how-revenge-is-done/chapter-56": {
+      "name": "56"
+    },
     "https://azorafly.com/series/this-is-how-revenge-is-done/chapter-55": {
       "name": "55"
     },

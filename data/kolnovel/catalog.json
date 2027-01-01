@@ -850,30 +850,6 @@
     "status": "مستمر"
   },
   {
-    "id": "المحقق ميت بالفعل",
-    "title": "المحقق ميت بالفعل",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%85%d8%ad%d9%82%d9%82-%d9%85%d9%8a%d8%aa-%d8%a8%d8%a7%d9%84%d9%81%d8%b9%d9%84",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/IMG__.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "7.9",
-    "total_chapters": 1,
-    "genres": []
-  },
-  {
-    "id": "الليتش المجنون",
-    "title": "الليتش المجنون",
-    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%84%d9%8a%d8%aa%d8%b4-%d8%a7%d9%84%d9%85%d8%ac%d9%86%d9%88%d9%86",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2021/03/113272.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "8.0",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "المحرر شخصية إضافية في الرواية",
     "title": "المحرر شخصية إضافية في الرواية",
     "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%85%d8%ad%d8%b1%d8%b1-%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d8%a5%d8%b6%d8%a7%d9%81%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%88%d8%a7%d9%8a%d8%a9",
@@ -1241,25 +1217,13 @@
     "genres": []
   },
   {
-    "id": "كتاب المئة حياة",
-    "title": "كتاب المئة حياة",
-    "url": "https://kolnovel.com/series/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d8%ad%d9%8a%d8%a7%d8%a9",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/بدون-اسم124_20260822084136.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "ملك قد لا يعود",
     "title": "ملك قد لا يعود",
     "url": "https://kolnovel.com/series/%d9%85%d9%84%d9%83-%d9%82%d8%af-%d9%84%d8%a7-%d9%8a%d8%b9%d9%88%d8%af",
     "cover_url": "https://kolnovel.com/wp-content/uploads/2026/06/AKMNR_2MG-1.png",
     "type": "رواية",
     "is_novel": true,
-    "rating": "",
+    "rating": "8.0",
     "total_chapters": 24,
     "genres": [],
     "status": "مستمر"
@@ -1272,7 +1236,7 @@
     "type": "رواية",
     "status": "مستمر",
     "is_novel": true,
-    "rating": "",
+    "rating": "8.7",
     "total_chapters": 24,
     "genres": []
   },
@@ -1313,18 +1277,6 @@
     "status": "مستمر"
   },
   {
-    "id": "بث الرامي العبقري",
-    "title": "بث الرامي العبقري",
-    "url": "https://kolnovel.com/series/%d8%a8%d8%ab-%d8%a7%d9%84%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d8%b9%d8%a8%d9%82%d8%b1%d9%8a",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/morph_9_seconds-768x1073.gif",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "مجلس الخال!",
     "title": "مجلس الخال!",
     "url": "https://kolnovel.com/series/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%ae%d8%a7%d9%84",
@@ -1349,30 +1301,6 @@
     "genres": []
   },
   {
-    "id": "مُصاغ الروح",
-    "title": "مُصاغ الروح",
-    "url": "https://kolnovel.com/series/%d9%85%d9%8f%d8%b5%d8%a7%d8%ba-%d8%a7%d9%84%d8%b1%d9%88%d8%ad",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/08/بدون-اسم62_20260618190021.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
-    "id": "حكايات عائد لانهائي",
-    "title": "حكايات عائد لانهائي",
-    "url": "https://kolnovel.com/series/i-ai-r-b-i-g-s-t-t",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2024/06/135_20240522055349.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "نظام سلالة الدم",
     "title": "نظام سلالة الدم",
     "url": "https://kolnovel.com/series/the-bloodl1ne-systam-kol",
@@ -1389,18 +1317,6 @@
     "title": "سيادي الحكم",
     "url": "https://kolnovel.com/series/sovereign-of-judgment",
     "cover_url": "https://kolnovel.com/wp-content/uploads/2023/01/71_20230307005733.png",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": []
-  },
-  {
-    "id": "عرش الحالم",
-    "title": "عرش الحالم",
-    "url": "https://kolnovel.com/series/dreamers-throne",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2023/05/25_20230618192405.png",
     "type": "رواية",
     "status": "مستمر",
     "is_novel": true,
@@ -1457,6 +1373,18 @@
     "status": "مستمر"
   },
   {
+    "id": "كيف أعاد بطل واقعي بناء المملكة",
+    "title": "كيف أعاد بطل واقعي بناء المملكة",
+    "url": "https://kolnovel.com/series/%d9%83%d9%8a%d9%81-%d8%a3%d8%b9%d8%a7%d8%af-%d8%a8%d8%b7%d9%84-%d9%88%d8%a7%d9%82%d8%b9%d9%8a-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/RealistHero-LN-v03-Cover.jpg",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
     "id": "إرادة تتجاوز النسيان",
     "title": "إرادة تتجاوز النسيان",
     "url": "https://kolnovel.com/series/%d8%a5%d8%b1%d8%a7%d8%af%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d9%8a%d8%a7%d9%86",
@@ -1469,10 +1397,82 @@
     "genres": []
   },
   {
-    "id": "كيف أعاد بطل واقعي بناء المملكة",
-    "title": "كيف أعاد بطل واقعي بناء المملكة",
-    "url": "https://kolnovel.com/series/%d9%83%d9%8a%d9%81-%d8%a3%d8%b9%d8%a7%d8%af-%d8%a8%d8%b7%d9%84-%d9%88%d8%a7%d9%82%d8%b9%d9%8a-%d8%a8%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/RealistHero-LN-v03-Cover.jpg",
+    "id": "كتاب المئة حياة",
+    "title": "كتاب المئة حياة",
+    "url": "https://kolnovel.com/series/%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d8%ad%d9%8a%d8%a7%d8%a9",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/بدون-اسم124_20260822084136.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "المحقق ميت بالفعل",
+    "title": "المحقق ميت بالفعل",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%85%d8%ad%d9%82%d9%82-%d9%85%d9%8a%d8%aa-%d8%a8%d8%a7%d9%84%d9%81%d8%b9%d9%84",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/12/IMG__.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 1,
+    "genres": []
+  },
+  {
+    "id": "حكايات عائد لانهائي",
+    "title": "حكايات عائد لانهائي",
+    "url": "https://kolnovel.com/series/i-ai-r-b-i-g-s-t-t",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2024/06/135_20240522055349.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "بث الرامي العبقري",
+    "title": "بث الرامي العبقري",
+    "url": "https://kolnovel.com/series/%d8%a8%d8%ab-%d8%a7%d9%84%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d8%b9%d8%a8%d9%82%d8%b1%d9%8a",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/08/morph_9_seconds-768x1073.gif",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "مُصاغ الروح",
+    "title": "مُصاغ الروح",
+    "url": "https://kolnovel.com/series/%d9%85%d9%8f%d8%b5%d8%a7%d8%ba-%d8%a7%d9%84%d8%b1%d9%88%d8%ad",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/08/بدون-اسم62_20260618190021.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "عرش الحالم",
+    "title": "عرش الحالم",
+    "url": "https://kolnovel.com/series/dreamers-throne",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2023/05/25_20230618192405.png",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": []
+  },
+  {
+    "id": "الليتش المجنون",
+    "title": "الليتش المجنون",
+    "url": "https://kolnovel.com/series/%d8%a7%d9%84%d9%84%d9%8a%d8%aa%d8%b4-%d8%a7%d9%84%d9%85%d8%ac%d9%86%d9%88%d9%86",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2021/03/113272.png",
     "type": "رواية",
     "is_novel": true,
     "rating": "",

@@ -10,11 +10,14 @@
   "genres": [
     "خيالى",
     "كوميدى",
-    "رومانسي",
-    "شوجو"
+    "شوجو",
+    "رومانسي"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-black-market-is-a-golden-workplace/chapter-22": {
+      "name": "22"
+    },
     "https://azorafly.com/series/the-black-market-is-a-golden-workplace/chapter-21": {
       "name": "21"
     },

@@ -6,14 +6,17 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-21",
-  "rating": "9.6",
+  "rating": "9.7",
   "genres": [
+    "شوجو",
     "رومانسى",
-    "فانتازيا",
-    "شوجو"
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/about-things-that-never-happened1/chapter-31": {
+      "name": "31"
+    },
     "https://azorafly.com/series/about-things-that-never-happened1/chapter-30": {
       "name": "30"
     },

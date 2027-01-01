@@ -9,13 +9,16 @@
   "rating": "8.9",
   "genres": [
     "كوميدى",
-    "دراما",
     "شوجو",
-    "فانتازيا",
-    "رومانسى"
+    "دراما",
+    "رومانسى",
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/my-fiance-keeps-trying-to-raise-me/chapter-12": {
+      "name": "12"
+    },
     "https://azorafly.com/series/my-fiance-keeps-trying-to-raise-me/chapter-11": {
       "name": "11"
     },

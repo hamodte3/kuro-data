@@ -11,15 +11,18 @@
     "اكشن",
     "اسبوعي",
     "زمكاني",
-    "دراما",
-    "شونين",
-    "إعادة إحياء",
     "فنون قتالية",
+    "شونين",
+    "دراما",
+    "خيال",
     "إثارة",
-    "خيال"
+    "إعادة إحياء"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/doctor-reborn/chapter-257": {
+      "name": "257"
+    },
     "https://azorafly.com/series/doctor-reborn/chapter-256": {
       "name": "256"
     },
