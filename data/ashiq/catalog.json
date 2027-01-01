@@ -1578,7 +1578,7 @@
     "cover_url": "https://3asq.online/wp-content/uploads/2026/09/noisering-scaled.jpg",
     "type": "مانغا",
     "rating": "4.9",
-    "total_chapters": 15,
+    "total_chapters": 16,
     "genres": [
       "أكشن",
       "جريمة",
@@ -1786,21 +1786,6 @@
     "status": "مستمر"
   },
   {
-    "id": "lookism_fedaa-chan",
-    "title": "Lookism",
-    "url": "https://3asq.online/manga/lookism_fedaa-chan",
-    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/large_Picsart_23-12-24_10-11-07-103-2-asq-grid-350-v2.webp",
-    "type": "مانهوا",
-    "rating": "4.3",
-    "total_chapters": 46,
-    "genres": [
-      "أكشن",
-      "فنون قتالية",
-      "مدرسة"
-    ],
-    "status": "مستمر"
-  },
-  {
     "id": "billy-bat",
     "title": "Billy Bat",
     "url": "https://3asq.online/manga/billy-bat",
@@ -1871,6 +1856,21 @@
       "أكشن",
       "جريمة",
       "غموض"
+    ],
+    "status": "مستمر"
+  },
+  {
+    "id": "lookism_fedaa-chan",
+    "title": "Lookism",
+    "url": "https://3asq.online/manga/lookism_fedaa-chan",
+    "cover_url": "https://3asq.online/wp-content/uploads/2026/03/large_Picsart_23-12-24_10-11-07-103-2-asq-grid-350-v2.webp",
+    "type": "مانهوا",
+    "rating": "4.3",
+    "total_chapters": 47,
+    "genres": [
+      "أكشن",
+      "فنون قتالية",
+      "مدرسة"
     ],
     "status": "مستمر"
   },

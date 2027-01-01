@@ -1079,18 +1079,6 @@
     "status": "مستمر"
   },
   {
-    "id": "ما نسيه العالم",
-    "title": "ما نسيه العالم",
-    "url": "https://kolnovel.com/series/%d9%85%d8%a7-%d9%86%d8%b3%d9%8a%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/Gemini_Generated_Image_u8qhssu8qhssu8qh_1.jpg",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "حكاية تدريب العائد",
     "title": "حكاية تدريب العائد",
     "url": "https://kolnovel.com/series/%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d8%a6%d8%af",
@@ -1285,7 +1273,7 @@
     "type": "رواية",
     "status": "مستمر",
     "is_novel": true,
-    "rating": "",
+    "rating": "8.0",
     "total_chapters": 1,
     "genres": []
   },
@@ -1458,34 +1446,10 @@
     "status": "مستمر"
   },
   {
-    "id": "بوابة الخلود",
-    "title": "بوابة الخلود",
-    "url": "https://kolnovel.com/series/%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/01/بدون-اسم72.png",
-    "type": "رواية",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": [],
-    "status": "مستمر"
-  },
-  {
     "id": "جمر الليل الأبدي",
     "title": "جمر الليل الأبدي",
     "url": "https://kolnovel.com/series/%d8%ac%d9%85%d8%b1-%d8%a7%d9%84%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%a3%d8%a8%d8%af%d9%8a",
     "cover_url": "https://kolnovel.com/wp-content/uploads/2021/01/9c83b30e7df689b2.png",
-    "type": "رواية",
-    "status": "مستمر",
-    "is_novel": true,
-    "rating": "",
-    "total_chapters": 24,
-    "genres": []
-  },
-  {
-    "id": "مُحتجَزة من جديد على يد الأبطال الذكور",
-    "title": "مُحتجَزة من جديد على يد الأبطال الذكور",
-    "url": "https://kolnovel.com/series/%d9%85%d9%8f%d8%ad%d8%aa%d8%ac%d9%8e%d8%b2%d8%a9-%d9%85%d9%86-%d8%ac%d8%af%d9%8a%d8%af-%d8%b9%d9%84%d9%89-%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d9%88%d8%b1",
-    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/11/IMG_20260902_005730_909.webp",
     "type": "رواية",
     "status": "مستمر",
     "is_novel": true,
@@ -1516,6 +1480,42 @@
     "rating": "",
     "total_chapters": 21,
     "genres": []
+  },
+  {
+    "id": "مُحتجَزة من جديد على يد الأبطال الذكور",
+    "title": "مُحتجَزة من جديد على يد الأبطال الذكور",
+    "url": "https://kolnovel.com/series/%d9%85%d9%8f%d8%ad%d8%aa%d8%ac%d9%8e%d8%b2%d8%a9-%d9%85%d9%86-%d8%ac%d8%af%d9%8a%d8%af-%d8%b9%d9%84%d9%89-%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d9%88%d8%b1",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/11/IMG_20260902_005730_909.webp",
+    "type": "رواية",
+    "status": "مستمر",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": []
+  },
+  {
+    "id": "بوابة الخلود",
+    "title": "بوابة الخلود",
+    "url": "https://kolnovel.com/series/%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2025/01/بدون-اسم72.png",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
+  },
+  {
+    "id": "ما نسيه العالم",
+    "title": "ما نسيه العالم",
+    "url": "https://kolnovel.com/series/%d9%85%d8%a7-%d9%86%d8%b3%d9%8a%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
+    "cover_url": "https://kolnovel.com/wp-content/uploads/2026/09/Gemini_Generated_Image_u8qhssu8qhssu8qh_1.jpg",
+    "type": "رواية",
+    "is_novel": true,
+    "rating": "",
+    "total_chapters": 24,
+    "genres": [],
+    "status": "مستمر"
   },
   {
     "id": "سقوط الخيط: ما بعد الموت، نحو الفوضى",
