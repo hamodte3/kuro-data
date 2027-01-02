@@ -1,60 +1,5 @@
 [
   {
-    "id": "baby-lynx-of-the-tiger-family",
-    "title": "Baby Lynx of the Tiger Family",
-    "url": "https://azorafly.com/series/baby-lynx-of-the-tiger-family",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/3d9a6c91-e04f-4cd3-8651-4264a4c9213f.webp",
-    "type": "مانهوا",
-    "total_chapters": 30,
-    "genres": [
-      "رومانسى",
-      "شوجو",
-      "فنتازيا",
-      "كوميدي",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "8.7"
-  },
-  {
-    "id": "i-was-reincarnated-as-the-villainesss-sister",
-    "title": "I Was Reincarnated as the Villainess's Sister",
-    "url": "https://azorafly.com/series/i-was-reincarnated-as-the-villainesss-sister",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d8cf5112-a0b2-4e06-843d-a38e5bd5e03c.jpg",
-    "type": "مانهوا",
-    "total_chapters": 18,
-    "genres": [
-      "رومانسى",
-      "شوجو",
-      "فانتازيا",
-      "دراما"
-    ],
-    "status": "مستمر",
-    "rating": "9.1"
-  },
-  {
-    "id": "the-villain-and-laura",
-    "title": "The Villain and Laura",
-    "url": "https://azorafly.com/series/the-villain-and-laura",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/88a96c8a-8f61-4395-b50e-c139f5ba3911.jpg",
-    "type": "رواية",
-    "status": "مستمر",
-    "rating": "10.0",
-    "total_chapters": 29,
-    "genres": [
-      "شريحة من الحياة",
-      "من أصدقاء لأحباء",
-      "غموض",
-      "سحر",
-      "رومانسي",
-      "بدون تجسيد",
-      "كوميدي",
-      "تاريخي",
-      "دراما",
-      "خيال"
-    ]
-  },
-  {
     "id": "the-max-leveled-hero-will-return",
     "title": "The MAX leveled hero will return!",
     "url": "https://azorafly.com/series/the-max-leveled-hero-will-return",
@@ -1683,7 +1628,7 @@
     "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/ee39c5b3-9eee-4b33-a68e-5a656517d1f4.png",
     "type": "مانهوا",
     "status": "مستمر",
-    "rating": "9.3",
+    "rating": "9.4",
     "total_chapters": 26,
     "genres": [
       "اكشن",
@@ -1726,6 +1671,110 @@
       "خيال",
       "إثارة",
       "إعادة إحياء"
+    ]
+  },
+  {
+    "id": "i-married-the-dragon-i-killed",
+    "title": "I Married the Dragon I Killed",
+    "url": "https://azorafly.com/series/i-married-the-dragon-i-killed",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/d0651972-78ff-434a-aa5a-7baefc7ed754.png",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "9.2",
+    "total_chapters": 30,
+    "genres": [
+      "اكشن",
+      "تراجع",
+      "مأساة",
+      "مغامرة",
+      "فنتازيا"
+    ]
+  },
+  {
+    "id": "the-obsessive-maniacs-is-trying-to-confine",
+    "title": "The Obsessive Maniacs is Trying to Confine",
+    "url": "https://azorafly.com/series/the-obsessive-maniacs-is-trying-to-confine",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/ba3ee2b7-9312-4e67-8389-a607e6837edf/d606eefa-a448-4fb8-a961-199845cf77e2.jpg",
+    "type": "مانهوا",
+    "status": "مستمر",
+    "rating": "8.1",
+    "total_chapters": 51,
+    "genres": [
+      "رومانسي",
+      "دراما"
+    ]
+  },
+  {
+    "id": "please-repay-me-with-marriage",
+    "title": "Please Repay Me With Marriage!",
+    "url": "https://azorafly.com/series/please-repay-me-with-marriage",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/920cebee-de97-4ac9-b7e5-bb5ae2872dca.jpg",
+    "type": "مانهوا",
+    "total_chapters": 27,
+    "genres": [
+      "شوجو",
+      "انتقام",
+      "كوميدي",
+      "دراما",
+      "رومانسى",
+      "فانتازيا"
+    ],
+    "status": "مستمر",
+    "rating": "9.6"
+  },
+  {
+    "id": "baby-lynx-of-the-tiger-family",
+    "title": "Baby Lynx of the Tiger Family",
+    "url": "https://azorafly.com/series/baby-lynx-of-the-tiger-family",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/3d9a6c91-e04f-4cd3-8651-4264a4c9213f.webp",
+    "type": "مانهوا",
+    "total_chapters": 30,
+    "genres": [
+      "رومانسى",
+      "شوجو",
+      "فنتازيا",
+      "كوميدي",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "8.7"
+  },
+  {
+    "id": "i-was-reincarnated-as-the-villainesss-sister",
+    "title": "I Was Reincarnated as the Villainess's Sister",
+    "url": "https://azorafly.com/series/i-was-reincarnated-as-the-villainesss-sister",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/d8cf5112-a0b2-4e06-843d-a38e5bd5e03c.jpg",
+    "type": "مانهوا",
+    "total_chapters": 18,
+    "genres": [
+      "رومانسى",
+      "شوجو",
+      "فانتازيا",
+      "دراما"
+    ],
+    "status": "مستمر",
+    "rating": "9.1"
+  },
+  {
+    "id": "the-villain-and-laura",
+    "title": "The Villain and Laura",
+    "url": "https://azorafly.com/series/the-villain-and-laura",
+    "cover_url": "https://storage.azorafly.com/upload/series/featured/a5vVlSc5huft2AzUyK1VxgKh1ckCWLbZ/88a96c8a-8f61-4395-b50e-c139f5ba3911.jpg",
+    "type": "رواية",
+    "status": "مستمر",
+    "rating": "10.0",
+    "total_chapters": 29,
+    "genres": [
+      "شريحة من الحياة",
+      "من أصدقاء لأحباء",
+      "غموض",
+      "سحر",
+      "رومانسي",
+      "بدون تجسيد",
+      "كوميدي",
+      "تاريخي",
+      "دراما",
+      "خيال"
     ]
   },
   {
@@ -4451,24 +4500,6 @@
     ]
   },
   {
-    "id": "please-repay-me-with-marriage",
-    "title": "Please Repay Me With Marriage!",
-    "url": "https://azorafly.com/series/please-repay-me-with-marriage",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/02408b52-85d5-445d-9e5c-f7dbcd583bf8/920cebee-de97-4ac9-b7e5-bb5ae2872dca.jpg",
-    "type": "مانهوا",
-    "total_chapters": 26,
-    "genres": [
-      "رومانسى",
-      "فانتازيا",
-      "انتقام",
-      "كوميدي",
-      "دراما",
-      "شوجو"
-    ],
-    "status": "مستمر",
-    "rating": "9.5"
-  },
-  {
     "id": "i-will-become-the-villains-poison-detector",
     "title": "I Will Become The Villain's Poison Detector",
     "url": "https://azorafly.com/series/i-will-become-the-villains-poison-detector",
@@ -5391,20 +5422,6 @@
     ]
   },
   {
-    "id": "the-obsessive-maniacs-is-trying-to-confine",
-    "title": "The Obsessive Maniacs is Trying to Confine",
-    "url": "https://azorafly.com/series/the-obsessive-maniacs-is-trying-to-confine",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/ba3ee2b7-9312-4e67-8389-a607e6837edf/d606eefa-a448-4fb8-a961-199845cf77e2.jpg",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "7.8",
-    "total_chapters": 50,
-    "genres": [
-      "دراما",
-      "رومانسي"
-    ]
-  },
-  {
     "id": "erica-when-a-friend-is-obsessed-with-me",
     "title": "Erica – When a Friend Is Obsessed With Me",
     "url": "https://azorafly.com/series/erica-when-a-friend-is-obsessed-with-me",
@@ -5442,23 +5459,6 @@
       "خيال",
       "بدون تجسيد",
       "كوميدي"
-    ]
-  },
-  {
-    "id": "i-married-the-dragon-i-killed",
-    "title": "I Married the Dragon I Killed",
-    "url": "https://azorafly.com/series/i-married-the-dragon-i-killed",
-    "cover_url": "https://storage.azorafly.com/upload/series/featured/6cac1de1-87ae-4a81-9cd1-2abe99fd84d7/d0651972-78ff-434a-aa5a-7baefc7ed754.png",
-    "type": "مانهوا",
-    "status": "مستمر",
-    "rating": "9.2",
-    "total_chapters": 28,
-    "genres": [
-      "اكشن",
-      "تراجع",
-      "مأساة",
-      "فنتازيا",
-      "مغامرة"
     ]
   },
   {

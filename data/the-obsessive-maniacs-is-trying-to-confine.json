@@ -6,13 +6,16 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-19",
-  "rating": "7.8",
+  "rating": "8.1",
   "genres": [
-    "دراما",
-    "رومانسي"
+    "رومانسي",
+    "دراما"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/the-obsessive-maniacs-is-trying-to-confine/chapter-51": {
+      "name": "51"
+    },
     "https://azorafly.com/series/the-obsessive-maniacs-is-trying-to-confine/chapter-50": {
       "name": "50"
     },

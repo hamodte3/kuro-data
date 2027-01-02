@@ -6,17 +6,20 @@
   "type": "مانهوا",
   "status": "مستمر",
   "last_update": "2026-12-05",
-  "rating": "9.5",
+  "rating": "9.6",
   "genres": [
-    "رومانسى",
-    "فانتازيا",
+    "شوجو",
     "انتقام",
     "كوميدي",
     "دراما",
-    "شوجو"
+    "رومانسى",
+    "فانتازيا"
   ],
   "is_novel": false,
   "chapters": {
+    "https://azorafly.com/series/please-repay-me-with-marriage/chapter-27": {
+      "name": "27"
+    },
     "https://azorafly.com/series/please-repay-me-with-marriage/chapter-26": {
       "name": "26"
     },
